@@ -166,6 +166,29 @@ if (!file.exists(form_path)) {
   rec("r2_schedule_n", sum(ok)); rec("r2_schedule_agree_n", sum(s1[ok] == s2[ok]))
   write.csv(data.frame(NCT = ids[ok], r1 = s1[ok], r2 = s2[ok])[s1[ok] != s2[ok], ], p_out("rater_schedule_analysed_record_search2to4.csv"), row.names = FALSE)
 
+  # ---- form 3 (2 December 2026): changed registrations and the publication check ----
+  # W.M. coded both from the sources, blinded to the first coding. Agreement uses the first rater's INITIAL codes,
+  # kept beside the consensus codes in the two adjudication files (Category_rater1_initial, Reported_rater1_initial).
+  form3 <- p_doc("Second rater form - changed registrations and publication check - completed by Dr Man.xlsx")
+  stopifnot(file.exists(form3))
+  pc3 <- as.data.frame(read_excel(form3, sheet = "Publication check")); cr3 <- as.data.frame(read_excel(form3, sheet = "Changed registrations"))
+  ucx <- read.csv(p_adj("unregistered_cognition_check.csv"), stringsAsFactors = FALSE, na.strings = character())
+  chx <- read.csv(p_adj("registration_change_followthrough.csv"), stringsAsFactors = FALSE, check.names = FALSE, na.strings = character())
+  stopifnot(setequal(pc3$Trial, ucx$NCT), nrow(pc3) == nrow(ucx), setequal(cr3$Trial, chx$NCT), nrow(cr3) == nrow(chx))
+  r2c <- trimws(pc3[["Category (A/B/C/D)"]][match(ucx$NCT, pc3$Trial)])
+  stopifnot(identical(r2c, ucx$Category_rater2), all(r2c %in% c("A", "B", "C", "D")), all(ucx$Adjudication != "UNRESOLVED"),
+            all(ucx$Category[ucx$Category != ucx$Category_rater1_initial] == r2c[ucx$Category != ucx$Category_rater1_initial]))
+  kp <- cohen_kappa(ucx$Category_rater1_initial, r2c)
+  rec("kappa_pub", kp[["kappa"]], 2); rec("kappa_pub_lo", kp[["lo"]], 2); rec("kappa_pub_hi", kp[["hi"]], 2)
+  rec("kappa_pub_n", nrow(ucx)); rec("agree_pub_n", sum(ucx$Category_rater1_initial == r2c))
+  rec("pub_changed_at_adjudication", sum(ucx$Category != ucx$Category_rater1_initial))
+  rec("pub_changed_to_A", sum(ucx$Category == "A" & ucx$Category_rater1_initial != "A"))
+  map4 <- function(x) ifelse(startsWith(x, "Yes"), "Yes", ifelse(startsWith(x, "Not due"), "Not due", ifelse(startsWith(x, "Not determined"), "Not determined", "No")))
+  a3 <- map4(chx$Reported_rater1_initial); b3 <- trimws(cr3[["Cognitive results by randomized arm reported"]][match(chx$NCT, cr3$Trial)])
+  stopifnot(all(b3 %in% c("Yes", "No", "Not due", "Not determined")), identical(b3, chx$Reported_rater2))
+  kc <- cohen_kappa(a3, b3)
+  rec("kappa_chg", kc[["kappa"]], 2); rec("kappa_chg_n", length(a3)); rec("agree_chg_n", sum(a3 == b3))
+
   save_numbers(p_out("numbers_06_kappa.csv"))
   cat("06_interrater_agreement.R: OK —", nrow(dis), "disagreements on form 1 and", nrow(dis2), "on form 2, all resolved\n")
 }

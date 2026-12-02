@@ -316,7 +316,7 @@ rec("late_named_within_60d_before_results_n", sum(lt$Days_named_before_results >
 rec("late_named_after_results_n", sum(lt$Days_named_before_results < 0, na.rm = TRUE))
 
 # ---- Check 3: publications of trials without a registered NCO (data/adjudication/unregistered_cognition_check.csv)
-uc <- read.csv(p_adj("unregistered_cognition_check.csv"), stringsAsFactors = FALSE)
+uc <- read.csv(p_adj("unregistered_cognition_check.csv"), stringsAsFactors = FALSE, na.strings = character())
 cmp_local <- d$NCT %in% local_ids
 due_v <- d$Primary_completion_type %in% "ACTUAL" & !is.na(d$Primary_completion) & d$Primary_completion <= "2024-10" &
   d$Overall_status %in% c("COMPLETED", "TERMINATED", "ACTIVE_NOT_RECRUITING")   # actual completion by Oct 2024 (string comparison, as in the selection)
@@ -333,6 +333,9 @@ rec("unreg_A_instrument_named", sum(uc$Category == "A" & uc$Instrument_named_in_
 rec("unreg_A_never_registered", sum(uc$Category == "A" & !uc$NCT %in% Hp$NCT[Hp$Ever_named]))
 rec("unreg_B_ever_registered_ids", paste(sort(uc$NCT[uc$Category == "B" & uc$NCT %in% Hp$NCT[Hp$Ever_named]]), collapse = ";"))
 rec("unreg_AB_ids", paste(sort(uc$NCT[uc$Category %in% c("A", "B")]), collapse = ";"))
+stopifnot(all(uc$Baseline_MMSE_only[uc$Category != "B"] == ""), all(uc$Baseline_MMSE_only[uc$Category == "B"] %in% c("Yes", "")))
+rec("unreg_B_baseline_only", sum(uc$Category == "B" & uc$Baseline_MMSE_only == "Yes"))
+rec("unreg_A_ids", paste(sort(uc$NCT[uc$Category == "A"]), collapse = ";"))
 
 # ---- Search 5: completeness check with broader condition terms (data/adjudication/search5_completeness_2026-12-01)
 s5d <- p_adj("search5_completeness_2026-12-01")

@@ -433,6 +433,19 @@ put("unreg_cat_A_pre2005", sum(r["Category"] == "A" and yr[r["NCT"]] < 2005 for 
 put("unreg_local_n", sum(loc_(r) for r in C if r["NCT"] in vs))
 put("unreg_A_instrument_named", sum(r["Category"] == "A" and r["Instrument_named_in_publication"] == "Yes" for r in UC))
 put("unreg_A_never_registered", sum(r["Category"] == "A" and hist[r["NCT"]]["first"] is None for r in UC))
+put("unreg_B_baseline_only", sum(r["Category"] == "B" and r["Baseline_MMSE_only"] == "Yes" for r in UC))
+wb3 = openpyxl.load_workbook(os.path.join(_dd, "Second rater form - changed registrations and publication check - completed by Dr Man.xlsx"), read_only=True, data_only=True)
+def sheet3(nm):
+    rows = list(wb3[nm].iter_rows(values_only=True)); return {x[0]: dict(zip(rows[0], x)) for x in rows[1:] if x[0]}
+P3, C3 = sheet3("Publication check"), sheet3("Changed registrations")
+assert set(P3) == {r["NCT"] for r in UC} and set(C3) == {r["NCT"] for r in rd("data/adjudication/registration_change_followthrough.csv")}
+vp = [(r["Category_rater1_initial"], str(P3[r["NCT"]]["Category (A/B/C/D)"]).strip()) for r in UC]
+put("kappa_pub", kappa(vp)); put("kappa_pub_n", len(vp)); put("agree_pub_n", sum(a == b for a, b in vp))
+put("pub_changed_at_adjudication", sum(r["Category"] != r["Category_rater1_initial"] for r in UC))
+put("pub_changed_to_A", sum(r["Category"] == "A" and r["Category_rater1_initial"] != "A" for r in UC))
+m4 = lambda x: "Yes" if x.startswith("Yes") else "Not due" if x.startswith("Not due") else "Not determined" if x.startswith("Not determined") else "No"
+vc = [(m4(r["Reported_rater1_initial"]), str(C3[r["NCT"]]["Cognitive results by randomized arm reported"]).strip()) for r in rd("data/adjudication/registration_change_followthrough.csv")]
+put("kappa_chg", kappa(vc)); put("kappa_chg_n", len(vc)); put("agree_chg_n", sum(a == b for a, b in vc))
 # ---- commitment analysis frozen 2 Dec 2026: lenient rule, trials registered by start, era, follow-up ----
 LR = {r["NCT"]: r["Any_fixed_time_rule"] for r in rd("data/adjudication/schedule_any_fixed_time_rule.csv")}
 assert set(LR) == {r["NCT"] for r in C if hist[r["NCT"]]["first"] is not None}
