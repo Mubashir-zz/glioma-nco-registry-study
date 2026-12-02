@@ -1,5 +1,5 @@
 # =============================================================================
-# 08_tables_figures.R — Table 1, Online Resource tables and Figures 1-3 for the manuscript.
+# 08_tables_figures.R — Table 1, Supplementary tables and Figures 1-3 for the manuscript.
 # Everything is computed from data/derived/trials.csv and the output/ files of steps 01-06,
 # so the tables and figures cannot drift from the numbers in the text.
 # Figures follow Springer Nature artwork rules: TIFF, 600 dpi (combination art), Arial,
@@ -63,7 +63,7 @@ rec("t1_delivery_N", sum(cmp[[2]])); rec("t1_delivery_nco", sum(d[[YV]][cmp[[2]]
 for (b in levels(yr_band)) { i <- yr_band == b; k <- gsub("-", "_", b)
   rec(paste0("t1_year_", k, "_N"), sum(i)); rec(paste0("t1_year_", k, "_nco"), sum(d[[YV]][i])) }
 
-# ---- Online Resource tables ------------------------------------------------------------
+# ---- Supplementary tables ------------------------------------------------------------
 nco_tab <- read.csv(p_out("nco_trials_reporting.csv"), stringsAsFactors = FALSE)
 pn <- d[d[[YV]] == 1, c("NCT", "Brief_Title", "Year", "Phase", "Sponsor_Class", "Setting", "NCO_Designation", "NCO_Instruments",
                         "NCO_instrument_class", "NCO_schedule", "Primary_completion", "Reporting_due", "Reporting_status")]

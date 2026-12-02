@@ -107,7 +107,7 @@ readme <- data.frame(`How to read this file` = c(
   "Sheet 'Decisions and evidence': every judgment made by hand, with the registry text it is based on.",
   "Sheet 'Key numbers': every number the manuscript may use, exactly as calculated.",
   "Sheet 'Changed registrations': the trials that deleted a cognitive instrument or named one after the first registered version, and what was found in registries and publications (manuscript Table 2).",
-  "Sheet 'Publication check': completed phase III, surgical or radiotherapy trials with no cognitive instrument in the analyzed record, and whether their publications report cognitive testing (Online Resource 1, Table S8).",
+  "Sheet 'Publication check': completed phase III, surgical or radiotherapy trials with no cognitive instrument in the analyzed record, and whether their publications report cognitive testing (Supplementary Table S8).",
   "Sheet 'Search 5 screening': the completeness search with general brain tumor terms; every record that named a glioma term, with the screening decision.",
   "Tables 1-2 and Figures 1-3 are made by R/08_tables_figures.R; the figures are in the folder 'Figures' next to this file.",
   paste("Generated:", format(Sys.time(), "%Y-%m-%d %H:%M %Z"))), check.names = FALSE)
