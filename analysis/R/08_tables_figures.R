@@ -100,8 +100,10 @@ rec("surg_named_kinds_N", sum(rowSums(nk) > 0)); rec("surg_named_kinds_nco", sum
 # one y scale, so every value sits on the same line as its row label. White background, Arial,
 # 8 pt text, 600 dpi TIFF, 174 mm (double-column) width.
 FS <- 8; GS <- FS / .pt
-BLUE <- "#257de0"; ORANGE <- "#f47230"; TINT <- "#e8f1fc"; INK2 <- "grey30"
-RAMP <- c("#84b9f3", "#519ced", "#257de0", "#1b64be", "#0e3d7e")   # ordinal blue, light -> dark (validated)
+# editorial palette (validated all-pairs for colour-vision deficiency, 2 Dec 2026): blue, coral, teal; near-black for totals
+BLUE <- "#2f6eba"; CORAL <- "#e4572e"; TEAL <- "#12a38a"; INK <- "#262626"; INK2 <- "#4d4d4d"
+TINT <- "#eaf1fa"; BAND <- "#f4f6f9"; RULE <- "#9aa5b1"; GRID <- "#e3e6ea"
+ORANGE <- CORAL
 th <- theme_classic(base_family = "Arial", base_size = FS) +
   theme(axis.text = element_text(colour = "black", size = FS), axis.title = element_text(colour = "black", size = FS),
         axis.line = element_line(linewidth = 0.3), axis.ticks = element_line(linewidth = 0.3),
@@ -179,16 +181,16 @@ stopifnot(sv("search_full_identified") + sv("supp_new") + sv("s3_identified") + 
           sv("total_identified") - sv("total_phaseI_II") == sv("total_screened"))
 
 LW <- 0.35; TS <- 8 / .pt
-box <- function(x1, x2, y1, y2, label, fill = "white", hjust = 0.5, bold = FALSE) list(
-  annotate("rect", xmin = x1, xmax = x2, ymin = y1, ymax = y2, fill = fill, colour = "black", linewidth = LW),
+box <- function(x1, x2, y1, y2, label, fill = BAND, hjust = 0.5, bold = FALSE) list(
+  annotate("rect", xmin = x1, xmax = x2, ymin = y1, ymax = y2, fill = fill, colour = if (fill == BLUE) BLUE else RULE, linewidth = LW),
   annotate("text", x = if (hjust == 0) x1 + 1.6 else (x1 + x2) / 2, y = (y1 + y2) / 2, label = label, size = TS, family = "Arial",
-           hjust = hjust, lineheight = 1.0, fontface = if (bold) "bold" else "plain"))
+           hjust = hjust, lineheight = 1.0, fontface = if (bold) "bold" else "plain", colour = if (fill == BLUE) "white" else INK))
 seg <- function(x1, y1, x2, y2, arrow = TRUE) {
-  if (arrow) annotate("segment", x = x1, y = y1, xend = x2, yend = y2, linewidth = LW, arrow = grid::arrow(length = unit(1.5, "mm"), type = "closed"))
-  else annotate("segment", x = x1, y = y1, xend = x2, yend = y2, linewidth = LW) }
+  if (arrow) annotate("segment", x = x1, y = y1, xend = x2, yend = y2, linewidth = LW, colour = INK2, arrow = grid::arrow(length = unit(1.5, "mm"), type = "closed"))
+  else annotate("segment", x = x1, y = y1, xend = x2, yend = y2, linewidth = LW, colour = INK2) }
 stage <- function(y1, y2, label) list(
-  annotate("rect", xmin = 0.5, xmax = 4.5, ymin = y1, ymax = y2, fill = TINT, colour = NA),
-  annotate("text", x = 2.5, y = (y1 + y2) / 2, label = label, angle = 90, size = TS, family = "Arial", fontface = "bold"))
+  annotate("rect", xmin = 0.5, xmax = 4.5, ymin = y1, ymax = y2, fill = BLUE, colour = NA),
+  annotate("text", x = 2.5, y = (y1 + y2) / 2, label = label, angle = 90, size = TS, family = "Arial", fontface = "bold", colour = "white"))
 MX <- 36   # centre of the main column (boxes 14-58); side column 64-98
 f1 <- ggplot() + coord_cartesian(xlim = c(0, 100), ylim = c(6, 99), expand = FALSE) + theme_void(base_family = "Arial") +
   theme(plot.background = element_rect(fill = "white", colour = NA)) +
@@ -205,7 +207,7 @@ f1 <- ggplot() + coord_cartesian(xlim = c(0, 100), ylim = c(6, 99), expand = FAL
   seg(MX, 56.5, MX, 36.5) + seg(MX, 47, 64, 47) +
   box(64, 98, 37.5, 56.5, sprintf("Records excluded, n = %d\n   No antitumor intervention, n = %d\n   Population not glioblastoma or\n      high-grade glioma, n = %d\n   Pediatric-only eligibility, n = %d\n   No allocation field and no random\n      allocation in the record text, n = %d",
                                   ex_nonantitumor + ex_population + ex_pediatric + ex_not_random, ex_nonantitumor, ex_population, ex_pediatric, ex_not_random), hjust = 0) +
-  box(14, 58, 27.5, 36.5, sprintf("Trials included (primary cohort), n = %d\nrandomized antitumor trials in adults\nor mixed-age populations", nrow(d)), fill = TINT, bold = TRUE) +
+  box(14, 58, 27.5, 36.5, sprintf("Trials included (primary cohort), n = %d\nrandomized antitumor trials in adults\nor mixed-age populations", nrow(d)), fill = BLUE, bold = TRUE) +
   seg(MX, 27.5, MX, 23.5, FALSE) + seg(22, 23.5, 50, 23.5, FALSE) + seg(22, 23.5, 22, 19.5) + seg(50, 23.5, 50, 19.5) +
   box(8, 36, 9.5, 19.5, sprintf("Instrument-confirmed\ncognitive outcome (NCO)\nn = %d", sum(d[[YV]]))) +
   box(37, 63, 9.5, 19.5, sprintf("No instrument-confirmed\ncognitive outcome\nn = %d", nrow(d) - sum(d[[YV]])))
@@ -227,18 +229,39 @@ stopifnot(all(diff(cas$k[cas$grp == "All trials"]) <= 0), max(cas$hi) < 50,
           v5("cascade_other_N") + v5("cascade_local_N") == nrow(d))
 cas$grp <- factor(cas$grp, levels = unname(grpn))
 cas$lab <- sprintf("%d/%d", cas$k, cas$N)
-f2 <- ggplot(cas, aes(y = stage)) +
-  annotate("rect", xmin = -Inf, xmax = Inf, ymin = 0.45, ymax = 2.5, fill = "grey95", colour = NA) +   # the two commitment rows
-  geom_vline(xintercept = seq(10, 50, 10), linewidth = 0.2, colour = "grey88") +
-  geom_col(aes(x = est, fill = stage), width = 0.66, colour = NA) +
-  scale_fill_manual(values = setNames(rev(RAMP), levels(cas$stage)), guide = "none") +
-  geom_errorbarh(aes(xmin = lo, xmax = hi), height = 0.28, linewidth = 0.35, colour = INK2) +
-  geom_text(aes(x = 63, label = lab), hjust = 1, size = GS, family = "Arial") +
-  facet_wrap(~grp, nrow = 1) +
-  scale_x_continuous("Trials, % (95% CI)", limits = c(0, 64), breaks = seq(0, 50, 10), expand = c(0, 0)) + ylab(NULL) + th +
-  theme(strip.background = element_blank(), strip.text = element_text(face = "bold", size = FS, family = "Arial", lineheight = 0.95),
-        panel.spacing.x = unit(5, "mm"), plot.margin = margin(2, 6, 2, 2))
-save_tiff(f2, "Fig2.tif", 174, 78)
+stg_short <- c("Named in any\nregistry version", "Named before\nstudy start", "Formal test,\nbefore start",
+               "Formal test with\nassessment times,\nbefore start", "Commitment kept\nin analyzed record")
+cas$x <- as.integer(factor(cas$stage, levels = stg))
+GCOL <- setNames(c(INK, CORAL, BLUE, TEAL), unname(grpn)); GSHP <- setNames(c(18, 16, 15, 17), unname(grpn))
+glab <- setNames(gsub("\n", " ", unname(grpn)), unname(grpn))
+dg <- position_dodge(width = 0.42)
+p2a <- ggplot(cas, aes(x = x, y = est, colour = grp, shape = grp, group = grp)) +
+  annotate("rect", xmin = 3.5, xmax = 5.5, ymin = -Inf, ymax = Inf, fill = BAND, colour = NA) +
+  annotate("text", x = 4.5, y = 47.5, label = "Commitment", size = GS, family = "Arial", fontface = "bold", colour = INK2) +
+  geom_hline(yintercept = seq(0, 50, 10), linewidth = 0.25, colour = GRID) +
+  geom_line(position = dg, linewidth = 0.55, alpha = 0.9) +
+  geom_errorbar(aes(ymin = lo, ymax = hi), position = dg, width = 0, linewidth = 0.45) +
+  geom_point(position = dg, size = 2.1, stroke = 0) +
+  scale_colour_manual(NULL, values = GCOL, labels = glab) + scale_shape_manual(NULL, values = GSHP, labels = glab) +
+  scale_x_continuous(NULL, breaks = 1:5, labels = stg_short, limits = c(0.5, 5.5), expand = c(0, 0), position = "top") +
+  scale_y_continuous("Trials, % (95% CI)", limits = c(-2, 50), breaks = seq(0, 50, 10), expand = c(0, 0)) +
+  th + theme(legend.position = "top", legend.justification = "left", legend.text = element_text(size = FS, family = "Arial", colour = INK),
+             legend.key.width = unit(5, "mm"), legend.margin = margin(0, 0, 0, 0), legend.box.margin = margin(0, 0, -4, -30),
+             axis.line.x = element_blank(), axis.ticks.x = element_blank(), axis.line.y = element_blank(),
+             axis.text.x.top = element_text(colour = INK, size = FS, lineheight = 0.95, vjust = 0), axis.text.y = element_text(colour = INK2), axis.title.y = element_text(colour = INK2, size = FS),
+             axis.ticks.y = element_blank(), plot.margin = margin(2, 6, 0, 2))
+tab2 <- cas; tab2$row <- as.integer(tab2$grp)
+p2b <- ggplot(tab2, aes(x = x, y = row)) +
+  annotate("rect", xmin = 3.5, xmax = 5.5, ymin = -Inf, ymax = Inf, fill = BAND, colour = NA) +
+  geom_text(aes(label = lab), size = GS, family = "Arial", colour = INK) +
+  geom_point(data = unique(tab2[, c("grp", "row")]), aes(x = 0.62, y = row, colour = grp, shape = grp), size = 2, stroke = 0, inherit.aes = FALSE) +
+  scale_colour_manual(values = GCOL, guide = "none") + scale_shape_manual(values = GSHP, guide = "none") +
+  scale_x_continuous(limits = c(0.5, 5.5), expand = c(0, 0)) + scale_y_reverse(limits = c(4.6, 0.4), expand = c(0, 0)) +
+  labs(x = NULL, y = "Trials, n/N") + th +
+  theme(axis.line = element_blank(), axis.ticks = element_blank(), axis.text = element_blank(),
+        axis.title.y = element_text(colour = INK2, size = FS), plot.margin = margin(0, 6, 2, 2))
+f2 <- p2a / p2b + plot_layout(heights = c(3.2, 1))
+save_tiff(f2, "Fig2.tif", 174, 112)
 rec("fig2_rows", nrow(cas))
 
 # ---- Fig. 3: adjusted odds ratios (primary model; alternative model as sensitivity) -------
@@ -264,10 +287,10 @@ r3 <- do.call(rbind, lapply(seq_along(spec3), function(i) { s <- spec3[[i]]
 stopifnot(all(r3$lo[!is.na(r3$lo)] > 0.25), all(r3$hi[!is.na(r3$hi)] < 16),
           nrow(fp) == 5, sum(r3$model == "Primary", na.rm = TRUE) == 5)   # every primary-model term is shown
 ny3 <- nrow(r3)
-r3$col <- ifelse(r3$model == "Primary", BLUE, ORANGE)
+r3$col <- ifelse(r3$model == "Primary", BLUE, CORAL)
 p3 <- plot_col(r3, ny3, scale_x_log10("Adjusted odds ratio (95% CI), log scale", breaks = c(0.25, 0.5, 1, 2, 4, 8, 16),
                                        labels = c("0.25", "0.5", "1", "2", "4", "8", "16"), limits = c(0.25, 16), expand = c(0, 0)), NULL, ref = 1) +
-  geom_errorbarh(aes(xmin = lo, xmax = hi, colour = col), height = 0.3, linewidth = 0.4) +
+  geom_errorbarh(aes(xmin = lo, xmax = hi, colour = col), height = 0, linewidth = 0.5) +
   geom_point(aes(x = est, shape = shp, colour = col), size = 2, fill = "white", stroke = 0.8) + scale_shape_identity() + scale_colour_identity()
 f3 <- txt_col(r3, "label", "Characteristic", ny3) + txt_col(r3, "model", "Model", ny3) + p3 + txt_col(r3, "txt", "OR (95% CI)", ny3, hjust = 1) +
   plot_layout(widths = c(60, 18, 66, 30))
