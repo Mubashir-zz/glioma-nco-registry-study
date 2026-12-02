@@ -1,0 +1,98 @@
+{
+ "retrieved": "2026-11-15",
+ "by": "M.A.K.",
+ "EU_CTR_search_by_NCT_number": {
+  "NCT02715297": [],
+  "NCT04536649": [],
+  "NCT04614493": [],
+  "NCT05143775": [],
+  "NCT00304031": [],
+  "NCT03345095": [
+   "2017-003908-50 (results)"
+  ],
+  "NCT02573324": [],
+  "NCT01164189": [],
+  "NCT01805453": [],
+  "NCT01071837": [
+   "2009-013421-42 (results)"
+  ],
+  "NCT01860638": [
+   "2012-003138-17 (results)"
+  ],
+  "NCT01582269": [],
+  "NCT04396860": [],
+  "NCT02206230": [],
+  "NCT00430911": [],
+  "NCT01390948": [
+   "2010-022189-28 (results)"
+  ],
+  "NCT00884741": [],
+  "NCT00967330": [
+   "2009-010390-21 (results)"
+  ],
+  "NCT01854554": [],
+  "NCT01303835": [],
+  "NCT01754350": [],
+  "NCT02444000": []
+ },
+ "EU_CTR_search_by_other_identifier": {
+  "2009-017422-39": "2009-017422-39 (results)",
+  "EORTC-26091": "none",
+  "TAVAREC": "2009-017422-39 (results)",
+  "2012-004536-34": "none",
+  "P120105": "none",
+  "2020-001488-10": "2020-001488-10 (no results)",
+  "SonoFIRST": "2020-001488-10 (no results)",
+  "APHP200080": "2020-001488-10 (no results)",
+  "P130917": "none",
+  "POLCA": "none",
+  "GlioCave": "none",
+  "ERGO2": "none",
+  "BR-02-1401": "none",
+  "APG101_CD_002": "2009-013421-42 (results)"
+ },
+ "EU_CTR_results_pages_read": {
+  "2012-003138-17": {
+   "trial": "NCT01860638 (TAMIGA)",
+   "results_first_published": "2018-05-12",
+   "cognitive_end_points": "MMSE category at baseline; change from baseline in HVLT-R parts A, B, C, COWA and TMT, by arm (1L bevacizumab; 2L placebo + lomustine vs bevacizumab + lomustine; 3L placebo + SOC vs bevacizumab + SOC)"
+  },
+  "2009-017422-39": {
+   "trial": "NCT01164189 (TAVAREC)",
+   "results_first_published": "2019-03-29",
+   "cognitive_end_points": "none (one end point reported)"
+  },
+  "2009-013421-42": {
+   "trial": "NCT01071837",
+   "results_first_published": "2016-08-13",
+   "cognitive_end_points": "none (one end point reported)"
+  },
+  "2009-010390-21": {
+   "trial": "NCT00967330",
+   "results_first_published": "2016-02-25",
+   "cognitive_end_points": "MMSE change from baseline (also posted on ClinicalTrials.gov)"
+  },
+  "2010-022189-28": {
+   "trial": "NCT01390948",
+   "results_first_published": "2016-09-17",
+   "cognitive_end_points": "Wechsler scale (also posted on ClinicalTrials.gov)"
+  },
+  "2017-003908-50": {
+   "trial": "NCT03345095",
+   "results_first_published": "2023-02-22",
+   "cognitive_end_points": "none in EU CTR; cognitive results posted on ClinicalTrials.gov"
+  }
+ },
+ "literature_searches": {
+  "NCT02444000 (POLCA)": "PubMed: NCT02444000 OR (POLCA[tiab] AND (glioma[tiab] OR oligodendroglioma[tiab])) -> 1 hit, PMID 35957904 (review). Europe PMC: \"NCT02444000\" OR (POLCA AND (oligodendroglioma OR glioma)) -> 35 hits, none a POLCA results report.",
+  "NCT01754350 (ERGO2)": "Results posted on ClinicalTrials.gov include 'Attention' (d2 test) by arm; publications PMID 32619561, 34487222.",
+  "NCT01164189 (TAVAREC)": "Europe PMC: conference abstract NCOG-08, Neuro-Oncology 2017;19(suppl 6) (PMC5693186) reports HVLT-R, TMT A/B and COWA by arm (no difference; no numbers). HRQoL abstract QLIF-12 (PMC5692015) and Eur J Cancer 2023 (PMID 37453240) report QLQ-C30 cognitive functioning by arm.",
+  "NCT01805453 (ASTER)": "Eur J Cancer 2019 (PMID 30716716) abstract and conference abstract OS2.4 (PMC6144079) do not mention MoCA; full text not open access.",
+  "NCT01071837": "Clin Cancer Res 2014 (PMID 25338498): abstract read; publisher page behind a bot check, not accessed. J Neurooncol 2019 (PMID 31679112, PMC6881251) full text read: QLQ-C30 time to deterioration, no neurocognitive measure."
+ },
+ "method": "EU CTR searched at https://www.clinicaltrialsregister.eu/ctr-search/search?query=<id> for the NCT number of every NCO trial with confirmed or unconfirmed completion, and for EudraCT, sponsor protocol numbers and acronyms from the record's identifiers; results pages read at /ctr-search/trial/<EudraCT>/results. PubMed E-utilities and the Europe PMC REST API queried for NCT numbers and acronyms. ISRCTN queried through its WHO-format API.",
+ "ISRCTN_search": {
+  "method": "https://www.isrctn.com/api/query/format/who?q=<id>, 2026-11-15",
+  "result": "No ISRCTN record for any of the 22 NCT numbers, or for POLCA, TAVAREC, GlioCave or SonoFIRST. 'ERGO2' returned ISRCTN11888938, an unrelated use of the acronym; ERGO2's cognitive results are posted on ClinicalTrials.gov."
+ }
+}

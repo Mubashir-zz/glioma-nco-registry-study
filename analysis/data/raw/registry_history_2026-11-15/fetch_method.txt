@@ -1,0 +1,53 @@
+ClinicalTrials.gov record-history check, all trials — retrieved 2026-11-15 (M.A.K.)
+Supersedes registry_history_2026-10-23, which covered only trials whose current record lists a cognitive outcome and
+therefore could not detect instruments that were registered and later removed.
+
+Purpose
+  For EVERY ClinicalTrials.gov record in the dataset (353 records: search 1 and search 2), read every registry version
+  that changed the Outcome Measures module and record (a) every version whose outcome text names a cognitive instrument,
+  (b) the text of the first such version, and (c) the study start date.
+
+Source
+  ClinicalTrials.gov record-history service (the data behind the "History of Changes" tab of each record).
+    List of versions:      https://clinicaltrials.gov/api/int/studies/<NCT>/history
+    One archived version:  https://clinicaltrials.gov/api/int/studies/<NCT>/history/<version>
+  The service refuses non-browser clients (HTTP 403 to curl), so it was queried from a browser page on
+  clinicaltrials.gov (same-origin fetch) with history_browser_script.js (the trial list is in window.__ids).
+  Version 0 and every version whose module labels include "Outcome Measures" were read; the latest version was read
+  for the start date. The service rate-limits: throttled responses (HTML instead of JSON) were retried with back-off,
+  two trials at a time, until all 353 records returned without error.
+  The date attached to each version is the date the registry gives that version in the record history.
+
+Named-instrument rule (case-insensitive; outcome measure, description and time frame; primary, secondary, other)
+  (mini[- ]?mental|\bMMSE|\bMoCA\b|montreal cognitive|\bHVLT|hopkins'? verbal|trail[- ]making|\bTMT\b|\bCOWA|
+   controlled oral word|\bCVLT|california verbal|digit span|digit symbol|symbol digit|stroop|finger tapping|wechsler|
+   weschler|\bWISC|\bWAIS|clinical trial battery|\bBLTT|brain lesion tracking|verbal memory test|CNS vital signs|
+   brief visuospatial|verbal fluency|western aphasia|aphasia battery|aphasia examination|\bCANTAB|neurocog ?fx|
+   \bd2[- ]test|\bd2 test|full[- ]scale IQ|\bFSIQ)
+Generic-wording rule (context only, not used to define an instrument)
+  (cogniti|neurocogn|neuropsycholog|psychometric|memory|attention|executive function|verbal learning|aphasia|
+   language function)
+
+Manual reading of every match (data/adjudication/registration_first_named_version.csv)
+  56 records matched the named-instrument rule in at least one version. The first matching text of each was read:
+  - NCT02684058: false match ("TMT" = trametinib); pediatric record, not in the primary cohort.
+  - NCT04396860: an instrument appears only in version 286 (2026-10-16), later than the analysed record (last update
+    posted 2026-04-22); the analysis ignores versions dated after the analysed record's last-update-posted date.
+  - For the others, the instrument class (formal test or battery / screening instrument only) and whether the
+    assessment times were prespecified (baseline plus at least one named follow-up time, or a repeating interval)
+    were coded from the text of the FIRST version that names the instrument, not from the current record.
+
+Files
+  history_browser_script.js              script run in the browser (window.__run(2) after defining window.__ids)
+  history_service_output_2026-11-15.json one object per trial as returned by the script (window.__res)
+  history_to_csv.py                      converts the JSON into the CSV below (reproduces it byte for byte)
+  registration_history_all_trials.csv    one row per trial:
+    First_version_date                        date of version 0
+    Versions, Outcome_versions_checked        number of versions; number of versions read
+    First_version_with_named_instrument       version number of the first match (0 = first registered version)
+    Date_named_instrument_first_registered    date of that version
+    Named_instrument_versions                 every matching version as version:date, separated by ";"
+    Current_named_instrument                  match in the latest version at retrieval (may postdate the analysed record)
+    ..._cognitive_wording                     the same for generic wording (context only)
+    Start_date, Start_date_type               from the latest version (the analysis uses the analysed record's start date)
+    Registered_text_at_first_named_instrument the matching outcome text of the first match (read by hand)

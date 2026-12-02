@@ -1,0 +1,111 @@
+NCT,Surgical_comparison,RT_comparison,Randomized_contrast
+EudraCT2009-016813-11,No,Yes,Hypofractionated RT vs temozolomide (elderly)
+EudraCT2016-001600-40,unclear,No,DNX-2401 is given by intratumoral injection; confirm delivery route in registry record
+ISRCTN16052954,unclear,No,BROIC: comparator arm not determinable from the retained record; check registry
+NCT00002545,No,Yes,Radiosurgery boost before conventional RT vs conventional RT
+NCT00003788,technique,No,Surgery with vs without intraoperative photodynamic therapy
+NCT00003916,No,Yes,Stereotactic boost after conventional RT vs conventional RT
+NCT00076986,neurosurgical delivery,No,IL13-PE38QQR by convection-enhanced delivery (catheters) vs carmustine wafer
+NCT00118222,technique,No,High vs low light dose intraoperative photodynamic therapy
+NCT00241670,technique,No,5-ALA fluorescence-guided resection vs conventional resection
+NCT00430911,No,Yes,Radiotherapy vs supportive care (elderly)
+NCT00431561,neurosurgical delivery,No,AP 12009 by intratumoral catheter infusion vs chemotherapy
+NCT00615186,neurosurgical delivery,No,Radiolabeled antibody via surgically placed Rickham catheter + chemoradiation vs chemoradiation
+NCT00761280,neurosurgical delivery,No,Trabedersen by intratumoral catheter infusion vs chemotherapy
+NCT00814593,neurosurgical delivery,No,Intraoperative carmustine wafer vs intracavitary LAK cells at craniotomy
+NCT00820963,No,Yes,Standard RT vs hypofractionated RT vs temozolomide (elderly)
+NCT01252459,No,Yes,Amino-acid PET vs MRI-guided re-irradiation volumes
+NCT01413438,technique,No,Surgical resection before bevacizumab vs bevacizumab alone (recurrent)
+NCT01450449,No,Yes,Short-course vs standard-course RT (elderly/frail)
+NCT01464177,No,Yes,Stereotactic RT 5×7 Gy vs 5×5 Gy (recurrent)
+NCT01502241,No,Yes,Radiotherapy vs temozolomide (elderly)
+NCT01507506,No,Yes,MRSI-guided SIB-IMRT vs 3D conformal RT
+NCT01656980,neurosurgical delivery,No,Intraoperative carmustine implant vs resection alone
+NCT01730950,No,Yes,Bevacizumab with vs without re-irradiation
+NCT01811121,technique,No,5-ALA fluorescence-guided resection vs neuronavigation alone (placebo)
+NCT01830101,No,Yes,TMZ with vs without re-irradiation
+NCT01854554,No,Yes,Intensity-modulated proton vs photon IMRT
+NCT02177578,No,Yes,Subventricular-zone irradiation vs neural-progenitor-sparing RT
+NCT02179086,No,Yes,Dose-escalated photon/proton vs standard-dose RT
+NCT02206230,No,Yes,60 Gy/20 vs 60 Gy/30 fractions
+NCT02394626,technique,No,Surgery followed by second-line therapy vs second-line therapy alone (recurrent)
+NCT02414165,neurosurgical delivery,No,Toca 511 injected into resection-cavity wall vs chemotherapy
+NCT02685605,neurosurgical delivery,Yes,Intraoperative radiotherapy at resection vs resection alone
+NCT02715297,No,Yes,Cavity stereotactic RT vs observation after re-resection
+NCT02892708,technique,No,Surgical resection then radiotherapy vs biopsy then radiotherapy (age ≥70)
+NCT03291977,technique,No,Fluorescein-guided resection vs white-light resection
+NCT03722355,No,Yes,Hyperfractionated 72 Gy/60 vs 60 Gy/30
+NCT04105374,neurosurgical delivery,No,Toca 511 intracranial injection during surgery vs standard therapy
+NCT04223999,technique,No,Skull-remodeling surgery + TTFields vs TTFields
+NCT04469699,technique,No,Stereotactic biopsy + interstitial photodynamic therapy vs stereotactic biopsy
+NCT04485949,No,No,"IGV-001 or placebo biodiffusion chambers; the registry does not state the implantation site. In the phase Ib trial the chambers were implanted in an abdominal site between the rectus sheath and rectus abdominis within 24 h of craniotomy and removed after 24-48 h (Andrews DW et al., Clin Cancer Res 2021;27:1912-1922, doi:10.1158/1078-0432.CCR-20-3805). Not delivered into the brain, cavity or skull, so not a neurosurgically delivered therapy"
+NCT04536649,No,Yes,Proton or proton + carbon-ion boost vs photon RT
+NCT04614493,neurosurgical delivery,No,Implanted SonoCloud-9 blood-brain barrier opening + TMZ vs TMZ
+NCT04765514,No,Yes,Chemoradiotherapy vs temozolomide alone (elderly/frail)
+NCT04829097,No,Yes,SIB-IMRT over 4 weeks vs conventional 6-week RT
+NCT04840069,No,Yes,Fluciclovine PET + MRI-guided vs MRI-guided RT planning
+NCT05318612,technique,No,Biopsy + laser interstitial thermal therapy vs biopsy alone
+NCT05439278,No,Yes,40.05 Gy/15 vs 60 Gy/30 fractions (elderly)
+NCT05611645,No,Yes,Hypofractionated stereotactic RT + bevacizumab vs bevacizumab
+NCT05653635,No,Yes,PET-DOPA-guided simultaneous boost vs standard re-irradiation
+NCT05718466,No,Yes,Fractionated radiosurgery + bevacizumab vs bevacizumab + chemotherapy
+NCT05781321,No,Yes,Short-course (5-10 fractions) vs standard-course RT
+NCT05902169,neurosurgical delivery,No,SonoCloud-9 implanted at craniotomy + carboplatin vs standard chemotherapy
+NCT05904119,No,Yes,Lomustine with vs without re-irradiation
+NCT06160492,technique,No,5-ALA fluorescence-guided resection vs white-light resection
+NCT06177964,neurosurgical delivery,No,Lerapolturev by convection-enhanced delivery after resection vs lomustine
+NCT06448286,technique,No,CEST-MRI-guided resection vs standard contrast-MRI-guided resection
+NCT06835803,No,Yes,Dose-escalated vs standard hypofractionated RT (elderly)
+NCT06936046,No,Yes,Modified Stupp with increased radiation dose vs Stupp (registered as radiation intervention)
+NCT07021339,technique,No,Anterior temporal lobectomy vs gross total resection
+NCT07195591,neurosurgical delivery,Yes,GammaTile brachytherapy implanted at resection vs standard care | GammaTile brachytherapy + 20 vs 30 EBRT fractions
+NCT07349693,neurosurgical delivery,No,Intraoperative Cerebraca wafer + TMZ vs resection + TMZ
+NCT07356973,neurosurgical delivery,No,Irinotecan-ChemoSeed implanted in resection margin vs standard of care
+NCT07452458,No,Yes,Temporally modulated pulsed RT vs standard RT
+NCT00717210,No,Yes,"Initial radiotherapy vs initial chemotherapy (PCV or temozolomide), with the other modality at progression (NOA-04)"
+NCT03180502,No,Yes,"Proton beam therapy vs photon IMRT, both with temozolomide (NRG-BN005)"
+NCT00943007,technique,No,Standard neuronavigation vs intraoperative MRI-guided resection
+NCT00977327,technique,No,Intraoperative MRI vs intraoperative ultrasound navigation for resection
+NCT01165671,No,Yes,Carbon ion vs proton boost (CLEOPATRA)
+NCT01166308,No,Yes,Carbon ion re-irradiation vs fractionated stereotactic RT (CINDERELLA)
+NCT01394692,technique,No,Intraoperative MRI-guided vs standard microsurgical resection
+NCT01479686,technique,No,Intraoperative MRI-guided vs conventional neuronavigation-guided resection
+NCT01502280,technique,No,5-ALA fluorescence-guided vs placebo (white-light) resection
+NCT01637753,neurosurgical delivery,No,Resection with implanted carmustine vs resection alone
+NCT01798771,technique,No,Intraoperative MRI plus 5-ALA vs standard resection
+NCT02150564,technique,No,3D intraoperative ultrasound vs navigation-guided resection
+NCT02444000,No,Yes,PCV alone vs RT plus PCV (POLCA)
+NCT02540135,technique,No,Fluorescein-guided vs intraoperative MRI-guided resection
+NCT02676687,technique,No,Supratotal vs total resection
+NCT02795364,technique,No,MRS (metabolic) image-guided vs structural image-guided resection
+NCT02879682,technique,No,Preoperative nTMS motor mapping available vs not available to the surgeon
+NCT03531333,technique,No,Intraoperative ultrasound-guided vs standard resection
+NCT03621748,technique,No,Awake vs asleep craniotomy
+NCT03763422,No,Yes,Active surveillance vs early RT plus temozolomide (I-WOT)
+NCT03861299,technique,No,Awake craniotomy vs resection under general anesthesia (SAFE)
+NCT04243005,technique,No,Supramarginal vs conventional resection
+NCT04667715,technique,No,Exablate BBB disruption to mark tumor before resection vs standard resection
+NCT04737577,technique,No,Supramarginal vs conventional (gross total) resection
+NCT04752280,No,Yes,Proton vs photon RT
+NCT04838782,technique,No,Repeat resection vs no repeat resection at recurrence
+NCT04856852,neurosurgical delivery,Yes,Iodine-125 seed brachytherapy plus chemotherapy vs resection plus chemoradiotherapy
+NCT05143775,technique,No,New stimulation-guided resection-margin plan vs standard plan during awake craniotomy
+NCT05190172,No,Yes,Proton vs photon RT (PRO-GLIO)
+NCT05399524,technique,No,Additional DTI and intraoperative ultrasound vs standard-of-care guided resection
+NCT05474573,technique,No,Combined ultrasound and fluorescence-guided vs fluorescence-guided resection
+NCT05475522,technique,No,Ultrasound-guided vs 5-ALA fluorescence-guided resection
+NCT05485038,technique,No,Awake vs asleep resection near motor areas
+NCT06161610,technique,No,Laser interstitial thermal therapy vs control
+NCT06215495,No,Yes,Reduced vs EORTC target volume
+NCT06368934,technique,No,Sub-lobectomy vs imaging-total resection
+NCT06466031,technique,Yes,FET-PET/MRI fusion vs MRI-based planning of resection and RT
+NCT06719440,No,Yes,CTV 10 mm vs 15 mm
+NCT06740955,No,Yes,Hypofractionated vs conventionally fractionated postoperative RT
+NCT07338539,No,Yes,Hypofractionated RT regimens (BIO-SHORT)
+NCT07512154,No,Yes,Amide proton transfer MRI-guided vs standard RT target
+NCT07668869,No,Yes,TTFields plus FET-PET-guided radiosurgery vs TTFields alone
+NCT07750457,No,Yes,Proton vs photon RT
+NCT05331521,No,Yes,"RT plus PCV vs lomustine-temozolomide (CETEG) without radiotherapy (NOA-18, IMPROVE CODEL)"
+NCT00088400,neurosurgical delivery,No,TransMID by intratumoral/interstitial infusion vs best standard chemotherapy
+NCT00014677,neurosurgical delivery,No,"Randomized doses of NBI-3001 by continuous intratumoral infusion, followed by resection"
+NCT05900908,neurosurgical delivery,Yes,"Resection with GammaTile brachytherapy vs resection without, both with systemic therapy"

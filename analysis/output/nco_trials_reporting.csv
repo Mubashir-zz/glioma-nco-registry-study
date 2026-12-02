@@ -1,0 +1,55 @@
+"NCT","NCO_Designation","NCO_instrument_class","NCO_schedule","Overall_status","Primary_completion","Reporting_due","Has_results","Posted_cognitive_results","Reporting_status","In_primary_analysis","Registration_timing","Prospective_registration"
+"NCT06649851","Secondary","formal test or battery","Yes","RECRUITING","2027-01-31",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT00304031","Secondary","formal test or battery","Yes","COMPLETED","2011-02",TRUE,TRUE,TRUE,"registry results posted",TRUE,"added after primary completion","retrospective"
+"NCT07452458","Primary","formal test or battery","No","RECRUITING","2030-01-15",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT05669820","Exploratory","screening instrument only","No","RECRUITING","2026-12-01",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT06419946","Secondary","formal test or battery","Yes","RECRUITING","2031-12-15",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT03345095","Secondary","screening instrument only","Yes","COMPLETED","2022-08-23",TRUE,TRUE,TRUE,"registry results posted",TRUE,"in first registered version","prospective"
+"NCT02573324","Secondary","formal test or battery","No","COMPLETED","2022-04-04",TRUE,TRUE,TRUE,"registry results posted",TRUE,"in first registered version","retrospective"
+"NCT01164189","Secondary","domain named, no instrument","Yes","COMPLETED","2017-01-19",TRUE,FALSE,NA,"reported by arm in conference abstract only",FALSE,NA,NA
+"NCT04175301","Secondary","screening instrument only","Yes","ACTIVE_NOT_RECRUITING","2026-09-05",FALSE,FALSE,NA,NA,FALSE,NA,NA
+"NCT01805453","Secondary","screening instrument only","Yes","COMPLETED","2015-01-15",TRUE,FALSE,NA,"publication found, full text not accessible",FALSE,NA,NA
+"NCT05708352","Secondary","formal test or battery","Yes","RECRUITING","2028-09-30",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT01071837","Secondary","domain named, no instrument","No","COMPLETED","2014-10",TRUE,FALSE,NA,"publication found, full text not accessible",FALSE,NA,NA
+"NCT01860638","Secondary","formal test or battery","Yes","COMPLETED","2017-01-13",TRUE,FALSE,NA,"registry results posted",TRUE,"added after primary completion","retrospective"
+"NCT02179086","Secondary","formal test or battery","Yes","ACTIVE_NOT_RECRUITING","2025-07-07",FALSE,TRUE,TRUE,NA,TRUE,"in first registered version","prospective"
+"NCT07021339","Secondary","formal test or battery","Yes","RECRUITING","2028-02-28",FALSE,FALSE,NA,NA,TRUE,"in first registered version","retrospective"
+"NCT06388733","Secondary","formal test or battery","Yes","ACTIVE_NOT_RECRUITING","2027-12",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT01582269","Secondary","formal test or battery","Yes","COMPLETED","2014-07-26",TRUE,TRUE,TRUE,"registry results posted",TRUE,"added after primary completion","retrospective"
+"NCT04396860","Secondary","domain named, no instrument","No","COMPLETED","2023-01-13",TRUE,TRUE,TRUE,"registry results posted",FALSE,NA,NA
+"NCT02206230","Secondary","screening instrument only","Yes","COMPLETED","2023-02-14",TRUE,FALSE,NA,"reported, not by randomized arm",TRUE,"added after primary completion","retrospective"
+"NCT00430911","Secondary","domain named, no instrument","No","COMPLETED",NA,TRUE,FALSE,NA,"reported by arm in publication",FALSE,NA,NA
+"NCT02715297","Secondary","formal test or battery","Yes","UNKNOWN","2023-02",FALSE,FALSE,NA,NA,TRUE,"in first registered version","retrospective"
+"NCT05904119","Secondary","screening instrument only","No","RECRUITING","2027-09",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT01390948","Secondary","formal test or battery","No","COMPLETED","2016-02-05",TRUE,TRUE,TRUE,"registry results posted",FALSE,NA,NA
+"NCT06496971","Secondary","screening instrument only","No","RECRUITING","2026-12-31",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT06356883","Secondary","screening instrument only","Yes","RECRUITING","2027-04",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT00884741","Exploratory","formal test or battery","No","COMPLETED","2013-03-17",TRUE,TRUE,TRUE,"registry results posted",TRUE,"added after primary completion","retrospective"
+"NCT04765514","Secondary","screening instrument only","No","RECRUITING","2032-06",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT04116411","Secondary","screening instrument only","Yes","ACTIVE_NOT_RECRUITING","2027-09-16",FALSE,FALSE,NA,NA,TRUE,"in first registered version","retrospective"
+"NCT00967330","Secondary","screening instrument only","No","COMPLETED","2014-09",TRUE,TRUE,TRUE,"registry results posted",TRUE,"added after primary completion","retrospective"
+"NCT04536649","Secondary","screening instrument only","No","UNKNOWN","2023-09-30",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT04614493","Secondary","screening instrument only","Yes","UNKNOWN","2024-03",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT01854554","Primary","formal test or battery","Yes","COMPLETED","2021-10-13",TRUE,TRUE,TRUE,"registry results posted",TRUE,"in first registered version","prospective"
+"NCT02177578","Secondary","formal test or battery","Yes","ACTIVE_NOT_RECRUITING","2027-04",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT06749925","Secondary","screening instrument only","No","NOT_YET_RECRUITING","2028-01",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT03395587","Secondary","screening instrument only","No","ACTIVE_NOT_RECRUITING","2027-05",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT04469699","Secondary","screening instrument only","Yes","TERMINATED","2025-01-30",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT01303835","Secondary","formal test or battery","Yes","COMPLETED","2014-06",TRUE,TRUE,TRUE,"registry results posted",FALSE,NA,NA
+"NCT05611645","Secondary","screening instrument only","Yes","UNKNOWN","2024-12",FALSE,FALSE,NA,NA,TRUE,"in first registered version","retrospective"
+"NCT02761070","Secondary","screening instrument only","Yes","COMPLETED","2025-04-17",FALSE,FALSE,NA,NA,TRUE,"added later, before primary completion","retrospective"
+"NCT00887146","Secondary","formal test or battery","No","ACTIVE_NOT_RECRUITING","2029-10-31",FALSE,FALSE,NA,NA,TRUE,"added later, before primary completion","retrospective"
+"NCT03180502","Primary","formal test or battery","No","ACTIVE_NOT_RECRUITING","2026-07-13",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT01754350","Secondary","formal test or battery","No","COMPLETED","2017-12",TRUE,TRUE,TRUE,"registry results posted",TRUE,"in first registered version","prospective"
+"NCT02444000","Primary","domain named, no instrument","No","COMPLETED","2022-10-11",TRUE,FALSE,NA,"no results found",FALSE,NA,NA
+"NCT04243005","Secondary","screening instrument only","No","ACTIVE_NOT_RECRUITING","2027-12-01",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT04752280","Secondary","formal test or battery","No","RECRUITING","2030-09-19",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT05143775","Primary","formal test or battery","Yes","UNKNOWN","2023-12",FALSE,FALSE,NA,NA,TRUE,"added later, before primary completion","uncertain"
+"NCT05190172","Secondary","formal test or battery","No","RECRUITING","2030-12-31",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT05331521","Primary","formal test or battery","Yes","RECRUITING","2033-03-31",FALSE,FALSE,NA,NA,TRUE,"in first registered version","retrospective"
+"NCT05399524","Secondary","screening instrument only","Yes","UNKNOWN","2025-10",FALSE,FALSE,NA,NA,TRUE,"in first registered version","retrospective"
+"NCT06368934","Exploratory","formal test or battery","No","NOT_YET_RECRUITING","2026-12",FALSE,FALSE,NA,NA,TRUE,"in first registered version","retrospective"
+"NCT06719440","Secondary","formal test or battery","Yes","RECRUITING","2031-10",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT06809322","Secondary","formal test or battery","No","RECRUITING","2035-04-13",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"
+"NCT07750457","Primary","domain named, no instrument","No","RECRUITING","2027-12-31",FALSE,FALSE,NA,NA,FALSE,NA,NA
+"NCT05900908","Secondary","formal test or battery","No","WITHDRAWN","2026-06",FALSE,FALSE,NA,NA,TRUE,"in first registered version","prospective"

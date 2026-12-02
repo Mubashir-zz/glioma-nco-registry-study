@@ -1,0 +1,227 @@
+1. Clin Cancer Res. 2022 Jun 1;28(11):2440-2448. doi: 
+10.1158/1078-0432.CCR-21-3725.
+
+Prognostic Significance of DNA Methylation Profiles at MRI Enhancing Tumor 
+Recurrence: a Report from the EORTC 26091 TAVAREC Trial.
+
+Draaisma K(1), Tesileanu CMS(1), de Heer I(1), Klein M(2), Smits M(3), 
+Reijneveld JC(2)(4), Clement PM(5), de Vos FYF(6), Wick A(7), Mulholland PJ(8), 
+Taphoorn MJB(9)(10), Weller M(11), Chinot OL(12), Kros JM(13), Verschuere T(14), 
+Coens C(14), Golfinopoulos V(14), Gorlia T(14), Idbaih A(15), Robe PA(6), van 
+den Bent MJ(1), French PJ(1).
+
+Author information:
+(1)Department of Neurology, Brain Tumor Center, Erasmus MC Cancer Institute, 
+Rotterdam, the Netherlands.
+(2)Amsterdam UMC - Location VUmc, Amsterdam, the Netherlands.
+(3)Department of Radiology and Nuclear Medicine, Erasmus MC, Rotterdam, the 
+Netherlands.
+(4)Stichting Epilepsie Instellingen Nederland (SEIN), Heemstede, the 
+Netherlands.
+(5)Department of Oncology, KU Leuven, Leuven Cancer Institute, Leuven, Belgium.
+(6)UMC Utrecht, Utrecht, the Netherlands.
+(7)Heidelberg University MC, Heidelberg, Germany.
+(8)University College, London, United Kingdom.
+(9)MC Haaglanden, The Hague, the Netherlands.
+(10)Leiden UMC, Leiden, the Netherlands.
+(11)University Hospital Zurich, Zurich, Switzerland.
+(12)Hôpital de la Timone, Marseille, France.
+(13)Department of Pathology, Erasmus MC, Rotterdam, the Netherlands.
+(14)EORTC Headquarters, Brussels, Belgium.
+(15)Sorbonne Université, AP-HP, Institut du Cerveau - Paris Brain Institute - 
+ICM, Inserm, CNRS, Hôpital de la Pitié Salpêtrière, DMU Neurosciences, Paris, 
+France.
+
+PURPOSE: Despite recent advances in the molecular characterization of gliomas, 
+it remains unclear which patients benefit most from which second-line 
+treatments. The TAVAREC trial was a randomized, open-label phase II trial 
+assessing the benefit of the addition of the angiogenesis inhibitor bevacizumab 
+to treatment with temozolomide in patients with a first enhancing recurrence of 
+World Health Organization grade 2 or 3 glioma without 1p/19q codeletion. We 
+evaluated the prognostic significance of genome-wide DNA methylation profiles 
+and copy-number variations on the TAVAREC trial samples.
+EXPERIMENTAL DESIGN: Isocitrate dehydrogenase (IDH) mutation status was 
+determined via Sanger sequencing and IHC. DNA methylation analysis was performed 
+using the MethylationEPIC BeadChip (Illumina) from which 1p/19q codeletion, MGMT 
+promoter methylation (MGMT-STP27), and homozygous deletion of CDKN2A/B were 
+determined. DNA methylation classes were determined according to classifiers 
+developed in Heidelberg and The Cancer Genome Atlas (TCGA; "Heidelberg" and 
+"TCGA" classifier respectively).
+RESULTS: DNA methylation profiles of 122 samples were successfully determined. 
+As expected, most samples were IDH-mutant (89/122) and MGMT promotor methylated 
+(89/122). Methylation classes were prognostic for time to progression. However, 
+Heidelberg methylation classes determined at time of diagnosis were no longer 
+prognostic following enhancing recurrence of the tumor. In contrast, TCGA 
+methylation classes of primary samples remained prognostic also following 
+enhancing recurrence. Homozygous deletions in CDKN2A/B were found in 10 of 87 
+IDH-mutated samples and were prognostically unfavorable at recurrence.
+CONCLUSIONS: DNA methylome Heidelberg classification at time of diagnosis is no 
+longer of prognostic value at the time of enhancing recurrence. CDKN2A/B 
+deletion status was predictive of survival from progression of IDH-mutated 
+tumors.
+
+©2022 American Association for Cancer Research.
+
+DOI: 10.1158/1078-0432.CCR-21-3725
+PMID: 35294545 [Indexed for MEDLINE]
+
+
+2. Lancet Oncol. 2018 Sep;19(9):1170-1179. doi: 10.1016/S1470-2045(18)30362-0.
+Epub  2018 Aug 13.
+
+Bevacizumab and temozolomide in patients with first recurrence of WHO grade II 
+and III glioma, without 1p/19q co-deletion (TAVAREC): a randomised controlled 
+phase 2 EORTC trial.
+
+van den Bent MJ(1), Klein M(2), Smits M(3), Reijneveld JC(2), French PJ(4), 
+Clement P(5), de Vos FYF(6), Wick A(7), Mulholland PJ(8), Taphoorn MJB(9), Lewis 
+J(10), Weller M(11), Chinot OL(12), Kros JM(13), de Heer I(4), Verschuere T(14), 
+Coens C(14), Golfinopoulos V(14), Gorlia T(14), Idbaih A(15).
+
+Author information:
+(1)Brain Tumor Center, Erasmus MC Cancer Institute, Rotterdam, Netherlands. 
+Electronic address: m.vandenbent@erasmusmc.nl.
+(2)Brain Tumor Center and Department of Medical Psychology, VU University 
+Medical Center, Amsterdam, Netherlands.
+(3)Department of Radiology and Nuclear Medicine, Erasmus MC, Rotterdam, 
+Netherlands.
+(4)Brain Tumor Center, Erasmus MC Cancer Institute, Rotterdam, Netherlands.
+(5)Department of Oncology, KU Leuven and Department of General Medical Oncology, 
+UZ Leuven, Leuven Cancer Institute, Leuven, Netherlands.
+(6)Department of Medical Oncology, University Medical Center Utrecht, Utrecht 
+University, Utrecht, Netherlands.
+(7)Neurology Clinic, University of Heidelberg, National Center for Tumor 
+Diseases Heidelberg, Heidelberg, Germany.
+(8)Department of Medical Oncology, University College London Hospital, London, 
+UK.
+(9)Department of Neurology, MC Haaglanden, The Hague, Netherlands.
+(10)Freeman Hospital, Newcastle, UK.
+(11)Department of Neurology and Brain Tumor Center, University Hospital and 
+University of Zurich, Zurich, Switzerland.
+(12)Neuro-Oncology Division, Aix-Marseille University, AP-HM, Marseille, France.
+(13)Department of Pathology, Erasmus MC Cancer Institute, Rotterdam, 
+Netherlands.
+(14)European Organisation for Research and Treatment of Cancer Headquarters, 
+Brussels, Belgium.
+(15)The Brain and Spine Institute (ICM), Sorbonne Université, The National 
+Institute of Health and Medical Research (INSERM), National Centre for 
+Scientific Research (CNRS), Public Assistance-Paris Hospitals (AP-HP), Hôpital 
+Pitié-Salpêtrière, Paris, France.
+
+Comment in
+    Lancet Oncol. 2018 Sep;19(9):1137-1138. doi: 10.1016/S1470-2045(18)30601-6.
+    Transl Cancer Res. 2019 Mar;8(Suppl 2):S162-S163. doi: 
+10.21037/tcr.2018.12.33.
+
+BACKGROUND: Bevacizumab is frequently used in the treatment of recurrent WHO 
+grade II and III glioma, but without supporting evidence from randomised trials. 
+Therefore, we assessed the use of bevacizumab in patients with first recurrence 
+of grade II or III glioma who did not have 1p/19q co-deletion.
+METHODS: The TAVAREC trial was a randomised, open-label phase 2 trial done at 32 
+centres across Europe in patients with locally diagnosed grade II or III glioma 
+without 1p/19q co-deletion, with a first and contrast-enhancing recurrence after 
+initial radiotherapy or chemotherapy, or both. Previous chemotherapy must have 
+been stopped at least 6 months before enrolment and radiotherapy must have been 
+stopped at least 3 months before enrolment. Random group assignment was done 
+electronically through the European Organisation for Research and Treatment of 
+Cancer web-based system, stratified by a minimisation procedure using 
+institution, initial histology (WHO grade II vs III), WHO performance status (0 
+or 1 vs 2), and previous treatment (radiotherapy, chemotherapy, or both). 
+Patients were assigned to receive either temozolomide (150-200 mg/m2, orally) 
+monotherapy on days 1-5 every 4 weeks for a maximum of 12 cycles, or the same 
+temozolomide regimen in combination with bevacizumab (10 mg/kg, intravenously) 
+every 2 weeks until progression. The primary endpoint was overall survival at 12 
+months in the per-protocol population. Safety analyses were done in all patients 
+who started their allocated treatment. The study is registered at EudraCT 
+(2009-017422-39) and ClinicalTrials.gov (NCT01164189), and is complete.
+FINDINGS: Between Feb 8, 2011, and July 31, 2015, 155 patients were enrolled and 
+randomly assigned to receive either monotherapy (n=77) or combination therapy 
+(n=78). Overall survival in the per-protocol population at 12 months was 
+achieved by 44 (61% [80% CI 53-69]) of 72 patients in the temozolomide group and 
+38 (55% [47-69]) of 69 in the combination group. The most frequent toxicity was 
+haematological: 17 (23%) of 75 patients in the monotherapy group and 25 (33%) of 
+76 in the combination group developed grade 3 or 4 haematological toxicity. 
+Other than haematological toxicities, the most common adverse events were 
+nervous system disorders (59 [79%] of 75 patients in the monotherapy group vs 65 
+[86%] of 76 in the combination group), fatigue (53 [70%] vs 61 [80%]), and 
+nausea (39 [52%] vs 43 [56%]). Infections were more frequently reported in the 
+combination group (29 [38%] of 76 patients) than in the monotherapy group (17 
+[23%] of 75). One treatment-related death was reported in the combination group 
+(infection after intratumoral haemorrhage during a treatment-related grade 4 
+thrombocytopenia).
+INTERPRETATION: We found no evidence of improved overall survival with 
+bevacizumab and temozolomide combination treatment versus temozolomide 
+monotherapy. The findings from this study provide no support for further phase 3 
+studies on the role of bevacizumab in this disease.
+FUNDING: Roche Pharmaceuticals.
+
+Copyright © 2018 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/S1470-2045(18)30362-0
+PMID: 30115593 [Indexed for MEDLINE]
+
+
+3. Qual Life Res. 2017 Apr;26(4):869-880. doi: 10.1007/s11136-016-1426-z. Epub
+2016  Oct 15.
+
+Impact of neurocognitive deficits on patient-proxy agreement regarding 
+health-related quality of life in low-grade glioma patients.
+
+Ediebah DE(1), Reijneveld JC(2), Taphoorn MJ(2)(3), Coens C(1), Zikos E(1), 
+Aaronson NK(4), Heimans JJ(2), Bottomley A(1), Klein M(5); EORTC Quality of Life 
+Department and Patient Reported Outcome and Behavioral Evidence (PROBE).
+
+Author information:
+(1)Quality of Life Department, European Organisation for Research and Treatment 
+of Cancer (EORTC), Brussels, Belgium.
+(2)Department of Neurology, VU University Medical Center, Amsterdam, The 
+Netherlands.
+(3)Department of Neurology, Medical Center Haaglanden, The Hague, The 
+Netherlands.
+(4)Division of Psychosocial Research and Epidemiology, The Netherlands Cancer 
+Institute, Amsterdam, The Netherlands.
+(5)Department of Medical Psychology - B7D349, VU University Medical Center, Van 
+der Boechorststraat 7, 1081 BT, Amsterdam, The Netherlands. m.klein@vumc.nl.
+
+PURPOSE: Clinical trials in glioma patients with neurocognitive deficits face 
+challenges due to lacking or unreliable patient self-reports on their 
+health-related quality of life (HRQOL). Patient-proxy data could help solve this 
+issue. We determined whether patient-proxy concordance levels were affected by 
+patients' neurocognitive functioning.
+METHODS: Patient and patient-by-proxy HRQOL ratings were assessed via SF-36 and 
+EORTC QLQ-BN20, respectively, in 246 patients. Data on neurocognitive 
+functioning were collected on a subgroup of 195 patients. Patient-proxy 
+agreement was measured using the Bland-Altman limit of agreement, the mean 
+difference, the concordance correlation coefficient (CCC), and the percentage 
+difference (PD, ±0, 5, or 10 points). We defined patients to be cognitively 
+impaired (n = 66) or cognitively intact (n = 129) based on their neurocognitive 
+performance.
+RESULTS: Patients rated their physical function and general health to be better 
+than their proxies did, while at the same time, patients reported more visual 
+disorders, communication deficits, itchy skin, and problems with bladder 
+control. The cognitively impaired subgroup reported poorer physical functioning, 
+more visual disorders, headaches, itchy skin, and issues with bladder control. 
+In the cognitively intact group, no statistical significant differences were 
+observed between patients and proxies. Not surprisingly, Bland-Altman plots 
+revealed a high agreement between the patient and patient-by-proxy rating in all 
+HRQOL domains ranging from 95 to 99 %. The CCC was fairly high in all HRQOL 
+domains (0.37-0.80), and the percentage of perfect agreement (PD ± 0) ranged 
+from 8.5 to 76.8 %. In the cognitively impaired patients, the mean difference 
+between patients and proxies was overall larger, and accordingly, agreement 
+based on Bland-Altman plots was lower.
+CONCLUSIONS: The level of agreement between patient and patient-by-proxy ratings 
+of low-grade glioma patients' HRQOL is generally high. However, patient-proxy 
+agreement is lower in patients with neurocognitive deficits than in patients 
+without neurocognitive deficits.
+
+DOI: 10.1007/s11136-016-1426-z
+PMCID: PMC5334398
+PMID: 27744512 [Indexed for MEDLINE]
+
+Conflict of interest statement: CONFLICTS OF INTEREST: No authors have a 
+potential conflict of interest. HUMAN AND ANIMAL RIGHTS: All procedures 
+performed in studies involving human participants were in accordance with the 
+ethical standards of the institutional and/or national research committee and 
+with the 1964 Helsinki Declaration and its later amendments or comparable 
+ethical standards. INFORMED CONSENT: Informed consent was obtained from all 
+individual participants included in the study.

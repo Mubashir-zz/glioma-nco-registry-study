@@ -1,0 +1,11 @@
+NCT,Eligible,Exclusion_reason,Phase,Sponsor_Class,Radiation,Setting,Age_group,NCO,NCO_strict,HRQoL,Note
+NCT00492089,No,supportive-care intervention; mixed tumour types,,,,,,,,,"Excluded: supportive (radiation toxicity) intervention, mixed tumour types"
+NCT00626990,Yes,,PHASE3,Government/Cooperative Group,1,newly,adult,0,0,1,
+NCT00004259,Yes,,PHASE3,Government/Cooperative Group,1,newly,adult,0,0,0,
+NCT03032484,Yes,,PHASE2,Academic/Investigator-Initiated,0,recurrent,adult,0,0,0,
+NCT00887146,Yes,,PHASE3,Academic/Investigator-Initiated,1,newly,adult,1,1,0,"Sponsor class by registry lead-sponsor class (Alliance: OTHER), the rule used for all trials"
+NCT05009992,Yes,,PHASE2,Academic/Investigator-Initiated,1,mixed,adult+pediatric,0,0,0,
+NCT00002620,Yes,,PHASE3,Government/Cooperative Group,1,newly,adult+pediatric,0,0,0,
+NCT05476939,Yes,,PHASE3,Academic/Investigator-Initiated,1,newly,adult+pediatric,0,0,0,
+NCT00717210,Yes,,PHASE3,Government/Cooperative Group,1,newly,adult,0,0,0,
+NCT03180502,Yes,,PHASE2,Academic/Investigator-Initiated,1,newly,adult,1,1,1,"Eligibility admits grade II and III glioma; retained under the mixed-grade rule (grade 3 eligible), as for NCT01164189 in the main search"

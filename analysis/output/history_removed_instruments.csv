@@ -1,0 +1,6 @@
+"NCT","Ever_named","First_named_version","First_named_date","Named_in_frozen_record","Start_date","Removed","Class_first","Schedule_first","Registration"
+"NCT02209948",TRUE,0,2014-08-05,FALSE,"2014-08-22",TRUE,"screening instrument only","No","prospective"
+"NCT04485949",TRUE,0,2020-07-22,FALSE,"2023-03-20",TRUE,"screening instrument only","Yes","prospective"
+"NCT00626990",TRUE,0,2008-02-28,FALSE,"2007-12",TRUE,"screening instrument only","No","retrospective"
+"NCT05474573",TRUE,1,2022-07-28,FALSE,"2023-11-01",TRUE,"screening instrument only","No","prospective"
+"NCT05475522",TRUE,0,2022-07-26,FALSE,"2022-09-01",TRUE,"formal test or battery","Yes","prospective"

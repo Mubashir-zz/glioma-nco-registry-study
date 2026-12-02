@@ -1,0 +1,66 @@
+1. Mol Cancer Res. 2018 May;16(5):767-776. doi: 10.1158/1541-7786.MCR-17-0563.
+Epub  2018 Feb 16.
+
+Inhibition of CD95/CD95L (FAS/FASLG) Signaling with APG101 Prevents Invasion and 
+Enhances Radiation Therapy for Glioblastoma.
+
+Blaes J(#)(1)(2), Thomé CM(#)(1)(2), Pfenning PN(1)(2), Rübmann P(1)(2), Sahm 
+F(1)(3), Wick A(1)(2)(4), Bunse T(1)(5), Schmenger T(1)(2), Sykora J(6), von 
+Deimling A(1)(3), Wiestler B(1)(2)(4), Merz C(6), Jugold M(7), Haberkorn U(8), 
+Abdollahi A(1)(9), Debus J(1)(9), Gieffers C(6), Kunz C(6), Bendszus M(10), 
+Kluge M(6), Platten M(1)(3)(5), Fricke H(6), Wick W(1)(2)(4), Lemke D(11)(2)(4).
+
+Author information:
+(1)German Cancer Consortium (DKTK), Heidelberg, Germany.
+(2)Clinical Cooperation Unit Neurooncology, German Cancer Research Center, 
+Heidelberg, Germany.
+(3)Department of Neuropathology, University Hospital of Heidelberg, Heidelberg, 
+Germany.
+(4)Neurology Clinic and National Center for Tumor Diseases, University Hospital 
+Heidelberg, Germany.
+(5)Clinical Cooperation Unit Neuroimmunology & Brain Tumor Immunology, German 
+Cancer Research Center, Heidelberg, Germany.
+(6)Apogenix AG, Heidelberg, Germany.
+(7)Core Facility Small Animal Imaging Center, German Cancer Research Center, 
+Heidelberg, Germany.
+(8)Department of Nuclear Medicine, University Hospital of Heidelberg, 
+Heidelberg, Germany.
+(9)Department of Radiation Oncology, University Hospital of Heidelberg, 
+Heidelberg, Germany.
+(10)Department of Neuroradiology, University Hospital of Heidelberg, Heidelberg, 
+Germany.
+(11)German Cancer Consortium (DKTK), Heidelberg, Germany. 
+dieter.lemke@med.uni-heidelberg.de.
+(#)Contributed equally
+
+CD95 (Fas/APO-1), a death receptor family member, activity has been linked to 
+tumorigenicity in multiple cancers, including glioblastoma multiforme (GBM). A 
+phase II clinical trial on relapsed glioblastoma patients demonstrated that 
+targeted inhibition of CD95 signaling via the CD95 ligand (CD95L) binding and 
+neutralizing Fc-fusion protein APG101 (asunercept) prolonged patient survival. 
+Although CD95 signaling may be relevant for multiple aspects of tumor growth, 
+the mechanism of action of APG101 in glioblastoma is not clear. APG101 action 
+was examined by in vitro proliferation, apoptosis, and invasion assays with 
+human and murine glioma and human microglial cells, as well as in vivo therapy 
+studies with orthotopic gliomas and clinical data. APG101 inhibits 
+CD95L-mediated invasion of glioma cells. APG101 treatment was effective in 
+glioma-bearing mice, independently of the presence or absence of CD4 and CD8 T 
+lymphocytes, which should be sensitive to CD95L. Combined with radiotherapy, 
+APG101 demonstrated a reduction of tumor growth, fewer tumor satellites, reduced 
+activity of matrix metalloproteinases (MMP) as well as prolonged survival of 
+tumor-bearing mice compared with radiotherapy alone. Inhibiting rather than 
+inducing CD95 activity is a break-of-paradigm therapeutic approach for malignant 
+gliomas. Evidence, both in vitro and in vivo, is provided that CD95L-binding 
+fusion protein treatment enhanced the efficacy of radiotherapy and reduced 
+unwanted proinfiltrative effects by reducing metalloproteinase activity by 
+directly affecting the tumor cells.Implications: APG101 (asunercept) 
+successfully used in a controlled phase II glioblastoma trial (NCT01071837) acts 
+anti-invasively by inhibiting matrix metalloproteinase signaling, resulting in 
+additive effects together with radiotherapy and helping to further develop a 
+treatment for this devastating disease. Mol Cancer Res; 16(5); 767-76. ©2018 
+AACR.
+
+©2018 American Association for Cancer Research.
+
+DOI: 10.1158/1541-7786.MCR-17-0563
+PMID: 29453321 [Indexed for MEDLINE]

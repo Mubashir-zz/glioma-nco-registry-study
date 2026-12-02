@@ -1,0 +1,4 @@
+Run: 2026-11-16 13:56:07 UTC
+query.cond = glioblastoma OR "glioblastoma multiforme" OR gliosarcoma OR "high-grade glioma" OR "high grade glioma" OR "malignant glioma" OR "anaplastic astrocytoma" OR "grade 4 astrocytoma" OR "diffuse midline glioma" OR glioma
+filter.advanced = AREA[StudyType]INTERVENTIONAL AND (AREA[DesignAllocation]RANDOMIZED OR AREA[DesignAllocation]MISSING) AND AREA[Phase]PHASE4 AND AREA[StudyFirstPostDate]RANGE[MIN,2026-08-10]
+totalCount=7

@@ -1,0 +1,64 @@
+NCT,Acronym,Phase,Randomizes_surgery_or_RT,Primary_completion,Status,Results_publications_PMID,Full_text_read,Category,Evidence,Checked
+NCT02667587,CheckMate548,PHASE3,No,2020-12-22,COMPLETED,35511454,Yes,C,Full text read: cognition appears only as an adverse event; no cognitive outcome measure.,2026-12-01
+NCT00154375,,PHASE3,No,2008-08,COMPLETED,19688297,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00379470,,PHASE3,No,2009-11,COMPLETED,22608262,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT02017717,CheckMate 143,PHASE3,No,2019-06-17,COMPLETED,32437507,Yes,C,No objective cognitive measure in the full text (read).,2026-12-01
+NCT02414165,Toca5,PHASE2/PHASE3,Yes,2019-05-31,TERMINATED,33119048,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00820963,,PHASE3,Yes,2011-05,COMPLETED,22877848,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT03149003,,PHASE3,No,2021-08-30,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT01480479,ACT IV,PHASE3,No,2016-11,COMPLETED,28844499,Yes,C,Full text read (open-access PDF): no cognitive measure or cognitive result.,2026-12-01
+NCT00076986,,PHASE3,Yes,2007-03,COMPLETED,20511192,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00017147,,PHASE3,No,2006-05,COMPLETED,25407559,Yes,C,No objective cognitive measure in the full text (read).,2026-12-01
+NCT01290939,,PHASE3,No,2015-10,COMPLETED,29141164,No,A,NEJM 2017 (PMID 29141164): 'Health-related quality of life and neurocognitive function were evaluated at baseline and every 12 weeks'; 'affected neither ... nor neurocognitive function'. Instrument not named in the abstract.,2026-12-01
+NCT00118222,,PHASE3,Yes,2006-03,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT02617589,CheckMate 498,PHASE3,No,2019-01-17,COMPLETED,35419607,Yes,C,No objective cognitive measure in the full text (read).,2026-12-01
+NCT01811121,RESECT,PHASE3,Yes,2013-03,COMPLETED,37856381,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00777153,REGAL,PHASE3,No,2010-04,COMPLETED,23940216,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00431561,,PHASE2,Yes,2009-03,COMPLETED,20980335,Yes,C,No objective cognitive measure in the full text (read).,2026-12-01
+NCT03722355,,PHASE3,Yes,1994-03-15,COMPLETED,29404979,Yes,C,No objective cognitive measure in the full text (read).,2026-12-01
+NCT01502241,Methusalem,PHASE3,Yes,2010-11,COMPLETED,22578793,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00689221,CENTRIC,PHASE3,No,2012-11,COMPLETED,25163906,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00916409,,PHASE3,No,2016-12,COMPLETED,26670971;29260225;28849310;29392280,Yes,A,"MMSE by arm (EF-14 HRQoL/cognition report, PMID 28849310): 'Cognitive status (MMSE) was stable over time ... balanced in both groups'.",2026-12-01
+NCT01149109,CeTeG,PHASE3,No,2017-04-06,COMPLETED,30782343;31488360,No,A,"MMSE plus a neurocognitive battery (TMT-A/B, COWA, working memory) by arm (CeTeG/NOA-09 HRQOL and neurocognition report, PMID 31488360).",2026-12-01
+NCT02511405,GLOBE,PHASE3,No,2017-11-03,COMPLETED,31844890,Yes,C,No objective cognitive measure in the full text (read).,2026-12-01
+NCT00003293,,PHASE3,No,2001-05,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT01730950,,PHASE2,Yes,2018-09-03,COMPLETED,36260832,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00335075,,PHASE3,No,2006-02-23,COMPLETED,23570586,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00807027,,PHASE3,No,2012-10,COMPLETED,27690294,Yes,C,Full text read: only the self-reported QLQ-C30 cognitive functioning scale; no objective cognitive measure.,2026-12-01
+NCT01507506,SPECTRO GLIO,PHASE3,Yes,2020-01-02,TERMINATED,37417948,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00482677,,PHASE3,No,2016-03-01,COMPLETED,28296618,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT01364064,,PHASE3,No,2008-06,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT03776071,,PHASE3,No,2024-02-29,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT00002545,,PHASE3,Yes,2004-12,COMPLETED,15465203,No,A,"RTOG 9305 (PMID 15465203): 'cognitive decline at the end of therapy, compared with baseline, were comparable' between arms. Instrument not named in the abstract. Trial started before 2005.",2026-12-01
+NCT03149575,STAR-3,PHASE3,No,2019-05-31,TERMINATED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT02892708,CSA,PHASE3,Yes,2018-04,COMPLETED,36242578,No,B,ANOCEF resection vs biopsy in patients 70 or older (PMID 36242578): MMSE named as a secondary endpoint; result not stated in the abstract; full text not accessible.,2026-12-01
+NCT05718466,,PHASE3,Yes,2016-12,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT00295815,,PHASE3,No,2007-08,COMPLETED,20124186,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00943826,,PHASE3,No,2013-02-28,COMPLETED,24552318;26014298,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT03393000,INTACT,PHASE3,No,2020-11-06,TERMINATED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT00761280,SAPPHIRE,PHASE3,Yes,2012-02,TERMINATED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT01450449,,PHASE3,Yes,2013-12,COMPLETED,26392096,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT01464177,GBM Hypo RT,PHASE2,Yes,2021-07,COMPLETED,38232937,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT03291977,FLEGME,PHASE3,Yes,2022-01-18,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT00003916,,PHASE3,Yes,2001-12,COMPLETED,18455252,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00241670,,PHASE3,Yes,2004-07,COMPLETED,16648043,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT03632135,CSCRGBM,PHASE3,No,2022-06-16,COMPLETED,37137304,Yes,C,No objective cognitive measure in the full text (read).,2026-12-01
+NCT00626990,CATNON,PHASE3,No,2018-09-05,ACTIVE_NOT_RECRUITING,28801186;34000245;41449147,Yes,B,"CATNON: MMSE and annual battery assessed (Lancet 2017, PMC5806535); 'will be reported separately'; 2021: 'results are not yet available'; no cognitive report found 1 Dec 2026.",2026-12-01
+NCT00004259,,PHASE3,No,2015-02-01,COMPLETED,27994066,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00002620,,PHASE3,No,2000-06,COMPLETED,18248979,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00717210,NOA-04,PHASE3,Yes,2005-02,COMPLETED,19901110;27370396,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00002569,,PHASE3,No,2005-02,COMPLETED,16782910;23071247;19783377,Yes,A,RTOG 9402 cognition and quality-of-life report (PMID 19783377; full text): clinician-administered cognitive function compared by arm. Trial started before 2005.,2026-12-01
+NCT00002840,,PHASE3,No,2002-03,COMPLETED,16782911;23071237;18089866,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00943007,RACING,NOT_APPLICABLE,Yes,2013-06,COMPLETED,24991473,Yes,C,Full text read: cognition appears only as an adverse event; no cognitive outcome measure.,2026-12-01
+NCT01165671,CLEOPATRA,NOT_APPLICABLE,Yes,2015-01,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT01166308,CINDERELLA,NOT_APPLICABLE,Yes,2016-04,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT01394692,,NOT_APPLICABLE,Yes,2010-07,COMPLETED,21868284,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT01479686,,PHASE3,Yes,2018-09,COMPLETED,38218157,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT01502280,BALANCE,PHASE3,Yes,2018-01,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT02150564,SonoRCT,NOT_APPLICABLE,Yes,2019-06-30,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT02444000,POLCA,PHASE3,Yes,2022-10-11,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT02879682,Motorstim,PHASE2/PHASE3,Yes,2022-06,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT03621748,,NOT_APPLICABLE,Yes,2023-05-21,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT03763422,IWOT,PHASE3,Yes,2021-12-29,TERMINATED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01
+NCT00006353,,PHASE3,No,2002-03,COMPLETED,15758009;16321761;19269895,No,C,No objective cognitive measure in the abstract; full text not accessible.,2026-12-01
+NCT00014677,,PHASE2,Yes,2002-09,COMPLETED,,No,D,"No results publication found (PubMed by NCT number, registry references, and a title/acronym search).",2026-12-01

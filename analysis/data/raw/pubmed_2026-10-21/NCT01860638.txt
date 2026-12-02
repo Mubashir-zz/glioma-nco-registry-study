@@ -1,0 +1,122 @@
+1. Oncologist. 2019 Apr;24(4):521-528. doi: 10.1634/theoncologist.2018-0290. Epub
+ 2018 Sep 28.
+
+A Randomized Phase II Trial (TAMIGA) Evaluating the Efficacy and Safety of 
+Continuous Bevacizumab Through Multiple Lines of Treatment for Recurrent 
+Glioblastoma.
+
+Brandes AA(1), Gil-Gil M(2), Saran F(3), Carpentier AF(4), Nowak AK(5), Mason 
+W(6), Zagonel V(7), Dubois F(8), Finocchiaro G(9), Fountzilas G(10), Cernea 
+DM(11), Chinot O(12), Anghel R(13)(14), Ghiringhelli F(15), Beauchesne P(16), 
+Lombardi G(7), Franceschi E(17), Makrutzki M(18), Mpofu C(18), Urban HJ(18), 
+Pichler J(19).
+
+Author information:
+(1)Department of Medical Oncology, AUSL, Bologna, Italy alba.brandes@yahoo.it.
+(2)Institut Catala d'Oncologia, L'Hospitalet, Institut d'Investigació Biomédica 
+de Bellvitge (IDIBELL), Barcelona, Spain.
+(3)Royal Marsden National Health Service Foundation Trust, Sutton, United 
+Kingdom.
+(4)Paris 7 University, Assistance publique - Hôpitaux de Paris (AP-HP), Paris, 
+France.
+(5)School of Medicine, University of Western Australia, Crawley, Australia.
+(6)Cancer Clinical Research Unit, Princess Margaret Cancer Centre, Toronto, 
+Canada.
+(7)Department of Clinical and Experimental Oncology, Medical Oncology Unit 1, 
+Veneto Institute of Oncology-IRCCS, Padua, Italy.
+(8)Centre Hospitalier Régional et Universitaire de Lille, Lille, France.
+(9)Istituto Neurologico Carlo Besta, Milan, Italy.
+(10)Aristotle University of Thessaloniki, Thessaloniki, Greece.
+(11)The Oncology Institute "Prof. Dr. Ion Chiricuta," Cluj-Napoca, Romania.
+(12)Aix-Marseille University, Assistance publique - Hôpitaux de Marseille 
+(AP-HM), CHU Timone, Marseille, France.
+(13)Alexandru Trestioreanu Bucharest Institute of Oncology, Bucharest, Romania.
+(14)Carol Davila University of Medicine and Pharmacy Bucharest, Bucharest, 
+Romania.
+(15)Centre Georges Francois Leclerc, Dijon, France.
+(16)Département de Neuro-Oncologie, Hôpital Central, Nancy, France.
+(17)Department of Medical Oncology, AUSL, Bologna, Italy.
+(18)F. Hoffmann-La Roche Ltd., Basel, Switzerland.
+(19)Institut für Innere Medizin mit Neuroonkologie, Linz, Austria.
+
+BACKGROUND: We assessed the efficacy and safety of bevacizumab (BEV) through 
+multiple lines in patients with recurrent glioblastoma who had progressed after 
+first-line treatment with radiotherapy, temozolomide, and BEV.
+PATIENTS AND METHODS: TAMIGA (NCT01860638) was a phase II, randomized, 
+double-blind, placebo-controlled, multicenter trial in adult patients with 
+glioblastoma. Following surgery, patients with newly diagnosed glioblastoma 
+received first-line treatment consisting of radiotherapy plus temozolomide and 
+BEV, followed by six cycles of temozolomide and BEV, then BEV monotherapy until 
+disease progression (PD1). Randomization occurred at PD1 (second line), and 
+patients received lomustine (CCNU) plus BEV (CCNU + BEV) or CCNU plus placebo 
+(CCNU + placebo) until further disease progression (PD2). At PD2 (third line), 
+patients continued BEV or placebo with chemotherapy (investigator's choice). The 
+primary endpoint was survival from randomization. Secondary endpoints were 
+progression-free survival in the second and third lines (PFS2 and PFS3) and 
+safety.
+RESULTS: Of the 296 patients enrolled, 123 were randomized at PD1 (CCNU + BEV, n 
+= 61; CCNU + placebo, n = 62). The study was terminated prematurely because of 
+the high drop-out rate during first-line treatment, implying underpowered 
+inferential testing. The proportion of patients receiving corticosteroids at 
+randomization was similar (BEV 33%, placebo 31%). For the CCNU + BEV and CCNU + 
+placebo groups, respectively, median survival from randomization was 6.4 versus 
+5.5 months (stratified hazard ratio [HR], 1.04; 95% confidence interval [CI], 
+0.69-1.59), median PFS2 was 2.3 versus 1.8 months (stratified HR, 0.70; 95% CI, 
+0.48-1.00), median PFS3 was 2.0 versus 2.2 months (stratified HR, 0.70; 95% CI, 
+0.37-1.33), and median time from randomization to a deterioration in 
+health-related quality of life was 1.4 versus 1.3 months (stratified HR, 0.76; 
+95% CI, 0.52-1.12). The incidence of treatment-related grade 3 to 4 adverse 
+events was 19% (CCNU + BEV) versus 15% (CCNU + placebo).
+CONCLUSION: There was no survival benefit and no detriment observed with 
+continuing BEV through multiple lines in patients with recurrent glioblastoma.
+IMPLICATIONS FOR PRACTICE: Previous research suggested that there may be value 
+in continuing bevacizumab (BEV) beyond progression through multiple lines of 
+therapy. No survival benefit was observed with the use of BEV through multiple 
+lines in patients with glioblastoma who had progressed after first-line 
+treatment (radiotherapy + temozolomide + BEV). No new safety concerns arose from 
+the use of BEV through multiple lines of therapy.
+
+© AlphaMed Press 2018.
+
+DOI: 10.1634/theoncologist.2018-0290
+PMCID: PMC6459244
+PMID: 30266892 [Indexed for MEDLINE]
+
+Conflict of interest statement: Disclosures of potential conflicts of interest 
+may be found at the end of this article.
+
+
+2. Future Oncol. 2014 May;10(7):1137-45. doi: 10.2217/fon.14.75.
+
+Can bevacizumab prolong survival for glioblastoma patients through multiple 
+lines of therapy?
+
+Brandes AA(1), Mason W, Pichler J, Nowak AK, Gil M, Saran F, Revil C, Lutiger B, 
+Carpentier AF.
+
+Author information:
+(1)Department of Medical Oncology, Azienda USL Bellaria-Maggiore Hospital, Via 
+Altura 3, Bologna, 40139, Italy.
+
+Glioblastoma has a poor prognosis accompanied by debilitating neurological 
+symptoms and impaired quality of life. Effective treatment strategies are 
+needed, beyond the current standard of care (SOC), to improve outcomes. 
+Glioblastomas are highly vascularized with elevated levels of VEGF, representing 
+an appropriate target for selective therapies. The role of the anti-VEGF agent 
+bevacizumab in newly diagnosed and recurrent glioblastoma is not fully clear at 
+this time. Although bevacizumab has demonstrated improvements in 
+progression-free survival in newly diagnosed and recurrent glioblastoma, there 
+remain challenges in assessing disease progression after antiangiogenic 
+treatment. The bevacizumab mechanism of action suggests a rationale for 
+continuing bevacizumab treatment through multiple lines of therapy, strengthened 
+by longer progression-free and overall survival observed with bevacizumab 
+continuation beyond progression in a Phase III study in metastatic colorectal 
+cancer and in pooled analyses of Phase II trials in glioblastoma. A novel study 
+(randomized, double-blind, Phase IIIb; TAMIGA [MO28347]) aims to evaluate 
+whether continuing bevacizumab plus lomustine (as second-line therapy) and SOC 
+(third line and beyond) improves survival compared with placebo plus lomustine 
+and then placebo plus SOC in patients with glioblastoma who progressed after 
+first-line bevacizumab plus SOC.
+
+DOI: 10.2217/fon.14.75
+PMID: 24947255 [Indexed for MEDLINE]

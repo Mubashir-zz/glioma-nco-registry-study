@@ -1,0 +1,6 @@
+Run: 2026-10-21T23:31:57Z
+query.cond = glioblastoma OR "glioblastoma multiforme" OR gliosarcoma OR "high-grade glioma" OR "high grade glioma" OR "malignant glioma" OR "anaplastic astrocytoma" OR "grade 4 astrocytoma" OR "diffuse midline glioma"
+filter.advanced = AREA[StudyType]INTERVENTIONAL AND AREA[DesignAllocation]RANDOMIZED AND (AREA[Phase]PHASE2 OR AREA[Phase]PHASE3) AND AREA[StudyFirstPostDate]RANGE[MIN,2026-08-10]
+totalCount=364 retrieved=364
+analytic CT.gov trials recovered: 277/277
+not recovered: 

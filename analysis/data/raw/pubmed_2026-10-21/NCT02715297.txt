@@ -1,0 +1,71 @@
+1. BMC Cancer. 2018 Jan 3;18(1):15. doi: 10.1186/s12885-017-3928-7.
+
+Adjuvant stereotactic fractionated radiotherapy to the resection cavity in 
+recurrent glioblastoma - the GlioCave study (NOA 17 - ARO 2016/3 - DKTK ROG 
+trial).
+
+Straube C(1)(2), Scherb H(3), Gempt J(4), Kirschke J(5), Zimmer C(5), 
+Schmidt-Graf F(6), Meyer B(4), Combs SE(7)(8)(9).
+
+Author information:
+(1)Klinik für RadioOnkologie und Strahlentherapie, Technische Universität 
+München (TUM), Ismaninger Straße 22, 81675, Munich, Germany. 
+Christoph.Straube@mri.tum.de.
+(2)Deutsches Konsortium für Translationale Krebsforschung (DKTK) - Partner Site 
+Munich, 81675, Munich, Germany. Christoph.Straube@mri.tum.de.
+(3)Institute of Computational Biology, Helmholtz Zentrum München, Deutsches 
+Forschungszentrum fuer Gesundheit und Umwelt (GmbH), Ingolstaedter Landstr.1, 
+85764, Neuherberg, Germany.
+(4)Neurochirurgische Klinik und Poliklinik, Technische Universität München 
+(TUM), Ismaninger Straße 22, 81675, Munich, Germany.
+(5)Abteilung für diagnostische und interventionelle Neuroradiologie, Technische 
+Universität München (TUM), Ismaninger Straße 22, 81675, Munich, Germany.
+(6)Neurologische Klinik und Poliklinik, Technische Universität München (TUM), 
+Ismaninger Straße 22, 81675, Munich, Germany.
+(7)Klinik für RadioOnkologie und Strahlentherapie, Technische Universität 
+München (TUM), Ismaninger Straße 22, 81675, Munich, Germany.
+(8)Institut für Innovative Radiotherapie (iRT), Department of Radiation Sciences 
+(DRS), Helmholtz Zentrum München, Ingolstädter Landstraße 1, 85764, Neuherberg, 
+Germany.
+(9)Deutsches Konsortium für Translationale Krebsforschung (DKTK) - Partner Site 
+Munich, 81675, Munich, Germany.
+
+BACKGROUND: Glioblastoma relapses in the vast majority of cases within 1 year. 
+Maximum safe resection of the recurrent glioblastoma can be offered in some 
+cases. Re-irradiation has been established for the treatment of recurrent 
+glioblastoma, too. In both cases, adjuvant treatment, mostly using temozolomide, 
+can improve PFS and OS after these interventions. However, combining gross tumor 
+resection and adjuvant re-radiotherapy to the resection cavity has not been 
+tested so far.
+METHODS/DESIGN: In the multicenter two-armed randomized Phase II GlioCave Study, 
+fractionated stereotactic radiotherapy to the resection cavity, after gross 
+tumor resection of recurrent glioblastoma, will be compared to observation. 
+Depending on the size of the target volume, a total dose of 46 Gy in 2 Gy per 
+fraction or a total dose if 36 Gy in 3 Gy per fraction will be applied. 
+Progression free survival will be the primary endpoint of the study.
+DISCUSSION: Adjuvant treatment after gross tumor resection of recurrent 
+glioblastoma is currently deemed to be limited to chemotherapy. However, 
+re-irradiation has proven safety and tolerability in the treatment of 
+macroscopic disease. Performing re-irradiation as an adjuvant measure after 
+gross tumor resection has not been tested so far. The GlioCave Study will 
+investigate the efficacy and the safety profile of this approach.
+TRIAL REGISTRATION: The trial was prospectively registered at clinicaltrials.gov 
+( NCT02715297 , registration date February 29th, 2016). The protocol presented 
+hereby refers to the version 1.2 of the protocol (January 11th, 2017).
+
+DOI: 10.1186/s12885-017-3928-7
+PMCID: PMC5753454
+PMID: 29298660 [Indexed for MEDLINE]
+
+Conflict of interest statement: ETHICS APPROVAL AND CONSENT TO PARTICIPATE: A 
+positive vote from the local ethical committee of the technical university of 
+Munich, Germany (continuous registration code 525/15 S) was obtained. The 
+protocol received a positive vote from the “Unabhängiges Expertengremium der 
+DEGRO”. By that, no further review is necessary. All participants willed to 
+participate into the trial have to give their written informed consent prior to 
+inclusion into the GlioCave / NOA-17 trial. The informed consent includes also 
+the permission for publication of anonymized patient data. CONSENT FOR 
+PUBLICATION: Not applicable. COMPETING INTERESTS: The authors declare that they 
+have no competing interests. PUBLISHER’S NOTE: Springer Nature remains neutral 
+with regard to jurisdictional claims in published maps and institutional 
+affiliations.

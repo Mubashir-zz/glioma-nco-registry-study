@@ -1,0 +1,74 @@
+NCT,Brief_title,Phase,Allocation,Decision,Reason
+NCT03881605,MRI Screening Versus SYMptom-directed Surveillance for Brain Metastases Among Patients with Triple Negative or HER2+ MBC,NA,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT06275919,Regorafenib for Recurrent Meningioma (MIRAGE Trial),PHASE2,RANDOMIZED,Excluded,Population: meningioma
+NCT06238882,Nitroglycerin Plus Radiotherapy Versus Conventional Radiotherapy in Patients With Lung Cancer.,NA,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT04511013,A Study to Compare the Administration of Encorafenib + Binimetinib + Nivolumab Versus Ipilimumab + Nivolumab in BRAF-V600 Mutant Melanoma With Brain Metastases,PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT06315296,An Interactive Time-Restricted Diet Intervention (txt4fasting) for Reducing Neurocognitive Decline and Improving Survival in Patients With Brain Metastases From Breast or Lung Cancer,NA,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT04222062,A Study Comparing GLIADEL to Stereotactic Radiosurgery in Metastatic Brain Disease,PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT06304441,Intra-pemetrexed Plus Third-generation Small Molecule TKI Drugs (e.g. 'Osimertinib') Versus Third-generation Small Molecule TKI Drugs Alone for Leptomeningeal Metastasis From Epidermal Growth Factor Receptor Mutation-Positive Non-Small-cell Lung Cancer,NA,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT07338526,Intensity Modulated PrOton Therapy in Pediatric BRain Tumors (IMPORT),NA,RANDOMIZED,Excluded,Population: pediatric-only or childhood-cancer survivors
+NCT05340881,Systematic Light Exposure in Pediatric Brain Tumor Survivors,NA,RANDOMIZED,Excluded,Population: pediatric-only or childhood-cancer survivors
+NCT02677142,Evaluating the Efficacy of a Group Social Skills Intervention,NA,RANDOMIZED,Excluded,Population: pediatric-only or childhood-cancer survivors
+NCT05940493,Abemaciclib in Newly Diagnosed Meningioma Patients,PHASE2,RANDOMIZED,Excluded,Population: meningioma
+NCT06580002,Repurposing Riluzole for Cancer-Related Cognitive Impairment: A Pilot Trial,PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT03373487,Cognitive Rehabilitation in Brain Tumor Patients After Neurosurgery,NA,RANDOMIZED,Excluded,"Not antitumor: supportive, symptom-directed or care delivery"
+NCT04535739,PCI for Patients With ES-SCLC After RCT:a Prospective Randomized Study,PHASE3,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT02007798,Small-dose Dexmedetomidine Effects on Recovery Profiles of Supratentorial Tumors Patients From General Anesthesia,NA,RANDOMIZED,Excluded,"Not antitumor: supportive, symptom-directed or care delivery"
+NCT00726830,"Methadone, Morphine, or Oxycodone in Treating Pain in Patients With Cancer",NA,RANDOMIZED,Excluded,Not antitumor: supportive (cancer pain; mixed cancers)
+NCT00005590,Levofloxacin to Prevent Infection Following Chemotherapy in Treating Patients With Solid Tumors or Lymphoma,PHASE3,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT02153957,Trial Evaluating an Enhanced Physical Activity Intervention to Improve Cognitive Late Effects in Children Treated With Cranial Radiation for Brain Tumors,PHASE2,RANDOMIZED,Excluded,Population: pediatric-only or childhood-cancer survivors
+NCT00666211,Opioid Titration Order Sheet or Standard Care in Treating Patients With Cancer Pain,PHASE3,RANDOMIZED,Excluded,Not antitumor: supportive (cancer pain; mixed cancers)
+NCT00287924,High-Dose Methotrexate in Treating Young Patients With Residual Ependymoma,PHASE2,MISSING,Excluded,Not randomized (no allocation field; record describes a single-arm or non-randomized study)
+NCT00637637,External-Beam Radiation Therapy With or Without Indinavir and Ritonavir in Treating Patients With Brain Metastases,PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT00006119,Hydroxyurea in Treating Patients With Recurrent and/or Unresectable Meningioma,PHASE2,MISSING,Excluded,Not randomized (no allocation field; record describes a single-arm or non-randomized study)
+NCT04266665,Effect of Dexmedetomidine on Brain Homeostasis and Neurocognitive Outcome,PHASE4,RANDOMIZED,Excluded,"Not antitumor: supportive, symptom-directed or care delivery"
+NCT00750009,Personalized Information or Basic Information in Helping Patients Make Decisions About Participating in a Clinical Trial,PHASE3,RANDOMIZED,Excluded,Not antitumor: care delivery (decision aid; mixed cancers)
+NCT07011849,Study of Lenvatinib Plus Pembrolizumab in IO Refractory mRCC Patients With Brain Metastases,PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT00445497,Early Hospital Discharge or Standard Inpatient Care in Cancer Patients Receiving Antibiotics for Febrile Neutropenia,PHASE3,RANDOMIZED,Excluded,Not antitumor: care delivery (febrile neutropenia; mixed cancers)
+NCT04962672,Anesthesia Induced Brain Cancer Survival (ABC Survival): A Feasibility Study,NA,RANDOMIZED,Excluded,Not antitumor: anesthetic regimen (propofol vs sevoflurane) at craniotomy for suspected high-grade glioma; same rule as other anesthetic trials (Table S2)
+NCT05930288,The Effect of Preoperative Walking Exercises on the Prognosis of Supratentorial Brain Tumours Patients After Craniotomy,NA,RANDOMIZED,Excluded,"Not antitumor: supportive, symptom-directed or care delivery"
+NCT06471465,Corticodependent or Corticoresistant Brain Radionecrosis After Radiotherapy for Brain Metastases,PHASE3,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT07239115,Levetiracetam for Seizure Prevention After Brain Tumor Surgery,PHASE3,RANDOMIZED,Excluded,"Not antitumor: supportive, symptom-directed or care delivery"
+NCT01100658,Effects of Methylphenidate on Attention Deficits in Childhood Cancer Survivors,NA,RANDOMIZED,Excluded,Population: childhood-cancer survivors (supportive)
+NCT03801200,Apatinib Combined With Radiotherapy in Patient With BM From Drive Gene Negative NSCLC,PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT00006450,Phenylbutyrate to Treat Children With Progressive or Recurrent Brain Tumors,PHASE2,MISSING,Excluded,Not randomized (no allocation field; record describes a single-arm or non-randomized study)
+NCT02472028,Blood Pressure Reduction to Limit the Evolution of Vascular Brain Lesions in Elderly Individuals,PHASE4,RANDOMIZED,Excluded,Population: other tumor or condition
+NCT07630753,Effect of Pregabalin on Optic Nerve Sheath Diameter in Craniotomy Patients.,NA,RANDOMIZED,Excluded,"Not antitumor: supportive, symptom-directed or care delivery"
+NCT00000723,The Use of Chemotherapy Plus Radiotherapy Plus Azidothymidine in Patients With AIDS-Related Lymph Node Cancer,NA,MISSING,Excluded,Not randomized (no allocation field; record describes a single-arm or non-randomized study)
+NCT04148898,Osimertinib With or Without Bevacizumab for EGFR- Mutant Non-small Cell Lung Cancer With Leptomeningeal Metastasis,PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT05064280,"Phase II Study of Pembrolizumab in Combination With Lenvatinib in Patients With TNBC, NSCLC, and Other Tumor Types and Brain Metastases",PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT00003273,Chemotherapy Followed by Peripheral Stem Cell Transplantation in Treating Children With Newly Diagnosed Brain Tumor,PHASE2,MISSING,Excluded,Not randomized (no allocation field; record describes a single-arm or non-randomized study)
+NCT03264300,Development and Validation of Advanced MRI Methods for Clinical Applications,NA,RANDOMIZED,Excluded,Not antitumor: diagnostic
+NCT00638963,Temozolomide as a Prophylaxis Against Brain Recurrence in Participants With Metastatic Breast Cancer (P05225 AM2),PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT00104936,"Radiotherapy or Radiosurgery Compared With Observation Alone in Treating Patients With Newly Diagnosed, Benign Meningioma That Has Been Partially Removed by Surgery",PHASE3,RANDOMIZED,Excluded,Population: meningioma
+NCT06330298,Improving Social Cognition and Social Behaviour in Various Brain Disorders,NA,RANDOMIZED,Excluded,"Not antitumor: supportive, symptom-directed or care delivery"
+NCT04674683,Study Comparing Investigational Drug HBI-8000 + Nivolumab vs. Placebo + Nivolumab in Patients With Advanced Melanoma,PHASE3,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT02058745,SmartCare: Innovations in Caregiving Interventions,NA,RANDOMIZED,Excluded,"Not antitumor: supportive, symptom-directed or care delivery"
+NCT04158947,A Study of HER2+ Breast Cancer Patients With Active Brain Metastases Treated With Afatinib & T-DM1 vs. T-DM1 Alone,PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT00000801,Phase II Trial of Sequential Chemotherapy and Radiotherapy for AIDS-Related Primary Central Nervous System Lymphoma,PHASE2,MISSING,Excluded,Not randomized (no allocation field; record describes a single-arm or non-randomized study)
+NCT05033691,"A Study to Evaluate the Efficacy of Osimertinib With Early Intervention SRS Treatment Compared to the Continuation of Osimertinib Alone, in Patients With EGFR Mutated NSCLC and Asymptomatic Brain Metastases",NA,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT05740839,High-Intensity Interval Exercise in Young Adult Survivors of Pediatric Brain Tumors: A Pilot Feasibility Study,NA,RANDOMIZED,Excluded,Population: pediatric-only or childhood-cancer survivors
+NCT06319950,High-dose Furmonertinib Versus Osimertinib in Advanced EGFRm NSCLC Patients With Brain Metastases,PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT00004224,Combination Chemotherapy Followed by Radiation Therapy in Treating Children With Localized Ependymoma,PHASE2,MISSING,Excluded,Not randomized (no allocation field; record describes a single-arm or non-randomized study)
+NCT07313709,Measuring the Feasibility and Effect of a Virtual Reality Cognitive Training Intervention for Brain Cancer Survivors.,NA,RANDOMIZED,Excluded,"Not antitumor: supportive, symptom-directed or care delivery"
+NCT01014767,Intercontinental Multidisciplinary Registry and Treatment Optimization Study for Choroid Plexus Tumors,PHASE3,RANDOMIZED,Excluded,Population: other tumor or condition
+NCT05088252,Desflurane and Anesthesia Recovery Period in Endonasal Endoscopic Pituitary Adenoma Resection,NA,RANDOMIZED,Excluded,Population: other tumor or condition
+NCT05305885,Intra-pemetrexed Alone or Combined With Concurrent Radiotherapy for Leptomeningeal Metastasis,NA,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT00500890,Treatment of Tumors of the Choroid Plexus Epithelium,PHASE3,RANDOMIZED,Excluded,Population: other tumor or condition
+NCT03334162,Playful Sensorimotor Training in Pediatric Brain Tumor Patients,NA,RANDOMIZED,Excluded,Population: pediatric-only or childhood-cancer survivors
+NCT00278252,Etoposide in Treating Young Patients With Relapsed Ependymoma,PHASE2,MISSING,Excluded,Not randomized (no allocation field; record describes a single-arm or non-randomized study)
+NCT03297788,Whole Brain Radiation Therapy Alone vs. Radiosurgery for SCLC Patients With 1-10 Brain Metastases,NA,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT05328739,The Effect of Home Care Planned According to Orem in Patients With Primary Brain Tumor and Their Caregivers,NA,RANDOMIZED,Excluded,"Not antitumor: supportive, symptom-directed or care delivery"
+NCT04760431,TKIs vs. Pertuzumab in HER2+ Breast Cancer Patients With Active Brain Metastases (HER2BRAIN),PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT01503086,Computer Training Program for Younger Patients With a Brain Tumor Who Underwent Radiation Therapy,NA,RANDOMIZED,Excluded,Population: pediatric-only or childhood-cancer survivors
+NCT06164314,Perioperative Dexmedetomidine on Postoperative Delirium in Patients With Brain Tumors,NA,RANDOMIZED,Excluded,"Not antitumor: supportive, symptom-directed or care delivery"
+NCT06457906,SRS/SRT/Hypo-RT Versus HA-WBRT for No More Than 10 Brain Metastases in SCLC,PHASE3,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT05378633,The CyberChallenge Trial How Much is Too Much - What is the Role of Cyberknife Radiosurgery in Patients With Multiple Brain Metastases?,NA,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT06180460,CALM: Managing Distress in Malignant Brain Cancer,NA,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT07398066,DEXmedetomidine for Postoperative Analgesia and Delirium Prevention After NEUROsurgery (DEX-NEURO Trial),NA,RANDOMIZED,Excluded,Population: meningioma
+NCT06556186,Surgical and Pharmacological Efficacy of Knosp Grade 0-2 Prolactinoma,NA,RANDOMIZED,Excluded,Population: other tumor or condition
+NCT00904735,Hydroxyurea With or Without Imatinib Mesylate in Treating Patients With Recurrent or Progressive Meningioma,PHASE2,RANDOMIZED,Excluded,Population: meningioma
+NCT02490878,Corticosteroids + Bevacizumab vs. Corticosteroids + Placebo (BEST) for Radionecrosis After Radiosurgery for Brain Metastases,PHASE2,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT07354178,Study of Collagen-Based Thrombin Hemostat for the Control of Bleeding in Spinal Surgery,NA,RANDOMIZED,Excluded,Population: other tumor or condition
+NCT02831959,"Pivotal, Open-label, Randomized Study of Radiosurgery With or Without Tumor Treating Fields (TTFields) for 1-10 Brain Metastases From Non-small Cell Lung Cancer (NSCLC).",PHASE3,RANDOMIZED,Excluded,Population: brain metastases or other primary cancer
+NCT02234050,Trabectedin for Recurrent Grade II/III Meningioma,PHASE2,RANDOMIZED,Excluded,Population: meningioma

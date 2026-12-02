@@ -1,0 +1,5 @@
+Run 2026-12-02 (UTC), ClinicalTrials.gov API v2, from the Mac.
+run (UTC) via API v2
+query.cond = "brain tumor" OR "brain tumour" OR "brain neoplasm" OR "brain neoplasms" OR "brain cancer" OR "brain lesion" OR astrocytoma OR oligodendroglioma OR oligoastrocytoma OR "glial tumor" OR "glial neoplasm" OR "intracranial tumor" OR "intracranial neoplasm" OR "central nervous system tumor" OR "CNS tumor" OR "primary brain"
+filter.advanced = AREA[StudyType]INTERVENTIONAL AND (AREA[DesignAllocation]RANDOMIZED OR AREA[DesignAllocation]MISSING) AND (AREA[Phase]PHASE2 OR AREA[Phase]PHASE3 OR AREA[Phase]PHASE4 OR AREA[Phase]NA) AND AREA[StudyFirstPostDate]RANGE[MIN,2026-08-10]
+totalCount=1232

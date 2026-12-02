@@ -1,0 +1,217 @@
+"cohort","nco_definition","scope","model","N","NCO","NCO_pct","HRQoL","HRQoL_N","term","OR","lo","hi","p"
+"all","any","all","full",369,54,14.6,137,365,"PhasePHASE2/PHASE3",0.9,0.17,3.25,0.879
+"all","any","all","full",369,54,14.6,137,365,"PhasePHASE3",1.64,0.81,3.29,0.168
+"all","any","all","full",369,54,14.6,137,365,"PhasePHASE4",1.62,0.14,12.64,0.662
+"all","any","all","full",369,54,14.6,137,365,"PhaseNOT_APPLICABLE",1.04,0.42,2.41,0.929
+"all","any","all","full",369,54,14.6,137,365,"Sponsor_ClassAcademic/Investigator-Initiated",2.8,1.3,6.66,0.008
+"all","any","all","full",369,54,14.6,137,365,"Sponsor_ClassGovernment/Cooperative Group",2.55,0.89,7.4,0.082
+"all","any","all","full",369,54,14.6,137,365,"year_c",1.06,1.01,1.1,0.012
+"all","any","all","full",369,54,14.6,137,365,"Radiation",2.2,1.21,4.09,0.01
+"all","any","all","full",369,54,14.6,137,365,"Registry_SourceInternational",0.3,0,2.48,0.324
+"core","any","all","full",355,50,14.1,131,351,"PhasePHASE2/PHASE3",1.07,0.2,3.97,0.931
+"core","any","all","full",355,50,14.1,131,351,"PhasePHASE3",1.82,0.88,3.77,0.108
+"core","any","all","full",355,50,14.1,131,351,"PhasePHASE4",1.82,0.15,14.54,0.591
+"core","any","all","full",355,50,14.1,131,351,"PhaseNOT_APPLICABLE",1.15,0.46,2.69,0.761
+"core","any","all","full",355,50,14.1,131,351,"Sponsor_ClassAcademic/Investigator-Initiated",2.79,1.24,7.03,0.012
+"core","any","all","full",355,50,14.1,131,351,"Sponsor_ClassGovernment/Cooperative Group",2.91,0.98,8.79,0.054
+"core","any","all","full",355,50,14.1,131,351,"year_c",1.06,1.02,1.11,0.006
+"core","any","all","full",355,50,14.1,131,351,"Radiation",2.09,1.12,3.97,0.02
+"core","any","all","full",355,50,14.1,131,351,"Registry_SourceInternational",0.32,0,2.67,0.359
+"no_pediatric","any","all","full",363,53,14.6,136,359,"PhasePHASE2/PHASE3",1.01,0.18,3.72,0.993
+"no_pediatric","any","all","full",363,53,14.6,136,359,"PhasePHASE3",1.77,0.87,3.59,0.116
+"no_pediatric","any","all","full",363,53,14.6,136,359,"PhasePHASE4",1.73,0.15,13.95,0.624
+"no_pediatric","any","all","full",363,53,14.6,136,359,"PhaseNOT_APPLICABLE",1.06,0.43,2.46,0.897
+"no_pediatric","any","all","full",363,53,14.6,136,359,"Sponsor_ClassAcademic/Investigator-Initiated",3.16,1.42,7.91,0.004
+"no_pediatric","any","all","full",363,53,14.6,136,359,"Sponsor_ClassGovernment/Cooperative Group",2.96,1,8.93,0.05
+"no_pediatric","any","all","full",363,53,14.6,136,359,"year_c",1.06,1.01,1.11,0.01
+"no_pediatric","any","all","full",363,53,14.6,136,359,"Radiation",2.12,1.16,3.96,0.015
+"no_pediatric","any","all","full",363,53,14.6,136,359,"Registry_SourceInternational",0.3,0,2.46,0.321
+"no_symptom","any","all","full",361,51,14.1,132,357,"PhasePHASE2/PHASE3",0.94,0.17,3.44,0.937
+"no_symptom","any","all","full",361,51,14.1,132,357,"PhasePHASE3",1.68,0.82,3.44,0.157
+"no_symptom","any","all","full",361,51,14.1,132,357,"PhasePHASE4",1.7,0.15,13.14,0.63
+"no_symptom","any","all","full",361,51,14.1,132,357,"PhaseNOT_APPLICABLE",1.12,0.45,2.63,0.794
+"no_symptom","any","all","full",361,51,14.1,132,357,"Sponsor_ClassAcademic/Investigator-Initiated",2.47,1.13,5.92,0.022
+"no_symptom","any","all","full",361,51,14.1,132,357,"Sponsor_ClassGovernment/Cooperative Group",2.51,0.87,7.28,0.089
+"no_symptom","any","all","full",361,51,14.1,132,357,"year_c",1.06,1.02,1.11,0.008
+"no_symptom","any","all","full",361,51,14.1,132,357,"Radiation",2.17,1.18,4.1,0.013
+"no_symptom","any","all","full",361,51,14.1,132,357,"Registry_SourceInternational",0.32,0,2.69,0.363
+"all","instrument","all","full",369,48,13,116,365,"PhasePHASE2/PHASE3",0.56,0.06,2.48,0.483
+"all","instrument","all","full",369,48,13,116,365,"PhasePHASE3",1.71,0.82,3.53,0.15
+"all","instrument","all","full",369,48,13,116,365,"PhasePHASE4",1.78,0.15,14.41,0.609
+"all","instrument","all","full",369,48,13,116,365,"PhaseNOT_APPLICABLE",0.96,0.37,2.28,0.923
+"all","instrument","all","full",369,48,13,116,365,"Sponsor_ClassAcademic/Investigator-Initiated",2.9,1.3,7.29,0.009
+"all","instrument","all","full",369,48,13,116,365,"Sponsor_ClassGovernment/Cooperative Group",2.3,0.72,7.28,0.157
+"all","instrument","all","full",369,48,13,116,365,"year_c",1.07,1.02,1.12,0.003
+"all","instrument","all","full",369,48,13,116,365,"Radiation",1.89,1.01,3.6,0.048
+"all","instrument","all","full",369,48,13,116,365,"Registry_SourceInternational",0.35,0,2.97,0.411
+"core","instrument","all","full",355,44,12.4,109,351,"PhasePHASE2/PHASE3",0.66,0.07,2.99,0.626
+"core","instrument","all","full",355,44,12.4,109,351,"PhasePHASE3",1.92,0.89,4.11,0.094
+"core","instrument","all","full",355,44,12.4,109,351,"PhasePHASE4",2.02,0.17,16.93,0.537
+"core","instrument","all","full",355,44,12.4,109,351,"PhaseNOT_APPLICABLE",1.06,0.41,2.59,0.895
+"core","instrument","all","full",355,44,12.4,109,351,"Sponsor_ClassAcademic/Investigator-Initiated",2.92,1.24,7.88,0.013
+"core","instrument","all","full",355,44,12.4,109,351,"Sponsor_ClassGovernment/Cooperative Group",2.66,0.8,8.88,0.107
+"core","instrument","all","full",355,44,12.4,109,351,"year_c",1.08,1.03,1.14,0.001
+"core","instrument","all","full",355,44,12.4,109,351,"Radiation",1.76,0.91,3.44,0.091
+"core","instrument","all","full",355,44,12.4,109,351,"Registry_SourceInternational",0.39,0,3.28,0.459
+"no_pediatric","instrument","all","full",363,47,12.9,114,359,"PhasePHASE2/PHASE3",0.61,0.06,2.78,0.566
+"no_pediatric","instrument","all","full",363,47,12.9,114,359,"PhasePHASE3",1.86,0.89,3.89,0.101
+"no_pediatric","instrument","all","full",363,47,12.9,114,359,"PhasePHASE4",1.9,0.16,16.1,0.572
+"no_pediatric","instrument","all","full",363,47,12.9,114,359,"PhaseNOT_APPLICABLE",0.98,0.38,2.34,0.957
+"no_pediatric","instrument","all","full",363,47,12.9,114,359,"Sponsor_ClassAcademic/Investigator-Initiated",3.34,1.43,8.94,0.004
+"no_pediatric","instrument","all","full",363,47,12.9,114,359,"Sponsor_ClassGovernment/Cooperative Group",2.7,0.82,8.96,0.102
+"no_pediatric","instrument","all","full",363,47,12.9,114,359,"year_c",1.07,1.03,1.13,0.002
+"no_pediatric","instrument","all","full",363,47,12.9,114,359,"Radiation",1.8,0.95,3.46,0.071
+"no_pediatric","instrument","all","full",363,47,12.9,114,359,"Registry_SourceInternational",0.35,0,2.98,0.411
+"no_symptom","instrument","all","full",361,45,12.5,111,357,"PhasePHASE2/PHASE3",0.59,0.06,2.66,0.536
+"no_symptom","instrument","all","full",361,45,12.5,111,357,"PhasePHASE3",1.76,0.83,3.71,0.141
+"no_symptom","instrument","all","full",361,45,12.5,111,357,"PhasePHASE4",1.88,0.16,15.09,0.576
+"no_symptom","instrument","all","full",361,45,12.5,111,357,"PhaseNOT_APPLICABLE",1.04,0.4,2.52,0.931
+"no_symptom","instrument","all","full",361,45,12.5,111,357,"Sponsor_ClassAcademic/Investigator-Initiated",2.54,1.12,6.43,0.025
+"no_symptom","instrument","all","full",361,45,12.5,111,357,"Sponsor_ClassGovernment/Cooperative Group",2.27,0.7,7.19,0.165
+"no_symptom","instrument","all","full",361,45,12.5,111,357,"year_c",1.08,1.03,1.13,0.002
+"no_symptom","instrument","all","full",361,45,12.5,111,357,"Radiation",1.85,0.97,3.6,0.062
+"no_symptom","instrument","all","full",361,45,12.5,111,357,"Registry_SourceInternational",0.39,0,3.27,0.459
+"all","any","ctgov","full",359,54,15,134,359,"PhasePHASE2/PHASE3",0.89,0.17,3.26,0.878
+"all","any","ctgov","full",359,54,15,134,359,"PhasePHASE3",1.64,0.81,3.29,0.169
+"all","any","ctgov","full",359,54,15,134,359,"PhasePHASE4",1.62,0.14,12.63,0.662
+"all","any","ctgov","full",359,54,15,134,359,"PhaseNOT_APPLICABLE",1.04,0.42,2.41,0.931
+"all","any","ctgov","full",359,54,15,134,359,"Sponsor_ClassAcademic/Investigator-Initiated",2.8,1.3,6.66,0.008
+"all","any","ctgov","full",359,54,15,134,359,"Sponsor_ClassGovernment/Cooperative Group",2.55,0.88,7.41,0.082
+"all","any","ctgov","full",359,54,15,134,359,"year_c",1.06,1.01,1.1,0.012
+"all","any","ctgov","full",359,54,15,134,359,"Radiation",2.2,1.21,4.09,0.01
+"core","any","ctgov","full",345,50,14.5,128,345,"PhasePHASE2/PHASE3",1.07,0.19,3.98,0.932
+"core","any","ctgov","full",345,50,14.5,128,345,"PhasePHASE3",1.82,0.88,3.77,0.108
+"core","any","ctgov","full",345,50,14.5,128,345,"PhasePHASE4",1.82,0.15,14.53,0.592
+"core","any","ctgov","full",345,50,14.5,128,345,"PhaseNOT_APPLICABLE",1.15,0.46,2.69,0.762
+"core","any","ctgov","full",345,50,14.5,128,345,"Sponsor_ClassAcademic/Investigator-Initiated",2.79,1.24,7.03,0.012
+"core","any","ctgov","full",345,50,14.5,128,345,"Sponsor_ClassGovernment/Cooperative Group",2.91,0.98,8.81,0.054
+"core","any","ctgov","full",345,50,14.5,128,345,"year_c",1.06,1.02,1.11,0.006
+"core","any","ctgov","full",345,50,14.5,128,345,"Radiation",2.09,1.12,3.97,0.02
+"no_pediatric","any","ctgov","full",353,53,15,133,353,"PhasePHASE2/PHASE3",1.01,0.18,3.74,0.994
+"no_pediatric","any","ctgov","full",353,53,15,133,353,"PhasePHASE3",1.77,0.87,3.59,0.117
+"no_pediatric","any","ctgov","full",353,53,15,133,353,"PhasePHASE4",1.73,0.14,13.94,0.625
+"no_pediatric","any","ctgov","full",353,53,15,133,353,"PhaseNOT_APPLICABLE",1.06,0.43,2.46,0.898
+"no_pediatric","any","ctgov","full",353,53,15,133,353,"Sponsor_ClassAcademic/Investigator-Initiated",3.16,1.42,7.91,0.004
+"no_pediatric","any","ctgov","full",353,53,15,133,353,"Sponsor_ClassGovernment/Cooperative Group",2.96,1,8.94,0.05
+"no_pediatric","any","ctgov","full",353,53,15,133,353,"year_c",1.06,1.01,1.11,0.01
+"no_pediatric","any","ctgov","full",353,53,15,133,353,"Radiation",2.12,1.15,3.97,0.015
+"no_symptom","any","ctgov","full",351,51,14.5,129,351,"PhasePHASE2/PHASE3",0.94,0.17,3.46,0.936
+"no_symptom","any","ctgov","full",351,51,14.5,129,351,"PhasePHASE3",1.68,0.82,3.44,0.157
+"no_symptom","any","ctgov","full",351,51,14.5,129,351,"PhasePHASE4",1.7,0.15,13.12,0.631
+"no_symptom","any","ctgov","full",351,51,14.5,129,351,"PhaseNOT_APPLICABLE",1.12,0.45,2.63,0.796
+"no_symptom","any","ctgov","full",351,51,14.5,129,351,"Sponsor_ClassAcademic/Investigator-Initiated",2.47,1.13,5.92,0.022
+"no_symptom","any","ctgov","full",351,51,14.5,129,351,"Sponsor_ClassGovernment/Cooperative Group",2.51,0.87,7.29,0.089
+"no_symptom","any","ctgov","full",351,51,14.5,129,351,"year_c",1.06,1.02,1.11,0.008
+"no_symptom","any","ctgov","full",351,51,14.5,129,351,"Radiation",2.18,1.18,4.11,0.013
+"all","instrument","ctgov","full",359,48,13.4,113,359,"PhasePHASE2/PHASE3",0.55,0.06,2.48,0.481
+"all","instrument","ctgov","full",359,48,13.4,113,359,"PhasePHASE3",1.71,0.82,3.53,0.151
+"all","instrument","ctgov","full",359,48,13.4,113,359,"PhasePHASE4",1.77,0.15,14.39,0.61
+"all","instrument","ctgov","full",359,48,13.4,113,359,"PhaseNOT_APPLICABLE",0.96,0.37,2.28,0.921
+"all","instrument","ctgov","full",359,48,13.4,113,359,"Sponsor_ClassAcademic/Investigator-Initiated",2.9,1.3,7.29,0.009
+"all","instrument","ctgov","full",359,48,13.4,113,359,"Sponsor_ClassGovernment/Cooperative Group",2.31,0.72,7.29,0.157
+"all","instrument","ctgov","full",359,48,13.4,113,359,"year_c",1.07,1.02,1.12,0.003
+"all","instrument","ctgov","full",359,48,13.4,113,359,"Radiation",1.89,1,3.61,0.048
+"core","instrument","ctgov","full",345,44,12.8,106,345,"PhasePHASE2/PHASE3",0.65,0.07,2.99,0.623
+"core","instrument","ctgov","full",345,44,12.8,106,345,"PhasePHASE3",1.92,0.89,4.12,0.095
+"core","instrument","ctgov","full",345,44,12.8,106,345,"PhasePHASE4",2.02,0.17,16.92,0.537
+"core","instrument","ctgov","full",345,44,12.8,106,345,"PhaseNOT_APPLICABLE",1.06,0.41,2.58,0.896
+"core","instrument","ctgov","full",345,44,12.8,106,345,"Sponsor_ClassAcademic/Investigator-Initiated",2.92,1.24,7.88,0.013
+"core","instrument","ctgov","full",345,44,12.8,106,345,"Sponsor_ClassGovernment/Cooperative Group",2.67,0.81,8.91,0.106
+"core","instrument","ctgov","full",345,44,12.8,106,345,"year_c",1.08,1.03,1.14,0.001
+"core","instrument","ctgov","full",345,44,12.8,106,345,"Radiation",1.76,0.91,3.45,0.092
+"no_pediatric","instrument","ctgov","full",353,47,13.3,111,353,"PhasePHASE2/PHASE3",0.61,0.06,2.78,0.563
+"no_pediatric","instrument","ctgov","full",353,47,13.3,111,353,"PhasePHASE3",1.86,0.88,3.89,0.101
+"no_pediatric","instrument","ctgov","full",353,47,13.3,111,353,"PhasePHASE4",1.9,0.16,16.09,0.572
+"no_pediatric","instrument","ctgov","full",353,47,13.3,111,353,"PhaseNOT_APPLICABLE",0.97,0.38,2.34,0.955
+"no_pediatric","instrument","ctgov","full",353,47,13.3,111,353,"Sponsor_ClassAcademic/Investigator-Initiated",3.34,1.43,8.94,0.004
+"no_pediatric","instrument","ctgov","full",353,47,13.3,111,353,"Sponsor_ClassGovernment/Cooperative Group",2.7,0.82,8.99,0.101
+"no_pediatric","instrument","ctgov","full",353,47,13.3,111,353,"year_c",1.07,1.03,1.13,0.002
+"no_pediatric","instrument","ctgov","full",353,47,13.3,111,353,"Radiation",1.8,0.95,3.47,0.071
+"no_symptom","instrument","ctgov","full",351,45,12.8,108,351,"PhasePHASE2/PHASE3",0.59,0.06,2.66,0.534
+"no_symptom","instrument","ctgov","full",351,45,12.8,108,351,"PhasePHASE3",1.76,0.83,3.72,0.142
+"no_symptom","instrument","ctgov","full",351,45,12.8,108,351,"PhasePHASE4",1.87,0.16,15.07,0.576
+"no_symptom","instrument","ctgov","full",351,45,12.8,108,351,"PhaseNOT_APPLICABLE",1.04,0.4,2.51,0.933
+"no_symptom","instrument","ctgov","full",351,45,12.8,108,351,"Sponsor_ClassAcademic/Investigator-Initiated",2.54,1.12,6.43,0.025
+"no_symptom","instrument","ctgov","full",351,45,12.8,108,351,"Sponsor_ClassGovernment/Cooperative Group",2.27,0.71,7.21,0.165
+"no_symptom","instrument","ctgov","full",351,45,12.8,108,351,"year_c",1.08,1.03,1.13,0.002
+"no_symptom","instrument","ctgov","full",351,45,12.8,108,351,"Radiation",1.85,0.97,3.6,0.062
+"all","any","all","reduced",369,54,14.6,137,365,"Sponsor_ClassAcademic/Investigator-Initiated",2.7,1.26,6.42,0.01
+"all","any","all","reduced",369,54,14.6,137,365,"Sponsor_ClassGovernment/Cooperative Group",2.5,0.88,7.16,0.086
+"all","any","all","reduced",369,54,14.6,137,365,"Phase3",1.72,0.89,3.31,0.108
+"all","any","all","reduced",369,54,14.6,137,365,"Newly",1.47,0.78,2.86,0.231
+"all","any","all","reduced",369,54,14.6,137,365,"year_c",1.06,1.01,1.1,0.01
+"core","any","all","reduced",355,50,14.1,131,351,"Sponsor_ClassAcademic/Investigator-Initiated",2.8,1.25,7.06,0.011
+"core","any","all","reduced",355,50,14.1,131,351,"Sponsor_ClassGovernment/Cooperative Group",2.91,0.99,8.72,0.051
+"core","any","all","reduced",355,50,14.1,131,351,"Phase3",1.87,0.94,3.68,0.074
+"core","any","all","reduced",355,50,14.1,131,351,"Newly",1.29,0.68,2.54,0.442
+"core","any","all","reduced",355,50,14.1,131,351,"year_c",1.06,1.02,1.12,0.005
+"no_pediatric","any","all","reduced",363,53,14.6,136,359,"Sponsor_ClassAcademic/Investigator-Initiated",3.08,1.39,7.72,0.005
+"no_pediatric","any","all","reduced",363,53,14.6,136,359,"Sponsor_ClassGovernment/Cooperative Group",2.92,1,8.73,0.05
+"no_pediatric","any","all","reduced",363,53,14.6,136,359,"Phase3",1.85,0.94,3.59,0.073
+"no_pediatric","any","all","reduced",363,53,14.6,136,359,"Newly",1.4,0.74,2.73,0.305
+"no_pediatric","any","all","reduced",363,53,14.6,136,359,"year_c",1.06,1.01,1.11,0.008
+"no_symptom","any","all","reduced",361,51,14.1,132,357,"Sponsor_ClassAcademic/Investigator-Initiated",2.45,1.13,5.87,0.022
+"no_symptom","any","all","reduced",361,51,14.1,132,357,"Sponsor_ClassGovernment/Cooperative Group",2.49,0.87,7.14,0.088
+"no_symptom","any","all","reduced",361,51,14.1,132,357,"Phase3",1.74,0.88,3.39,0.109
+"no_symptom","any","all","reduced",361,51,14.1,132,357,"Newly",1.37,0.72,2.67,0.343
+"no_symptom","any","all","reduced",361,51,14.1,132,357,"year_c",1.06,1.02,1.11,0.006
+"all","instrument","all","reduced",369,48,13,116,365,"Sponsor_ClassAcademic/Investigator-Initiated",2.75,1.24,6.92,0.012
+"all","instrument","all","reduced",369,48,13,116,365,"Sponsor_ClassGovernment/Cooperative Group",2.19,0.69,6.87,0.181
+"all","instrument","all","reduced",369,48,13,116,365,"Phase3",1.81,0.9,3.59,0.097
+"all","instrument","all","reduced",369,48,13,116,365,"Newly",1.62,0.83,3.32,0.162
+"all","instrument","all","reduced",369,48,13,116,365,"year_c",1.07,1.02,1.12,0.003
+"core","instrument","all","reduced",355,44,12.4,109,351,"Sponsor_ClassAcademic/Investigator-Initiated",2.88,1.23,7.78,0.014
+"core","instrument","all","reduced",355,44,12.4,109,351,"Sponsor_ClassGovernment/Cooperative Group",2.6,0.79,8.63,0.114
+"core","instrument","all","reduced",355,44,12.4,109,351,"Phase3",1.98,0.96,4.05,0.064
+"core","instrument","all","reduced",355,44,12.4,109,351,"Newly",1.4,0.7,2.92,0.345
+"core","instrument","all","reduced",355,44,12.4,109,351,"year_c",1.08,1.03,1.14,0.001
+"no_pediatric","instrument","all","reduced",363,47,12.9,114,359,"Sponsor_ClassAcademic/Investigator-Initiated",3.2,1.38,8.59,0.006
+"no_pediatric","instrument","all","reduced",363,47,12.9,114,359,"Sponsor_ClassGovernment/Cooperative Group",2.6,0.79,8.6,0.113
+"no_pediatric","instrument","all","reduced",363,47,12.9,114,359,"Phase3",1.95,0.96,3.92,0.064
+"no_pediatric","instrument","all","reduced",363,47,12.9,114,359,"Newly",1.53,0.77,3.16,0.223
+"no_pediatric","instrument","all","reduced",363,47,12.9,114,359,"year_c",1.07,1.03,1.13,0.002
+"no_symptom","instrument","all","reduced",361,45,12.5,111,357,"Sponsor_ClassAcademic/Investigator-Initiated",2.47,1.1,6.26,0.028
+"no_symptom","instrument","all","reduced",361,45,12.5,111,357,"Sponsor_ClassGovernment/Cooperative Group",2.18,0.68,6.87,0.183
+"no_symptom","instrument","all","reduced",361,45,12.5,111,357,"Phase3",1.83,0.89,3.7,0.097
+"no_symptom","instrument","all","reduced",361,45,12.5,111,357,"Newly",1.49,0.75,3.08,0.257
+"no_symptom","instrument","all","reduced",361,45,12.5,111,357,"year_c",1.08,1.03,1.13,0.001
+"all","any","ctgov","reduced",359,54,15,134,359,"Sponsor_ClassAcademic/Investigator-Initiated",2.78,1.3,6.61,0.008
+"all","any","ctgov","reduced",359,54,15,134,359,"Sponsor_ClassGovernment/Cooperative Group",2.57,0.9,7.38,0.078
+"all","any","ctgov","reduced",359,54,15,134,359,"Phase3",1.7,0.87,3.29,0.12
+"all","any","ctgov","reduced",359,54,15,134,359,"Newly",1.46,0.77,2.84,0.25
+"all","any","ctgov","reduced",359,54,15,134,359,"year_c",1.05,1.01,1.1,0.014
+"core","any","ctgov","reduced",345,50,14.5,128,345,"Sponsor_ClassAcademic/Investigator-Initiated",2.89,1.29,7.29,0.009
+"core","any","ctgov","reduced",345,50,14.5,128,345,"Sponsor_ClassGovernment/Cooperative Group",3.02,1.03,9.09,0.045
+"core","any","ctgov","reduced",345,50,14.5,128,345,"Phase3",1.86,0.93,3.69,0.079
+"core","any","ctgov","reduced",345,50,14.5,128,345,"Newly",1.27,0.66,2.51,0.481
+"core","any","ctgov","reduced",345,50,14.5,128,345,"year_c",1.06,1.02,1.11,0.006
+"no_pediatric","any","ctgov","reduced",353,53,15,133,353,"Sponsor_ClassAcademic/Investigator-Initiated",3.18,1.43,7.97,0.004
+"no_pediatric","any","ctgov","reduced",353,53,15,133,353,"Sponsor_ClassGovernment/Cooperative Group",3.01,1.03,9.06,0.044
+"no_pediatric","any","ctgov","reduced",353,53,15,133,353,"Phase3",1.83,0.93,3.58,0.081
+"no_pediatric","any","ctgov","reduced",353,53,15,133,353,"Newly",1.38,0.72,2.7,0.333
+"no_pediatric","any","ctgov","reduced",353,53,15,133,353,"year_c",1.06,1.01,1.1,0.011
+"no_symptom","any","ctgov","reduced",351,51,14.5,129,351,"Sponsor_ClassAcademic/Investigator-Initiated",2.53,1.17,6.05,0.018
+"no_symptom","any","ctgov","reduced",351,51,14.5,129,351,"Sponsor_ClassGovernment/Cooperative Group",2.56,0.9,7.39,0.079
+"no_symptom","any","ctgov","reduced",351,51,14.5,129,351,"Phase3",1.72,0.87,3.38,0.118
+"no_symptom","any","ctgov","reduced",351,51,14.5,129,351,"Newly",1.35,0.71,2.64,0.37
+"no_symptom","any","ctgov","reduced",351,51,14.5,129,351,"year_c",1.06,1.01,1.11,0.008
+"all","instrument","ctgov","reduced",359,48,13.4,113,359,"Sponsor_ClassAcademic/Investigator-Initiated",2.83,1.27,7.11,0.01
+"all","instrument","ctgov","reduced",359,48,13.4,113,359,"Sponsor_ClassGovernment/Cooperative Group",2.24,0.7,7.06,0.169
+"all","instrument","ctgov","reduced",359,48,13.4,113,359,"Phase3",1.78,0.88,3.55,0.108
+"all","instrument","ctgov","reduced",359,48,13.4,113,359,"Newly",1.6,0.81,3.3,0.175
+"all","instrument","ctgov","reduced",359,48,13.4,113,359,"year_c",1.07,1.02,1.12,0.004
+"core","instrument","ctgov","reduced",345,44,12.8,106,345,"Sponsor_ClassAcademic/Investigator-Initiated",2.96,1.26,8.01,0.012
+"core","instrument","ctgov","reduced",345,44,12.8,106,345,"Sponsor_ClassGovernment/Cooperative Group",2.69,0.81,8.99,0.103
+"core","instrument","ctgov","reduced",345,44,12.8,106,345,"Phase3",1.97,0.95,4.06,0.069
+"core","instrument","ctgov","reduced",345,44,12.8,106,345,"Newly",1.38,0.68,2.88,0.376
+"core","instrument","ctgov","reduced",345,44,12.8,106,345,"year_c",1.08,1.03,1.14,0.001
+"no_pediatric","instrument","ctgov","reduced",353,47,13.3,111,353,"Sponsor_ClassAcademic/Investigator-Initiated",3.29,1.42,8.84,0.005
+"no_pediatric","instrument","ctgov","reduced",353,47,13.3,111,353,"Sponsor_ClassGovernment/Cooperative Group",2.68,0.81,8.91,0.103
+"no_pediatric","instrument","ctgov","reduced",353,47,13.3,111,353,"Phase3",1.93,0.94,3.9,0.071
+"no_pediatric","instrument","ctgov","reduced",353,47,13.3,111,353,"Newly",1.51,0.76,3.13,0.244
+"no_pediatric","instrument","ctgov","reduced",353,47,13.3,111,353,"year_c",1.07,1.02,1.13,0.003
+"no_symptom","instrument","ctgov","reduced",351,45,12.8,108,351,"Sponsor_ClassAcademic/Investigator-Initiated",2.54,1.13,6.43,0.024
+"no_symptom","instrument","ctgov","reduced",351,45,12.8,108,351,"Sponsor_ClassGovernment/Cooperative Group",2.25,0.7,7.11,0.168
+"no_symptom","instrument","ctgov","reduced",351,45,12.8,108,351,"Phase3",1.81,0.88,3.68,0.106
+"no_symptom","instrument","ctgov","reduced",351,45,12.8,108,351,"Newly",1.47,0.74,3.05,0.278
+"no_symptom","instrument","ctgov","reduced",351,45,12.8,108,351,"year_c",1.08,1.03,1.13,0.002

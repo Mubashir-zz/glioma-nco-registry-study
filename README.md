@@ -1,95 +1,68 @@
-# Objective neurocognitive endpoints in randomized glioma trials
+# Do randomized high-grade glioma trials commit in advance to measuring cognition?
 
-[![reproduce analysis](https://github.com/Mubashir-zz/glioma-nco-registry-study/actions/workflows/reproduce.yml/badge.svg)](https://github.com/Mubashir-zz/glioma-nco-registry-study/actions/workflows/reproduce.yml)
+Data and code for a meta-epidemiological study of 345 randomized glioblastoma and high-grade glioma trials registered on
+ClinicalTrials.gov (Khan MA, Young JS, Man W; manuscript in preparation).
 
-This repository contains the retained trial-level data, reproducible R analysis, publication figures and tables, and manuscript builder for a cross-sectional registry analysis of objective neurocognitive outcome (NCO) registration in randomized phase II, II/III, and III glioblastoma or high-grade glioma therapeutic trials.
+The question: surgery, radiotherapy and several systemic therapies for high-grade glioma can harm cognition. Before a trial
+starts, does its registration commit to a formal cognitive test with fixed assessment times? Is that commitment kept? And do
+trials that randomize surgery or radiotherapy commit more often than other trials?
 
-The current manuscript is under review at **Supportive Care in Cancer**. It lists Mubashir Ahmad Khan, Jacob S. Young, and Weitao Man as authors. The committed manuscript builder and JCE cover-letter draft predate that submission and are retained only as development history; they must not be treated as the submitted manuscript.
+To answer it I read every archived version of every registry record, not only the current one. That gives a five-step
+"commitment cascade" for each trial: a cognitive instrument named in any version; named before the study started; a formal
+neuropsychological test named before the study started; a formal test with assessment times named before the study started;
+and that commitment still present in the analyzed record. Registrations that deleted an instrument, or added one late, are
+followed to registry results and publications, and the publications of completed trials with no registered cognitive
+instrument are checked for cognitive testing the registry never mentioned.
 
-## Study at a glance
+Every number in the paper comes out of this pipeline. Nothing is typed by hand.
 
-- Primary analytic cohort: 289 randomized therapeutic trials.
-- Objective NCO registered: 39/289 (13.5%; Wilson 95% CI, 10.0%-17.9%).
-- Instrument-confirmed NCO sensitivity definition: 35/289 (12.1%).
-- HRQoL registered: 105/282 complete classifications (37.2%; 95% CI, 31.8%-43.0%); 7 classifications were missing.
-- Paired discordance: 70 HRQoL-only versus 4 NCO-only trials (uncorrected McNemar P<.001).
-- Primary Firth model: academic/investigator sponsorship OR 2.94 (95% CI, 1.28-7.53); government/cooperative sponsorship OR 3.55 (1.14-11.22); radiation-containing intervention OR 2.25 (1.13-4.63).
-- Direct sponsor-by-outcome-domain interaction: P=.389, so the sponsor association was not demonstrably specific to cognition.
-- Post-2010 ClinicalTrials.gov slope: OR 0.99 per year (95% CI, 0.93-1.07; P=.876).
+## Reproduce
 
-These are observational, trial-level associations and are not causal effects.
+Requirements: R ≥ 4.3 with `here`, `jsonlite`, `logistf`, `sandwich`, `lmtest`, `readxl`, `writexl`, `ggplot2`,
+`patchwork`, `ragg`, `testthat`. For the independent check, Python 3 with `numpy`, `scipy` and `openpyxl`.
 
-## Reproducible workflow
-
-R 4.3.2 was used for the verified run. Install these packages before running:
-
-```r
-install.packages(c("readxl", "logistf", "ggplot2", "dplyr", "tidyr", "patchwork", "pROC"))
+```
+cd analysis
+Rscript run_all.R                              # last line must read ALL CHECKS PASSED
+python3 tests/verify_independent.py . --compare  # recomputes the numbers in Python; expects 0 mismatches
 ```
 
-From this directory, run:
+`run_all.R` runs the analysis on the frozen registry files (no internet needed). Numbers go to `analysis/output/numbers_*.csv`;
+the trial-level workbook and Figures 1–3 go to `documents/`. The second-rater forms are read from `documents/` (set
+`GBM_DOC_DIR` to use another folder).
 
-```bash
-Rscript gbm_analysis_revised.R        # regenerates every analysis table and figure
-```
+## Layout
 
-`build_revised_manuscript.py` is retained as a historical JCE-format builder. It
-contains the former journal targeting and sole-author draft and must not be used
-to recreate the manuscript currently under review.
+| Path | What it holds |
+|---|---|
+| `analysis/R/00_config.R` | Every analysis choice: cohort, outcome definitions, model, dates |
+| `analysis/R/01`–`08` | Search reconstruction, trial dataset, primary analysis, sensitivity analyses, registry history and reporting (commitment cascade, changed registrations, publication check, ICCTF battery), rater agreement, workbook, tables and figures |
+| `analysis/R/00*_ONLINE.R` | Re-download searches 1 to 4 (not run by `run_all.R`) |
+| `analysis/data/raw/` | Frozen ClinicalTrials.gov downloads (searches 1–4), the record history of every record, and the registry and literature checks |
+| `analysis/data/adjudication/` | Every manual decision, one row per trial, with the text it rests on. Includes search 5 (completeness check with general brain tumor terms), `registration_change_followthrough.csv` (the 14 changed registrations) and `unregistered_cognition_check.csv` (publication check of 63 completed trials) |
+| `analysis/data/derived/` | Analysis dataset rebuilt by `R/02_build_trials.R` |
+| `analysis/data/second_rater/` | Sample manifest for the second rater |
+| `analysis/tests/` | Locked expected values (`test_results.R`) and the independent Python recomputation |
+| `analysis/output/` | Number register, model tables, Table 1 and 2 data, run log |
+| `documents/` | Second-rater forms (independent coding by W.M.), trial-level workbook with every decision, Figures 1–3 |
 
-The R script can also be invoked from the parent workspace:
+## Searches (ClinicalTrials.gov API v2, records first posted on or before 10 August 2026)
 
-```bash
-Rscript GBM_Global_Study/gbm_analysis_revised.R
-```
+- Search 1 (21 Oct 2026): glioblastoma and high-grade glioma condition terms; interventional; randomized; phase 2 or 3 — 364 records.
+- Search 2 (15 Nov 2026): adds the term glioma and phase "not applicable" — 566 records, 203 new.
+- Search 3 (16 Nov 2026): records with no allocation field (randomization read from the record text) — 102 records.
+- Search 4 (16 Nov 2026): phase 4 — 7 records.
+- 676 unique records → 81 phase 1/2 removed → 595 screened → 250 excluded → 345 trials.
+- Search 5 (2 Dec 2026, completeness check): general brain tumor terms — 1,232 records, 583 not seen before, none eligible.
 
-The analysis script does not install packages, contains integrity assertions for the core cohort and outcomes, and regenerates all estimates, tables, and figures from the retained data. It uses the Excel matrix when `readxl` is available and otherwise uses the verified analysis CSV.
+Full query strings are in `analysis/data/raw/search_*/` and `analysis/data/adjudication/search5_completeness_2026-12-01/query.txt`.
 
-## Authoritative files
+## Earlier version
 
-- `GBM_RCT_GLOBAL_Matrix.xlsx`: retained 316-record adjudication matrix; 289 records are in the primary cohort.
-- `revised_outputs/analysis_dataset.csv`: analysis-ready trial-level data.
-- `gbm_analysis_revised.R`: single analysis and visualization pipeline.
-- `gbm_figures.R`: figure definitions, sourced by the analysis script.
-- `build_revised_manuscript.py`: historical JCE-format Word builder; not the current submitted manuscript.
-- `revised_outputs/analysis_summary.txt`: numerical results and R session information.
-- `revised_outputs/tables/`: machine-generated CSV tables, including sensitivity and interaction analyses.
-- `revised_outputs/figures/`: publication figures in PDF, PNG, and 600-dpi TIFF formats.
-- `revised_submission/`: historical pre-submission build artifacts; these are not the version currently under review.
-
-Superseded scripts and figure sets remain available through git history. The
-analysis dataset, scripts, machine-generated tables, and figures are the
-reproducibility record. The journal-facing manuscript and correspondence in
-`revised_submission/` are historical drafts and are not current submission files.
-
-## Cohort provenance and limitations
-
-Records were identified from ClinicalTrials.gov and international trial registries and reconciled using registry and sponsor-protocol identifiers. The reproducible project begins with the retained 316-record adjudication matrix: 289 primary trials, 20 supportive/nontherapeutic exclusions, 6 population exclusions, and 1 adjudicated exclusion. Source-level records rejected during the original international searches were not retained, so the project cannot reproduce a full historical flow from every initial search hit. Screening and abstraction were performed by one investigator without independent duplicate review. These limitations are stated in the manuscript and should not be removed.
-
-## Authorship and assisted revision
-
-Mubashir Ahmad Khan is the first author and lead analyst. He developed the study with scientific supervision, performed the original searches, screening, adjudication, data collection and R analysis, and prepared the reproducible research files. The current manuscript lists Mubashir Ahmad Khan, Jacob S. Young, and Weitao Man as authors. Exact contribution statements belong to the submitted manuscript and are not reconstructed here. AI tools were used for coding assistance and statistical verification under author review; they did not perform screening or adjudication.
-
-## Verified reproduction
-
-Re-run from a clean checkout on R 4.3.2 (3 September 2026):
-
-```bash
-Rscript gbm_analysis_revised.R
-```
-
-All 17 tables in `revised_outputs/tables/` and `revised_outputs/analysis_summary.txt`
-reproduce byte-identically to the committed outputs — including the primary Firth
-model (academic sponsorship OR 2.94, 95% CI 1.28–7.53) and the discordance test.
-The script asserts the cohort size and event count before estimating anything, so
-a silent data change fails the run rather than producing quietly different numbers.
+An earlier version of this repository held a 289-trial analysis of the current registry records only. It was replaced in
+December 2026 by this pipeline; the old files remain in the git history.
 
 ## Licence
 
-Code is MIT. Trial-level data is CC BY 4.0 — see `DATA_LICENSE.md`. No
-patient-level data is included; every record is a public trial registration.
-
-## Related work
-
-- [neurocognitive-outcome-classifier](https://github.com/Mubashir-zz/neurocognitive-outcome-classifier) — extending this question across CNS, breast, lung and head & neck with a hand-labelled 1,888-trial gold standard
-- [cognitive-outcome-classifier-api](https://github.com/Mubashir-zz/cognitive-outcome-classifier-api) — the documented serving prototype and deployment evaluation
+Code: MIT (`LICENSE`). Data and coding decisions: CC BY 4.0 (`DATA_LICENSE.md`). Registry records are public
+ClinicalTrials.gov data.

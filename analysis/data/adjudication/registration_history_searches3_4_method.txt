@@ -1,0 +1,29 @@
+Record history of the 7 eligible trials from searches 3 and 4 — read 16 November 2026
+
+Same service and rules as data/raw/registry_history_2026-11-15/fetch_method.txt, with one difference in how it was read.
+The record-history service refuses non-browser clients, and the browser script used on 15 November could not be run in
+this session. Each history list (https://clinicaltrials.gov/api/int/studies/<NCT>/history) was therefore opened as a page
+in the browser and read. The raw service output was not saved; this file holds the values read from it.
+
+What was read
+  NCT00006353  22 versions (first archived version 2005-06-23); outcomesUpdateCount 0; no version changes Outcome Measures.
+  NCT00088400   4 versions (2005-06-23); outcomesUpdateCount 0.
+  NCT00014677  10 versions (2005-06-23); outcomesUpdateCount 0.
+  NCT00686725  41 versions (2008-05-29); Outcome Measures changed in versions 35 (2013-02-25) and 36 (2014-02-27).
+               Version 0 outcomes (from originalData): overall survival, progression-free survival, objective tumor
+               assessment, MGMT status and response. Version 35 was opened and read: overall survival, progression-free
+               survival, objective tumor assessment and six MGMT outcomes. Version 36 is the last outcome version and
+               equals the analysed record. No cognitive instrument in any of them.
+  NCT05235737   3 versions (2022-02-01); outcomesUpdateCount 0.
+  NCT07546669   1 version (2026-04-16); outcomesUpdateCount 0.
+  NCT05900908   6 versions (2023-06-02); outcomesUpdateCount 0; primary and secondary outcomes reported as unchanged
+               since version 0. The analysed record names the HVLT-R, so the first naming version is version 0, dated
+               2023-06-02; the registered start date is 2025-05 (estimated; the trial was withdrawn with 0 enrolled).
+
+When the service reports that outcomes never changed, the outcome text of version 0 equals that of the analysed record, and
+version 0 was not opened separately. The first three records register no outcome measures in any version.
+The earliest archived version of the three oldest records is dated 2005-06-23, although they were first posted in 2003-2004.
+
+Note on the 15 November file: Registered_text_at_first_named_instrument there is cut at 1,500 characters (5 records:
+NCT00304031, NCT06388733, NCT06419946, NCT07452458, and the false match NCT02684058). The three first are coded schedule
+Yes from the visible text; NCT07452458 is coded No, which agrees with the full outcome text of its analysed record.

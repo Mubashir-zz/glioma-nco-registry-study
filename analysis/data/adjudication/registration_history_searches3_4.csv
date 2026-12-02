@@ -1,0 +1,8 @@
+NCT,First_version_date,Versions,Outcome_versions_checked,First_version_with_named_instrument,Date_named_instrument_first_registered,Named_instrument_versions,Current_named_instrument,First_version_with_cognitive_wording,Date_cognitive_wording_first_registered,Versions_with_cognitive_wording,Current_cognitive_wording,Start_date,Start_date_type,Registered_text_at_first_named_instrument
+NCT00006353,2005-06-23,22,1,,,,FALSE,,,0,FALSE,2000-07,,
+NCT00088400,2005-06-23,4,1,,,,FALSE,,,0,FALSE,2004-07,,
+NCT00014677,2005-06-23,10,1,,,,FALSE,,,0,FALSE,2001-03,,
+NCT00686725,2008-05-29,41,3,,,,FALSE,,,0,FALSE,2008-06-24,ACTUAL,
+NCT05235737,2022-02-01,3,1,,,,FALSE,,,0,FALSE,2022-03-01,ACTUAL,
+NCT07546669,2026-04-16,1,1,,,,FALSE,,,0,FALSE,2027-01-02,ESTIMATED,
+NCT05900908,2023-06-02,6,1,0,2023-06-02,0:2023-06-02,TRUE,0,2023-06-02,1,TRUE,2025-05,ESTIMATED,secondary: Assessment of Neurocognitive Function || Hopkins Verbal Learning Test-Revised \[HVLT-R\] || TF up to 1.5 years

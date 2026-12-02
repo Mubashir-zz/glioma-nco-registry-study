@@ -1,0 +1,8 @@
+NCT,Phase,Eligible,Exclusion_category,Exclusion_reason,Note,Randomization_evidence
+NCT00686725,PHASE4,Yes,,,"Newly diagnosed glioblastoma, age 18-70; early post-surgery temozolomide plus standard regimen vs standard regimen",Allocation field: RANDOMIZED
+NCT02193568,PHASE4,No,SUP,"not antitumor: supportive, symptom-directed, rehabilitation, psychosocial or perioperative",Light sedation vs intubated general anaesthesia for craniotomy (registered purpose: supportive care),Allocation field: RANDOMIZED
+NCT02875314,PHASE4,No,PED,pediatric-only eligibility (maximum age 21 years or younger),HeadStart4: children under 10 years with medulloblastoma and other CNS embryonal tumours,Allocation field: RANDOMIZED
+NCT03048084,PHASE4,No,SUP,"not antitumor: supportive, symptom-directed, rehabilitation, psychosocial or perioperative",Levetiracetam vs valproic acid for a first seizure in glioma (STING),Allocation field: RANDOMIZED
+NCT05235737,PHASE4,Yes,,,"Newly diagnosed glioblastoma, age 18-70; neoadjuvant and/or adjuvant pembrolizumab added to chemoradiotherapy vs chemoradiotherapy",Allocation field: RANDOMIZED
+NCT05900908,PHASE4,Yes,,,"Glioblastoma at first recurrence, age 18 or older; resection with GammaTile plus systemic therapy vs resection plus systemic therapy. Withdrawn, 0 enrolled",Allocation field: RANDOMIZED
+NCT07546669,PHASE4,Yes,,,"Glioblastoma after resection, age 18 or older; herpes zoster vaccination added to radiochemotherapy vs radiochemotherapy, with overall survival as primary outcome (registered as an immunomodulatory adjunct)",Allocation field: RANDOMIZED

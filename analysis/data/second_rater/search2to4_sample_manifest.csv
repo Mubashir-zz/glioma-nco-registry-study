@@ -1,0 +1,149 @@
+Sheet,Order,NCT,Stratum
+Rating,1,NCT02193568,exclusion (search 4: not antitumor)
+Rating,2,NCT03048084,exclusion (search 4: not antitumor)
+Rating,3,NCT05500391,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,4,NCT05235737,"eligible (search 4, all)"
+Rating,5,NCT04630379,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,6,NCT03075514,eligible (all)
+Rating,7,NCT06480721,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,8,NCT05511324,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,9,NCT00006353,"eligible (search 3, all)"
+Rating,10,NCT06468176,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,11,NCT07375992,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,12,NCT07546669,"eligible (search 4, all)"
+Rating,13,NCT07338539,eligible (all)
+Rating,14,NCT01166308,eligible (all)
+Rating,15,NCT01754350,eligible (all)
+Rating,16,NCT05485038,eligible (all)
+Rating,17,NCT01534845,eligible (all)
+Rating,18,NCT06831461,eligible (all)
+Rating,19,NCT01479686,eligible (all)
+Rating,20,NCT01165671,eligible (all)
+Rating,21,NCT06740955,eligible (all)
+Rating,22,NCT06512311,eligible (all)
+Rating,23,NCT07552233,eligible (all)
+Rating,24,NCT06719440,eligible (all)
+Rating,25,NCT00014677,"eligible (search 3, all)"
+Rating,26,NCT03861299,eligible (all)
+Rating,27,NCT06099743,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,28,NCT07215910,eligible (all)
+Rating,29,NCT03763422,eligible (all)
+Rating,30,NCT05086497,eligible (all)
+Rating,31,NCT04471844,eligible (all)
+Rating,32,NCT05331521,eligible (all)
+Rating,33,NCT05143775,eligible (all)
+Rating,34,NCT00977327,eligible (all)
+Rating,35,NCT03869242,eligible (all)
+Rating,36,NCT00538850,"exclusion (search 3, randomized: not antitumor)"
+Rating,37,NCT06368934,eligible (all)
+Rating,38,NCT04752280,eligible (all)
+Rating,39,NCT07074756,eligible (all)
+Rating,40,NCT03154190,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,41,NCT06466031,eligible (all)
+Rating,42,NCT02795364,eligible (all)
+Rating,43,NCT01502280,eligible (all)
+Rating,44,NCT06713395,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,45,NCT04109209,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,46,NCT00943007,eligible (all)
+Rating,47,NCT04838782,eligible (all)
+Rating,48,NCT03621748,eligible (all)
+Rating,49,NCT04243005,eligible (all)
+Rating,50,NCT04218019,eligible (all)
+Rating,51,NCT06964815,eligible (all)
+Rating,52,NCT02887040,eligible (all)
+Rating,53,NCT00686725,"eligible (search 4, all)"
+Rating,54,NCT06850766,eligible (all)
+Rating,55,NCT05976490,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,56,NCT07750457,eligible (all)
+Rating,57,NCT02875314,exclusion (search 4: pediatric-only)
+Rating,58,NCT03323580,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,59,NCT05580562,eligible (all)
+Rating,60,NCT03531333,eligible (all)
+Rating,61,NCT05399524,eligible (all)
+Rating,62,NCT04737577,eligible (all)
+Rating,63,NCT00088400,"eligible (search 3, all)"
+Rating,64,NCT02879682,eligible (all)
+Rating,65,NCT04667715,eligible (all)
+Rating,66,NCT06161610,eligible (all)
+Rating,67,NCT07413796,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,68,NCT04856852,eligible (all)
+Rating,69,NCT06999148,eligible (all)
+Rating,70,NCT06809322,eligible (all)
+Rating,71,NCT02233049,eligible (all)
+Rating,72,NCT02444000,eligible (all)
+Rating,73,NCT00002840,eligible (all)
+Rating,74,NCT00002569,eligible (all)
+Rating,75,NCT02150564,eligible (all)
+Rating,76,NCT02303938,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,77,NCT05900908,"eligible (search 4, all)"
+Rating,78,NCT05475522,eligible (all)
+Rating,79,NCT02676687,eligible (all)
+Rating,80,NCT04186832,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,81,NCT04902586,eligible (all)
+Rating,82,NCT07512154,eligible (all)
+Rating,83,NCT00003134,eligible (all)
+Rating,84,NCT01394692,eligible (all)
+Rating,85,NCT00088166,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,86,NCT02540135,eligible (all)
+Rating,87,NCT05190172,eligible (all)
+Rating,88,NCT05474573,eligible (all)
+Rating,89,NCT07426848,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,90,NCT07668869,eligible (all)
+Rating,91,NCT01929720,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,92,NCT00003015,"exclusion (search 3, randomized: pediatric-only)"
+Rating,93,NCT07553520,eligible (all)
+Rating,94,NCT03436433,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+Rating,95,NCT00400322,eligible (all)
+Rating,96,NCT01637753,eligible (all)
+Rating,97,NCT06215495,eligible (all)
+Rating,98,NCT01798771,eligible (all)
+Rating,99,NCT05803057,"non-antitumor exclusion (random 20 of 68, seed 20261116)"
+First registration,1,NCT02177578,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,2,NCT06719440,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,3,NCT01582269,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,4,NCT06496971,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,5,NCT06356883,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,6,NCT05669820,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,7,NCT04469699,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,8,NCT05900908,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,9,NCT05143775,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,10,NCT07021339,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,11,NCT05190172,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,12,NCT06749925,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,13,NCT04116411,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,14,NCT06388733,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,15,NCT03345095,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,16,NCT05904119,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,17,NCT02761070,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,18,NCT04752280,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,19,NCT01854554,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,20,NCT04614493,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,21,NCT06368934,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,22,NCT06809322,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,23,NCT02209948,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,24,NCT05331521,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,25,NCT03180502,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,26,NCT03395587,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,27,NCT05475522,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,28,NCT05474573,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,29,NCT02206230,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,30,NCT01860638,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,31,NCT01754350,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,32,NCT05708352,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,33,NCT04485949,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,34,NCT00887146,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,35,NCT05611645,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,36,NCT06649851,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,37,NCT00304031,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,38,NCT07452458,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,39,NCT02179086,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,40,NCT04765514,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,41,NCT05399524,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,42,NCT04243005,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,43,NCT04536649,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,44,NCT02715297,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,45,NCT00626990,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,46,NCT00884741,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,47,NCT00967330,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,48,NCT02573324,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record
+First registration,49,NCT06419946,trial in the cohort that named a cognitive instrument in a registry version up to the analysed record

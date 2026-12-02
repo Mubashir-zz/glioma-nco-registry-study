@@ -1,6 +1,5 @@
 .DS_Store
 .Rhistory
-~$*.docx
+.Rproj.user/
+~$*
 *.tmp
-revised_submission/rendered/
-

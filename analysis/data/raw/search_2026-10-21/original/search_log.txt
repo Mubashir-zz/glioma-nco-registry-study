@@ -1,0 +1,6 @@
+Run: 2026-10-21T23:06:46Z
+query.cond = glioblastoma OR "high-grade glioma"
+filter.advanced = AREA[StudyType]INTERVENTIONAL AND AREA[DesignAllocation]RANDOMIZED AND (AREA[Phase]PHASE2 OR AREA[Phase]PHASE3) AND AREA[StudyFirstPostDate]RANGE[MIN,2026-08-10]
+totalCount=354 retrieved=354
+analytic CT.gov trials recovered: 277/277
+not recovered: 
