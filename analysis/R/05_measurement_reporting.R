@@ -237,6 +237,50 @@ out$Prospective_registration <- NA_character_
 out$Prospective_registration[match(pn$NCT, out$NCT)] <- hist_out$Registration
 write.csv(out, p_out("nco_trials_reporting.csv"), row.names = FALSE)
 
+# ---- Commitment analysis frozen 2 Dec 2026 (docs/Commitment analysis definitions 2026-12-02.md) ------------------
+# (1) Lenient schedule rule: a commitment also counts when the first naming version states any closed time frame
+#     (data/adjudication/schedule_any_fixed_time_rule.csv; open-ended "up to", "until" or "end of treatment" frames and
+#     records with no time frame do not count). Lenient = primary rule OR closed time frame.
+lr <- read.csv(p_adj("schedule_any_fixed_time_rule.csv"), stringsAsFactors = FALSE)
+stopifnot(setequal(lr$NCT, Hp$NCT[Hp$Ever_named]), all(lr$Any_fixed_time_rule %in% c("Yes", "No")))
+Hp$Schedule_lenient <- ifelse(Hp$Schedule_first %in% "Yes" | lr$Any_fixed_time_rule[match(Hp$NCT, lr$NCT)] %in% "Yes", "Yes", "No")
+pfl <- pa & Hp$Class_first %in% "formal test or battery" & Hp$Schedule_lenient == "Yes"
+stopifnot(all(pfl[pfs]))
+rec("lenient_prereg_formal_schedule_n", sum(pfl)); w <- wilson(sum(pfl), nrow(d))
+rec("lenient_prereg_formal_schedule_pct", 100 * w[["est"]], 1)
+rec("lenient_prereg_formal_schedule_lo", 100 * w[["lo"]], 1); rec("lenient_prereg_formal_schedule_hi", 100 * w[["hi"]], 1)
+rec("lenient_prereg_formal_schedule_retained", sum(pfl & !Hp$Removed))
+rec("lenient_added_ids", paste(sort(Hp$NCT[pfl & !pfs]), collapse = ";"))
+# (2) Only a trial registered by the time it started could commit before it started: trial registration timing is the
+#     date of the first registered version against the study start date (same month as the start = uncertain, kept).
+fvd <- as.Date(hist$First_version_date[match(Hp$NCT, hist$NCT)]); stopifnot(!anyNA(fvd))
+Hp$Trial_registration <- "no start date"
+hs <- !is.na(Hp$Start_date)
+Hp$Trial_registration[hs] <- reg_timing(fvd[hs], Hp$Start_date[hs])
+elig <- Hp$Trial_registration %in% c("prospective", "uncertain")
+stopifnot(!any(pa & !elig))                                # an instrument named before the start implies a registered trial
+for (k in c("prospective", "uncertain", "retrospective", "no start date")) rec(paste0("trialreg_", gsub(" ", "_", k)), sum(Hp$Trial_registration == k))
+rec("elig_N", sum(elig))
+w <- wilson(sum(pfs), sum(elig)); rec("elig_fs_pct", 100 * w[["est"]], 1); rec("elig_fs_lo", 100 * w[["lo"]], 1); rec("elig_fs_hi", 100 * w[["hi"]], 1)
+w <- wilson(sum(pfl), sum(elig)); rec("elig_fsl_pct", 100 * w[["est"]], 1); rec("elig_fsl_lo", 100 * w[["lo"]], 1); rec("elig_fsl_hi", 100 * w[["hi"]], 1)
+for (g in list(list("neurosurg", ns_ids), list("rt", rt_ids), list("local", local_ids), list("other", other_ids))) {
+  i <- Hp$NCT %in% g[[2]]
+  rec(paste0("elig_", g[[1]], "_N"), sum(elig & i)); rec(paste0("elig_", g[[1]], "_fs"), sum(pfs & i)); rec(paste0("elig_", g[[1]], "_fsl"), sum(pfl & i))
+  rec(paste0("elig_", g[[1]], "_fs_kept"), sum(pfs & i & !Hp$Removed)); rec(paste0("elig_", g[[1]], "_fsl_kept"), sum(pfl & i & !Hp$Removed))
+  w <- wilson(sum(pfl & i & !Hp$Removed), sum(elig & i)); rec(paste0("elig_", g[[1]], "_fsl_kept_hi"), 100 * w[["hi"]], 1)
+}
+# (3) Era of study start: before 2005 (before the journal-editor registration policy), 2005-2016, 2017 or later (FDAAA final rule)
+yr <- d$Year[match(Hp$NCT, d$NCT)]
+era <- ifelse(yr < 2005, "pre2005", ifelse(yr <= 2016, "y2005_2016", "from2017"))
+for (e in c("pre2005", "y2005_2016", "from2017")) { i <- era == e
+  rec(paste0("era_", e, "_N"), sum(i)); rec(paste0("era_", e, "_elig"), sum(i & elig))
+  rec(paste0("era_", e, "_fs"), sum(i & pfs)); rec(paste0("era_", e, "_fsl"), sum(i & pfl)) }
+# (4) Time from study start to the data lock for the trials that made a commitment ("kept" means not yet deleted)
+lock <- as.Date(CONFIG$data_lock)
+sdt <- as.Date(ifelse(nchar(Hp$Start_date) == 7, paste0(Hp$Start_date, "-15"), Hp$Start_date))
+fu <- as.numeric(lock - sdt[pfl]) / 30.44
+rec("fu_commit_median_months", median(fu), 0); rec("fu_commit_min_months", min(fu), 0); rec("fu_commit_max_months", max(fu), 0)
+rec("fu_commit_lt24", sum(fu < 24)); rec("fu_commit_strict_lt24", sum((as.numeric(lock - sdt) / 30.44)[pfs] < 24))
 # ---- ICCTF core battery (Wefel et al. 2011): HVLT-R, Trail Making Test and COWA all named -------
 # Analysed record, primary cohort. Before = study start up to 2011 (the recommendations were published
 # in 2011); after = start 2012 or later. Denominators: all trials in the period, and trials with an NCO.
@@ -244,6 +288,10 @@ ins <- tolower(d$NCO_Instruments)
 core <- d[[YV]] == 1 & grepl("hopkins verbal|hvlt", ins) & grepl("trail|tmt", ins) & grepl("controlled oral word|cowa", ins)
 pre <- d$Year <= 2011; post <- d$Year >= 2012
 rec("icctf_core_n", sum(core)); rec("icctf_core_ids", paste(sort(d$NCT[core]), collapse = ";"))
+# date the instrument was first named in the registry, for the core-battery trials (none before the 2011 recommendation?)
+fnd <- Hp$First_named_date[match(d$NCT[core], Hp$NCT)]; stopifnot(!anyNA(fnd))
+rec("icctf_core_named_pre2012", sum(fnd < as.Date("2012-01-01"))); rec("icctf_core_started_pre2012_named_from2012", sum(d$Year[core] <= 2011 & fnd >= as.Date("2012-01-01")))
+rec("icctf_core_first_named_min_year", as.integer(format(min(fnd), "%Y")))
 for (nm in c("pre", "post")) { i <- if (nm == "pre") pre else post
   w <- wilson(sum(core & i), sum(i))
   rec(paste0("icctf_", nm, "_N"), sum(i)); rec(paste0("icctf_", nm, "_nco"), sum(d[[YV]][i])); rec(paste0("icctf_", nm, "_core"), sum(core & i))

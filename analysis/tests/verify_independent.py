@@ -431,6 +431,45 @@ put("unreg_cat_C_fulltext", sum(r["Category"] == "C" and r["Full_text_read"] == 
 yr = {r["NCT"]: r["Year"] for r in C}
 put("unreg_cat_A_pre2005", sum(r["Category"] == "A" and yr[r["NCT"]] < 2005 for r in UC))
 put("unreg_local_n", sum(loc_(r) for r in C if r["NCT"] in vs))
+# ---- commitment analysis frozen 2 Dec 2026: lenient rule, trials registered by start, era, follow-up ----
+LR = {r["NCT"]: r["Any_fixed_time_rule"] for r in rd("data/adjudication/schedule_any_fixed_time_rule.csv")}
+assert set(LR) == {r["NCT"] for r in C if hist[r["NCT"]]["first"] is not None}
+def comm(h, lenient=False):
+    if not (h["reg"] == "prospective" and h["cls"] == "formal test or battery"): return False
+    return h["sch"] == "Yes" or (lenient and LR.get(h_id[id(h)]) == "Yes")
+h_id = {id(hist[r["NCT"]]): r["NCT"] for r in C}
+pfl_ = [r for r in C if comm(hist[r["NCT"]], True)]; pfs_ = [r for r in C if comm(hist[r["NCT"]])]
+put("lenient_prereg_formal_schedule_n", len(pfl_))
+for nm, v in zip(("pct", "lo", "hi"), wilson(len(pfl_), N)): put(f"lenient_prereg_formal_schedule_{nm}", v)
+put("lenient_prereg_formal_schedule_retained", sum(not hist[r["NCT"]]["removed"] for r in pfl_))
+def treg(r):
+    if not r["start"]: return "no start date"
+    return timing(H[r["NCT"]]["First_version_date"][:10], r["start"])
+TR = {r["NCT"]: treg(r) for r in C}
+for k in ("prospective", "uncertain", "retrospective", "no start date"): put("trialreg_" + k.replace(" ", "_"), sum(v == k for v in TR.values()))
+EL = {k for k, v in TR.items() if v in ("prospective", "uncertain")}
+assert all(r["NCT"] in EL for r in pfl_)
+put("elig_N", len(EL))
+for nm, v in zip(("pct", "lo", "hi"), wilson(len(pfs_), len(EL))): put(f"elig_fs_{nm}", v)
+for nm, v in zip(("pct", "lo", "hi"), wilson(len(pfl_), len(EL))): put(f"elig_fsl_{nm}", v)
+for gname, f in (("neurosurg", grp["neurosurgical_any"]), ("rt", grp["rt_comparison"]), ("local", loc), ("other", lambda r: not loc(r))):
+    put(f"elig_{gname}_N", sum(f(r) and r["NCT"] in EL for r in C))
+    put(f"elig_{gname}_fs", sum(f(r) for r in pfs_)); put(f"elig_{gname}_fsl", sum(f(r) for r in pfl_))
+    put(f"elig_{gname}_fs_kept", sum(f(r) and not hist[r["NCT"]]["removed"] for r in pfs_))
+    kk = sum(f(r) and not hist[r["NCT"]]["removed"] for r in pfl_); put(f"elig_{gname}_fsl_kept", kk)
+    put(f"elig_{gname}_fsl_kept_hi", wilson(kk, sum(f(r) and r["NCT"] in EL for r in C))[2])
+for e, f in (("pre2005", lambda y: y < 2005), ("y2005_2016", lambda y: 2005 <= y <= 2016), ("from2017", lambda y: y >= 2017)):
+    g = [r for r in C if f(r["Year"])]
+    put(f"era_{e}_N", len(g)); put(f"era_{e}_elig", sum(r["NCT"] in EL for r in g))
+    put(f"era_{e}_fs", sum(r in pfs_ for r in g)); put(f"era_{e}_fsl", sum(r in pfl_ for r in g))
+def mo(r):
+    st = r["start"] + "-15" if len(r["start"]) == 7 else r["start"]
+    return (_dt.date(2026, 10, 21) - _dt.date.fromisoformat(st)).days / 30.44
+fu_ = sorted(mo(r) for r in pfl_)
+put("fu_commit_median_months", float(np.median(fu_))); put("fu_commit_min_months", fu_[0]); put("fu_commit_max_months", fu_[-1])
+put("fu_commit_lt24", sum(x < 24 for x in fu_)); put("fu_commit_strict_lt24", sum(mo(r) < 24 for r in pfs_))
+put("icctf_core_named_pre2012", sum(hist[r["NCT"]]["first"][1] < "2012-01-01" for r in cb))
+put("icctf_core_started_pre2012_named_from2012", sum(r["Year"] <= 2011 and hist[r["NCT"]]["first"][1] >= "2012-01-01" for r in cb))
 # ---- changed registrations: follow-through ----
 CH = rd("data/adjudication/registration_change_followthrough.csv")
 c_del = [r for r in CH if r["Change"].startswith("Deleted")]; c_aft = [r for r in CH if r["Change"] == "Added after primary completion"]

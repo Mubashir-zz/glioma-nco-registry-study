@@ -14,6 +14,10 @@ and that commitment still present in the analyzed record. Registrations that del
 followed to registry results and publications, and the publications of completed trials with no registered cognitive
 instrument are checked for cognitive testing the registry never mentioned.
 
+Because only a trial registered by its start date can commit before it starts, commitment is also reported for those
+trials, under a strict schedule rule (baseline plus follow-up) and a lenient one (any closed time frame). The definitions
+were written down on 2 December 2026 and are in `analysis/COMMITMENT_DEFINITIONS.md`.
+
 Every number in the paper comes out of this pipeline. Nothing is typed by hand.
 
 ## Reproduce
