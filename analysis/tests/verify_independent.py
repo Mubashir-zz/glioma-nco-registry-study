@@ -431,6 +431,8 @@ put("unreg_cat_C_fulltext", sum(r["Category"] == "C" and r["Full_text_read"] == 
 yr = {r["NCT"]: r["Year"] for r in C}
 put("unreg_cat_A_pre2005", sum(r["Category"] == "A" and yr[r["NCT"]] < 2005 for r in UC))
 put("unreg_local_n", sum(loc_(r) for r in C if r["NCT"] in vs))
+put("unreg_A_instrument_named", sum(r["Category"] == "A" and r["Instrument_named_in_publication"] == "Yes" for r in UC))
+put("unreg_A_never_registered", sum(r["Category"] == "A" and hist[r["NCT"]]["first"] is None for r in UC))
 # ---- commitment analysis frozen 2 Dec 2026: lenient rule, trials registered by start, era, follow-up ----
 LR = {r["NCT"]: r["Any_fixed_time_rule"] for r in rd("data/adjudication/schedule_any_fixed_time_rule.csv")}
 assert set(LR) == {r["NCT"] for r in C if hist[r["NCT"]]["first"] is not None}
@@ -483,6 +485,8 @@ put("chg_deleted_completed", sum(done_(r) for r in c_del)); put("chg_deleted_com
 put("chg_added_after_reported", sum(rep_(r) for r in c_aft)); put("chg_added_during_completed", sum(done_(r) for r in c_dur))
 dom0_ = lambda r: H[r["NCT"]]["First_version_with_cognitive_wording"] == "0"
 put("chg_added_after_domain_v0", sum(dom0_(r) for r in c_aft)); put("chg_added_during_domain_v0", sum(dom0_(r) for r in c_dur))
+PPC = rd("data/adjudication/posted_protocol_check.csv")
+put("protocol_checked_n", len(PPC)); put("protocol_more_specific_n", sum(r["Protocol more specific than registry"] == "Yes" for r in PPC))
 # ---- search 5 (completeness check) ----
 S5 = os.path.join(P, "data/adjudication/search5_completeness_2026-12-01"); st5 = []; tot5 = None
 for f in sorted(glob.glob(os.path.join(S5, "page_*.json"))):

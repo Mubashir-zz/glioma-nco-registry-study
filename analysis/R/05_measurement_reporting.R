@@ -328,6 +328,10 @@ for (k in c("A", "B", "C", "D")) rec(paste0("unreg_cat_", k), sum(uc$Category ==
 rec("unreg_cat_C_fulltext", sum(uc$Category == "C" & uc$Full_text_read == "Yes"))
 rec("unreg_cat_A_pre2005", sum(uc$Category == "A" & d$Year[match(uc$NCT, d$NCT)] < 2005))
 rec("unreg_local_n", sum(uc$Randomizes_surgery_or_RT == "Yes")); stopifnot(all((uc$Randomizes_surgery_or_RT == "Yes") == (uc$NCT %in% local_ids)))
+stopifnot(all(uc$Instrument_named_in_publication[uc$Category %in% c("A", "B")] %in% c("Yes", "No")))
+rec("unreg_A_instrument_named", sum(uc$Category == "A" & uc$Instrument_named_in_publication == "Yes"))
+rec("unreg_A_never_registered", sum(uc$Category == "A" & !uc$NCT %in% Hp$NCT[Hp$Ever_named]))
+rec("unreg_B_ever_registered_ids", paste(sort(uc$NCT[uc$Category == "B" & uc$NCT %in% Hp$NCT[Hp$Ever_named]]), collapse = ";"))
 rec("unreg_AB_ids", paste(sort(uc$NCT[uc$Category %in% c("A", "B")]), collapse = ";"))
 
 # ---- Search 5: completeness check with broader condition terms (data/adjudication/search5_completeness_2026-12-01)
@@ -367,6 +371,11 @@ dom0 <- ch$NCT %in% hist$NCT[hist$First_version_with_cognitive_wording %in% 0]
 rec("chg_added_after_domain_v0", sum(c_aft & dom0)); rec("chg_added_during_domain_v0", sum(c_dur & dom0))
 rec("chg_added_after_domain_v0_ids", paste(sort(ch$NCT[c_aft & dom0]), collapse = ";"))
 rec("chg_added_after_no_wording_ids", paste(sort(ch$NCT[c_aft & !dom0]), collapse = ";"))
+
+# ---- Posted protocols (ClinicalTrials.gov large documents) for the followed-up trials: data/adjudication/posted_protocol_check.csv
+ppc <- read.csv(p_adj("posted_protocol_check.csv"), stringsAsFactors = FALSE, check.names = FALSE)
+stopifnot(all(ppc$NCT %in% d$NCT), !anyDuplicated(ppc$NCT))
+rec("protocol_checked_n", nrow(ppc)); rec("protocol_more_specific_n", sum(ppc[["Protocol more specific than registry"]] == "Yes"))
 
 save_numbers(p_out("numbers_05_measurement_reporting.csv"))
 cat("05_measurement_reporting.R: OK\n")
