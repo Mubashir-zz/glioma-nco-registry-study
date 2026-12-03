@@ -1,0 +1,25 @@
+Version in force at the study start, and full first-naming texts (checked 2 December 2026, M.A.K.)
+
+Why: the commitment rule codes instrument class and assessment times from the FIRST registry version that names an
+instrument. A reviewer asked whether coding the last version dated on or before the study start would change any trial,
+and the stored first-naming text was cut at 1,500 characters for five records.
+
+What was read: for the 34 trials whose first named instrument is dated on or before the study start (same month
+included) plus the five records with a cut text (NCT00304031, NCT02684058, NCT06388733, NCT06419946, NCT07452458), every
+archived version that changed the outcome measures, version 0 and the latest version, from the ClinicalTrials.gov
+record-history service (/api/int/studies/<NCT>/history and /history/<version>), queried from a browser page on
+clinicaltrials.gov as in data/raw/registry_history_2026-11-15/fetch_method.txt. Versions dated on or before the start
+(end of the month when the start is given as a month) were read in full.
+
+Result (commitment_version_at_start.csv, one row per trial with a formal test named on or before the start):
+ - Instrument class and assessment times in the last version before the start were the same, under the primary rule,
+   as in the first naming version for all 17 trials. NCT06719440 added a baseline before its start, but its first
+   version already met the rule.
+ - Two trials deleted a screening instrument BEFORE their start (NCT04485949 IGV-001, MMSE, v2 2021-08-03, start
+   2023-03-20; NCT05474573 CONFLUENCE, MoCA, v2 2022-10-25, start 2023-11-01). Neither was a commitment.
+ - SONOFLUO (NCT05475522) kept its instrument until after the start.
+ - Full texts of the five cut records: codes unchanged (NCT00304031 named after primary completion, baseline and cycle
+   10; NCT06388733 and NCT06419946 baseline plus follow-up; NCT07452458 'up to 9 months', no baseline; NCT02684058 is a
+   false match, 'TMT' = trametinib, already excluded).
+ - NCT05143775 (KY 2020-099-01): start 2021-12 is an estimate never updated (status unknown); the Western Aphasia Battery
+   was first named on 2021-12-26, so whether it preceded the start cannot be established.

@@ -1,22 +1,25 @@
-# Do randomized high-grade glioma trials commit in advance to measuring cognition?
+# Do randomized high-grade glioma trials register cognitive testing before they start?
 
-Data and code for a meta-epidemiological study of 345 randomized glioblastoma and high-grade glioma trials registered on
-ClinicalTrials.gov (Khan MA, Young JS, Man W; manuscript in preparation).
+Data and code for a version-by-version analysis of 345 randomized glioblastoma and high-grade glioma trials registered on
+ClinicalTrials.gov (Khan MA, Young JS, Man W. Registration of cognitive testing before the start of randomized surgical,
+radiotherapy and drug trials in high-grade glioma; manuscript in preparation).
 
 The question: surgery, radiotherapy and several systemic therapies for high-grade glioma can harm cognition. Before a trial
-starts, does its registration commit to a formal cognitive test with fixed assessment times? Is that commitment kept? And do
-trials that randomize surgery or radiotherapy commit more often than other trials?
+starts, does its registry record name a formal cognitive test with assessment times? Is that registration retained? And how
+do trials that randomize surgery or radiotherapy compare with the rest?
 
-To answer it I read every archived version of every registry record, not only the current one. That gives a five-step
-"commitment cascade" for each trial: a cognitive instrument named in any version; named before the study started; a formal
-neuropsychological test named before the study started; a formal test with assessment times named before the study started;
-and that commitment still present in the analyzed record. Registrations that deleted an instrument, or added one late, are
-followed to registry results and publications, and the publications of completed trials with no registered cognitive
-instrument are checked for cognitive testing the registry never mentioned.
+To answer it I read every archived version of every registry record, not only the current one. Each trial gets five
+stages: a cognitive instrument named in any version; named before the study started; a formal neuropsychological test named
+before the start; a formal test with assessment times (a baseline and follow-up times, or a repeating interval) named
+before the start, which I call advance registration; and that registration still present in the analyzed record.
+Registrations that deleted an instrument, or added one late, are followed to registry results, publications and posted
+protocols, and the publications of completed trials with no cognitive instrument in the current record are checked for
+cognitive testing the registry never mentioned.
 
-Because only a trial registered by its start date can commit before it starts, commitment is also reported for those
-trials, under a strict schedule rule (baseline plus follow-up) and a lenient one (any closed time frame). The definitions
-were written down on 2 December 2026 and are in `analysis/COMMITMENT_DEFINITIONS.md`.
+Advance registration is reported among the 209 trials registered on or before their start date. Six sensitivity analyses
+change one rule at a time (same calendar month as a month-only start; the aphasia screening test; lenient and strict time
+rules; the version in force at the start). The definitions are in `analysis/ADVANCE_REGISTRATION_DEFINITIONS.md`. These
+analyses were defined after the first analysis and are exploratory.
 
 Every number in the paper comes out of this pipeline. Nothing is typed by hand.
 
@@ -40,14 +43,14 @@ the trial-level workbook and Figures 1–3 go to `documents/`. The second-rater 
 | Path | What it holds |
 |---|---|
 | `analysis/R/00_config.R` | Every analysis choice: cohort, outcome definitions, model, dates |
-| `analysis/R/01`–`08` | Search reconstruction, trial dataset, primary analysis, sensitivity analyses, registry history and reporting (commitment cascade, changed registrations, publication check, ICCTF battery), rater agreement, workbook, tables and figures |
+| `analysis/R/01`–`08` | Search reconstruction, trial dataset, primary analysis, sensitivity analyses, registry history and reporting (advance registration and its sensitivity analyses, changed registrations, publication check, posted protocols, ICCTF battery), rater agreement, workbook, tables and figures |
 | `analysis/R/00*_ONLINE.R` | Re-download searches 1 to 4 (not run by `run_all.R`) |
 | `analysis/data/raw/` | Frozen ClinicalTrials.gov downloads (searches 1–4), the record history of every record, and the registry and literature checks |
-| `analysis/data/adjudication/` | Every manual decision, one row per trial, with the text it rests on. Includes search 5 (completeness check with general brain tumor terms), `registration_change_followthrough.csv` (the 14 changed registrations) and `unregistered_cognition_check.csv` (publication check of 63 completed trials) |
+| `analysis/data/adjudication/` | Every manual decision, one row per trial, with the text it rests on. Includes search 5 (completeness check with general brain tumor terms), `registration_change_followthrough.csv` (the 14 changed registrations), `unregistered_cognition_check.csv` (publication check of 63 trials), `commitment_version_at_start.csv` (registry version in force at the start) and `posted_protocol_check.csv` (the 14 posted protocols) |
 | `analysis/data/derived/` | Analysis dataset rebuilt by `R/02_build_trials.R` |
 | `analysis/data/second_rater/` | Sample manifest for the second rater |
 | `analysis/tests/` | Locked expected values (`test_results.R`) and the independent Python recomputation |
-| `analysis/output/` | Number register, model tables, Table 1 and 2 data, run log |
+| `analysis/output/` | Number register, model tables, Tables 1–3 data, run log |
 | `documents/` | Second-rater forms (independent coding by W.M.), trial-level workbook with every decision, Figures 1–3 |
 
 ## Searches (ClinicalTrials.gov API v2, records first posted on or before 10 August 2026)

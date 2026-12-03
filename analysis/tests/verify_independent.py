@@ -223,7 +223,7 @@ put("loo_other_or_max_shift", max(shift[i] for i in range(len(C)) if i not in IN
 put("loo_ind_nco_withdrawn", sum(C[i]["status"] == "WITHDRAWN" for i in IND))
 put("loo_ind_nco_withdrawn_enrol_zero", sum(C[i]["status"] == "WITHDRAWN" and C[i]["Enrollment"] in ("0", "0.0") for i in IND))
 en = sorted(float(r["Enrollment"]) for r in C if r["Enrollment"] not in ("", "NA") and float(r["Enrollment"]) > 0)
-put("t1_enrol_n", len(en)); put("t1_enrol_median", float(np.median(en))); put("t1_enrol_q1", float(np.percentile(en, 25))); put("t1_enrol_q3", float(np.percentile(en, 75)))
+put("t1_enrol_n", len(en)); put("t1_enrol_missing", sum(r["Enrollment"] in ("", "NA") for r in C)); put("t1_enrol_zero", sum(r["Enrollment"] in ("0", "0.0") for r in C)); put("t1_enrol_median", float(np.median(en))); put("t1_enrol_q1", float(np.percentile(en, 25))); put("t1_enrol_q3", float(np.percentile(en, 75)))
 none = [r for r in C if not (r["surg"] in ("technique", "neurosurgical delivery") or r["rt"])]
 put("t1_none_N", len(none)); put("t1_none_nco", sum(r["nco"] for r in none))
 dl = [r for r in C if r["surg"] == "neurosurgical delivery"]; put("t1_delivery_N", len(dl)); put("t1_delivery_nco", sum(r["nco"] for r in dl))
@@ -462,9 +462,11 @@ def treg(r):
     return timing(H[r["NCT"]]["First_version_date"][:10], r["start"])
 TR = {r["NCT"]: treg(r) for r in C}
 for k in ("prospective", "uncertain", "retrospective", "no start date"): put("trialreg_" + k.replace(" ", "_"), sum(v == k for v in TR.values()))
-EL = {k for k, v in TR.items() if v in ("prospective", "uncertain")}
+EL = {k for k, v in TR.items() if v == "prospective"}          # same month as the start does not count (primary rule)
+ELU = {k for k, v in TR.items() if v in ("prospective", "uncertain")}
 assert all(r["NCT"] in EL for r in pfl_)
 put("elig_N", len(EL))
+put("notyet_N", sum(r["status"] == "NOT_YET_RECRUITING" for r in C)); put("notyet_elig", sum(r["status"] == "NOT_YET_RECRUITING" and r["NCT"] in EL for r in C))
 for nm, v in zip(("pct", "lo", "hi"), wilson(len(pfs_), len(EL))): put(f"elig_fs_{nm}", v)
 for nm, v in zip(("pct", "lo", "hi"), wilson(len(pfl_), len(EL))): put(f"elig_fsl_{nm}", v)
 for gname, f in (("neurosurg", grp["neurosurgical_any"]), ("rt", grp["rt_comparison"]), ("local", loc), ("other", lambda r: not loc(r))):
@@ -483,6 +485,33 @@ def mo(r):
 fu_ = sorted(mo(r) for r in pfl_)
 put("fu_commit_median_months", float(np.median(fu_))); put("fu_commit_min_months", fu_[0]); put("fu_commit_max_months", fu_[-1])
 put("fu_commit_lt24", sum(x < 24 for x in fu_)); put("fu_commit_strict_lt24", sum(mo(r) < 24 for r in pfs_))
+# ---- commitment sensitivity analyses (Table 3) ----
+VA = rd("data/adjudication/commitment_version_at_start.csv")
+put("va_checked_n", len(VA)); put("va_changed_n", sum(r["Same_as_first_naming"] == "No" for r in VA))
+VAm = {r["NCT"]: r for r in VA}
+def comm_u(r, lenient=False):
+    h = hist[r["NCT"]]
+    if not (h["reg"] in ("prospective", "uncertain") and h["cls"] == "formal test or battery"): return False
+    return h["sch"] == "Yes" or (lenient and LR.get(r["NCT"]) == "Yes")
+WF = {r["NCT"] for r in rd("data/adjudication/schedule_window_rule.csv") if r["Record"] == "first naming version"}
+def comm_va(r):
+    h = hist[r["NCT"]]; v = VAm.get(r["NCT"])
+    if not (h["reg"] == "prospective" and h["cls"] == "formal test or battery"): return False
+    if v is None: return h["sch"] == "Yes"
+    return v["Schedule_at_start_primary_rule"] == "Yes" and v["Instrument_present_at_start"] == "Yes"
+SENS = {"primary": (lambda r: comm(hist[r["NCT"]]), EL), "samemonth": (lambda r: comm_u(r), ELU),
+        "aphasia": (lambda r: comm(hist[r["NCT"]]) and r["NCT"] != "NCT05475522", EL),
+        "lenient": (lambda r: comm(hist[r["NCT"]], True), EL), "lenient_samemonth": (lambda r: comm_u(r, True), ELU),
+        "strictwindow": (lambda r: comm(hist[r["NCT"]]) and r["NCT"] not in WF, EL), "atstart": (comm_va, EL)}
+GRPS = {"all": lambda r: True, "neurosurg": grp["neurosurgical_any"], "technique": grp["surgical_technique"], "rt": grp["rt_comparison"], "other": lambda r: not loc(r)}
+for sn, (f, den) in SENS.items():
+    for gn, g in GRPS.items():
+        D = [r for r in C if g(r) and r["NCT"] in den]; Nn = [r for r in D if f(r)]
+        assert all(r["NCT"] in den for r in C if g(r) and f(r))
+        kk = sum(not hist[r["NCT"]]["removed"] for r in Nn)
+        put(f"sens_{sn}_{gn}_N", len(D)); put(f"sens_{sn}_{gn}_n", len(Nn)); put(f"sens_{sn}_{gn}_kept", kk)
+        for nm, v in zip(("pct", "lo", "hi"), wilson(len(Nn), len(D))): put(f"sens_{sn}_{gn}_{nm}", v)
+        put(f"sens_{sn}_{gn}_kept_hi", wilson(kk, len(D))[2])
 put("icctf_core_named_pre2012", sum(hist[r["NCT"]]["first"][1] < "2012-01-01" for r in cb))
 put("icctf_core_started_pre2012_named_from2012", sum(r["Year"] <= 2011 and hist[r["NCT"]]["first"][1] >= "2012-01-01" for r in cb))
 # ---- changed registrations: follow-through ----
@@ -500,6 +529,12 @@ dom0_ = lambda r: H[r["NCT"]]["First_version_with_cognitive_wording"] == "0"
 put("chg_added_after_domain_v0", sum(dom0_(r) for r in c_aft)); put("chg_added_during_domain_v0", sum(dom0_(r) for r in c_dur))
 PPC = rd("data/adjudication/posted_protocol_check.csv")
 put("protocol_checked_n", len(PPC)); put("protocol_more_specific_n", sum(r["Protocol more specific than registry"] == "Yes" for r in PPC))
+put("protocol_cognitive_n", sum(r["Cognitive instruments in protocol"] != "None" for r in PPC))
+_pre_u = {r["NCT"] for r in C if hist[r["NCT"]]["reg"] in ("prospective", "uncertain")}
+_sel = _pre_u | {r["NCT"] for r in rd("data/adjudication/registration_change_followthrough.csv")} | {r["NCT"] for r in UC}
+_docs = {n for n in _sel if any(x.get("hasProtocol") or x.get("hasSap") for x in reg[n].get("documentSection", {}).get("largeDocumentModule", {}).get("largeDocs", []))}
+assert _docs == {r["NCT"] for r in PPC}, (sorted(_docs), sorted(r["NCT"] for r in PPC))
+put("protocol_search_N", len(_sel)); put("protocol_posted_N", len(_docs))
 # ---- search 5 (completeness check) ----
 S5 = os.path.join(P, "data/adjudication/search5_completeness_2026-12-01"); st5 = []; tot5 = None
 for f in sorted(glob.glob(os.path.join(S5, "page_*.json"))):

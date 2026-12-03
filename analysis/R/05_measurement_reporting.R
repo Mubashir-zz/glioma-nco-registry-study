@@ -257,10 +257,16 @@ fvd <- as.Date(hist$First_version_date[match(Hp$NCT, hist$NCT)]); stopifnot(!any
 Hp$Trial_registration <- "no start date"
 hs <- !is.na(Hp$Start_date)
 Hp$Trial_registration[hs] <- reg_timing(fvd[hs], Hp$Start_date[hs])
-elig <- Hp$Trial_registration %in% c("prospective", "uncertain")
+# Primary rule (fixed 2 Dec 2026 after review): "before the start" must be demonstrable, so a registry version dated in
+# the same month as a month-only start counts as before the start neither for the trial (denominator) nor for the
+# instrument (numerator). Counting the same month in both is a sensitivity analysis (Table 3).
+elig <- Hp$Trial_registration %in% "prospective"
+elig_u <- Hp$Trial_registration %in% c("prospective", "uncertain")
 stopifnot(!any(pa & !elig))                                # an instrument named before the start implies a registered trial
 for (k in c("prospective", "uncertain", "retrospective", "no start date")) rec(paste0("trialreg_", gsub(" ", "_", k)), sum(Hp$Trial_registration == k))
 rec("elig_N", sum(elig))
+nyr <- d$Overall_status[match(Hp$NCT, d$NCT)] %in% "NOT_YET_RECRUITING"   # registered before an estimated start, by construction
+rec("notyet_N", sum(nyr)); rec("notyet_elig", sum(nyr & elig))
 w <- wilson(sum(pfs), sum(elig)); rec("elig_fs_pct", 100 * w[["est"]], 1); rec("elig_fs_lo", 100 * w[["lo"]], 1); rec("elig_fs_hi", 100 * w[["hi"]], 1)
 w <- wilson(sum(pfl), sum(elig)); rec("elig_fsl_pct", 100 * w[["est"]], 1); rec("elig_fsl_lo", 100 * w[["lo"]], 1); rec("elig_fsl_hi", 100 * w[["hi"]], 1)
 for (g in list(list("neurosurg", ns_ids), list("rt", rt_ids), list("local", local_ids), list("other", other_ids))) {
@@ -269,6 +275,42 @@ for (g in list(list("neurosurg", ns_ids), list("rt", rt_ids), list("local", loca
   rec(paste0("elig_", g[[1]], "_fs_kept"), sum(pfs & i & !Hp$Removed)); rec(paste0("elig_", g[[1]], "_fsl_kept"), sum(pfl & i & !Hp$Removed))
   w <- wilson(sum(pfl & i & !Hp$Removed), sum(elig & i)); rec(paste0("elig_", g[[1]], "_fsl_kept_hi"), 100 * w[["hi"]], 1)
 }
+# ---- Advance-registration sensitivity analyses (Table 3): overall, surgical and radiotherapy trials --------------------------
+# (a) same month counted as before the start, for trials and instruments; (b) aphasia screening test classed as a
+# screening instrument (SONOFLUO, NCT05475522); (c) lenient rule; (d) strict window rule; (e) instrument class and
+# assessment times from the last version before the start (data/adjudication/commitment_version_at_start.csv).
+va <- read.csv(p_adj("commitment_version_at_start.csv"), stringsAsFactors = FALSE, na.strings = character())
+cand <- Hp$NCT[Hp$Registration %in% c("prospective", "uncertain") & Hp$Class_first %in% "formal test or battery"]
+stopifnot(setequal(va$NCT, cand), all(va$Instrument_class_at_start == "formal test or battery"),
+          all((va$Schedule_at_start_primary_rule == Hp$Schedule_first[match(va$NCT, Hp$NCT)] & va$Instrument_present_at_start == "Yes") ==
+              (va$Same_as_first_naming == "Yes")))
+pa_u <- Hp$Registration %in% c("prospective", "uncertain")
+pfs_u <- pa_u & Hp$Class_first %in% "formal test or battery" & Hp$Schedule_first %in% "Yes"
+pfl_u <- pa_u & Hp$Class_first %in% "formal test or battery" & Hp$Schedule_lenient == "Yes"
+aph <- Hp$NCT == "NCT05475522"; stopifnot(sum(aph & pfs) == 1)
+sch_start <- Hp$Schedule_first; i_va <- match(va$NCT, Hp$NCT); sch_start[i_va] <- va$Schedule_at_start_primary_rule
+pres_start <- rep(TRUE, nrow(Hp)); pres_start[i_va] <- va$Instrument_present_at_start == "Yes"
+pfs_va <- pa & Hp$Class_first %in% "formal test or battery" & sch_start %in% "Yes" & pres_start
+rec("va_changed_n", sum(va$Same_as_first_naming == "No")); rec("va_checked_n", nrow(va))
+sens <- list(primary = list(pfs, elig), samemonth = list(pfs_u, elig_u), aphasia = list(pfs & !aph, elig),
+             lenient = list(pfl, elig), lenient_samemonth = list(pfl_u, elig_u), strictwindow = list(pfs_strict, elig),
+             atstart = list(pfs_va, elig))
+grp_sets <- list(all = rep(TRUE, nrow(Hp)), neurosurg = Hp$NCT %in% ns_ids, technique = Hp$NCT %in% d$NCT[d$Surgical_comparison %in% "technique"],
+                 rt = Hp$NCT %in% rt_ids, other = Hp$NCT %in% other_ids)
+tab3 <- list()
+for (sn in names(sens)) for (gn in names(grp_sets)) {
+  num <- sens[[sn]][[1]] & grp_sets[[gn]]; den <- sens[[sn]][[2]] & grp_sets[[gn]]
+  stopifnot(all(den[num]))
+  k <- sum(num & !Hp$Removed); w <- wilson(sum(num), sum(den)); wk <- wilson(k, sum(den))
+  rec(paste0("sens_", sn, "_", gn, "_N"), sum(den)); rec(paste0("sens_", sn, "_", gn, "_n"), sum(num)); rec(paste0("sens_", sn, "_", gn, "_kept"), k)
+  rec(paste0("sens_", sn, "_", gn, "_pct"), 100 * w[["est"]], 1); rec(paste0("sens_", sn, "_", gn, "_lo"), 100 * w[["lo"]], 1); rec(paste0("sens_", sn, "_", gn, "_hi"), 100 * w[["hi"]], 1)
+  rec(paste0("sens_", sn, "_", gn, "_kept_hi"), 100 * wk[["hi"]], 1)
+  tab3[[length(tab3) + 1]] <- data.frame(Analysis = sn, Group = gn, Denominator = sum(den), Registered_in_advance = sum(num), Retained = k,
+                                         Pct = fmt_num(100 * w[["est"]], 1), Lo = fmt_num(100 * w[["lo"]], 1), Hi = fmt_num(100 * w[["hi"]], 1))
+}
+rec("sens_samemonth_added_ids", paste(sort(Hp$NCT[pfs_u & !pfs]), collapse = ";"))
+write.csv(do.call(rbind, tab3), p_out("table3_commitment_sensitivity.csv"), row.names = FALSE)
+
 # (3) Era of study start: before 2005 (before the journal-editor registration policy), 2005-2016, 2017 or later (FDAAA final rule)
 yr <- d$Year[match(Hp$NCT, d$NCT)]
 era <- ifelse(yr < 2005, "pre2005", ifelse(yr <= 2016, "y2005_2016", "from2017"))
@@ -379,6 +421,11 @@ rec("chg_added_after_no_wording_ids", paste(sort(ch$NCT[c_aft & !dom0]), collaps
 ppc <- read.csv(p_adj("posted_protocol_check.csv"), stringsAsFactors = FALSE, check.names = FALSE)
 stopifnot(all(ppc$NCT %in% d$NCT), !anyDuplicated(ppc$NCT))
 rec("protocol_checked_n", nrow(ppc)); rec("protocol_more_specific_n", sum(ppc[["Protocol more specific than registry"]] == "Yes"))
+rec("protocol_cognitive_n", sum(ppc[["Cognitive instruments in protocol"]] != "None"))
+stopifnot(all(ppc[["Protocol more specific than registry"]][ppc[["Cognitive instruments in protocol"]] != "None"] == "Yes"))
+pps <- read.csv(p_adj("posted_protocol_search.csv"), stringsAsFactors = FALSE)
+stopifnot(setequal(pps$NCT[pps$Protocol_or_SAP_posted == "Yes"], ppc$NCT), all(pps$NCT %in% d$NCT))
+rec("protocol_search_N", nrow(pps)); rec("protocol_posted_N", sum(pps$Protocol_or_SAP_posted == "Yes"))
 
 save_numbers(p_out("numbers_05_measurement_reporting.csv"))
 cat("05_measurement_reporting.R: OK\n")

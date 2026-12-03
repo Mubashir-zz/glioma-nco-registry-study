@@ -56,7 +56,7 @@ q <- quantile(en, c(.25, .5, .75), type = 7)
 t1 <- rbind(t1, data.frame(Characteristic = "Planned or actual enrollment, median (IQR)",
                            Trials = sprintf("%s (%s-%s)", fmt_num(q[[2]], 0), fmt_num(q[[1]], 0), fmt_num(q[[3]], 0)), NCO = "", HRQoL = ""))
 write.csv(t1, p_out("table1.csv"), row.names = FALSE)
-rec("t1_enrol_n", length(en)); rec("t1_enrol_median", q[[2]], 0); rec("t1_enrol_q1", q[[1]], 0); rec("t1_enrol_q3", q[[3]], 0)
+rec("t1_enrol_n", length(en)); rec("t1_enrol_missing", sum(is.na(d$Enrollment))); rec("t1_enrol_zero", sum(d$Enrollment %in% 0)); rec("t1_enrol_median", q[[2]], 0); rec("t1_enrol_q1", q[[1]], 0); rec("t1_enrol_q3", q[[3]], 0)
 rec("t1_rt_and_neurosurgical_overlap", sum(cmp[[2]] & cmp[[3]])); rec("t1_rt_and_technique_overlap", sum(cmp[[1]] & cmp[[3]]))
 rec("t1_none_N", sum(cmp[["None of the above"]])); rec("t1_none_nco", sum(d[[YV]][cmp[["None of the above"]]]))
 rec("t1_delivery_N", sum(cmp[[2]])); rec("t1_delivery_nco", sum(d[[YV]][cmp[[2]]]))
@@ -213,13 +213,13 @@ f1 <- ggplot() + coord_cartesian(xlim = c(0, 100), ylim = c(6, 99), expand = FAL
   box(37, 63, 9.5, 19.5, sprintf("No instrument-confirmed\ncognitive outcome\nn = %d", nrow(d) - sum(d[[YV]])))
 save_tiff(f1, "Fig1.tif", 174, 135)
 
-# ---- Fig. 2: commitment cascade, all trials and by what the trial randomizes ---------------------
+# ---- Fig. 2: registration of cognitive testing, all trials and by what the trial randomizes ---------------------
 # Stages read from the registry history (R/05): instrument ever named; named before study start; formal test
-# before start; formal test with assessment times before start; that commitment kept to the analysed record.
+# before start; formal test with assessment times before start (advance registration); retained in the analysed record.
 n5 <- read.csv(p_out("numbers_05_measurement_reporting.csv"), stringsAsFactors = FALSE); v5 <- function(k) { x <- n5$value[n5$key == k]; stopifnot(length(x) == 1); as.numeric(x) }
 stg <- c("Cognitive test named in any\nregistry version", "Named before the\nstudy started", "Formal test,\nnamed before start",
-         "Formal test with assessment\ntimes, named before start", "That commitment kept in\nthe analyzed record")
-grpn <- c(all = "All trials", neurosurg = "Surgery or therapy\nplaced at surgery", rt = "Radiotherapy", other = "Neither surgery\nnor radiotherapy")
+         "Formal test with assessment\ntimes, named before start", "That registration retained\nin the analyzed record")
+grpn <- c(all = "All trials", neurosurg = "Surgery or neurosurgically\ndelivered therapy", rt = "Radiotherapy", other = "Neither surgery\nnor radiotherapy")
 cas <- do.call(rbind, lapply(names(grpn), function(g) {
   if (g == "all") { N <- nrow(d); k <- c(v5("history_ever_named"), v5("prereg_any_n"), v5("prereg_any_formal"), v5("prereg_formal_schedule_n"), v5("prereg_formal_schedule_retained")) }
   else { N <- v5(paste0("cascade_", g, "_N")); k <- sapply(c("ever", "prereg", "prereg_formal", "prereg_fs", "prereg_fs_kept"), function(x) v5(paste0("cascade_", g, "_", x))) }
@@ -230,14 +230,14 @@ stopifnot(all(diff(cas$k[cas$grp == "All trials"]) <= 0), max(cas$hi) < 50,
 cas$grp <- factor(cas$grp, levels = unname(grpn))
 cas$lab <- sprintf("%d/%d", cas$k, cas$N)
 stg_short <- c("Named in any\nregistry version", "Named before\nstudy start", "Formal test,\nbefore start",
-               "Formal test with\nassessment times,\nbefore start", "Commitment kept\nin analyzed record")
+               "Formal test with\nassessment times,\nbefore start", "Retained in\nanalyzed record")
 cas$x <- as.integer(factor(cas$stage, levels = stg))
 GCOL <- setNames(c(INK, CORAL, BLUE, TEAL), unname(grpn)); GSHP <- setNames(c(18, 16, 15, 17), unname(grpn))
 glab <- setNames(gsub("\n", " ", unname(grpn)), unname(grpn))
 dg <- position_dodge(width = 0.42)
 p2a <- ggplot(cas, aes(x = x, y = est, colour = grp, shape = grp, group = grp)) +
   annotate("rect", xmin = 3.5, xmax = 5.5, ymin = -Inf, ymax = Inf, fill = BAND, colour = NA) +
-  annotate("text", x = 4.5, y = 47.5, label = "Commitment", size = GS, family = "Arial", fontface = "bold", colour = INK2) +
+  annotate("text", x = 4.5, y = 47.5, label = "Advance registration", size = GS, family = "Arial", fontface = "bold", colour = INK2) +
   geom_hline(yintercept = seq(0, 50, 10), linewidth = 0.25, colour = GRID) +
   geom_line(position = dg, linewidth = 0.55, alpha = 0.9) +
   geom_errorbar(aes(ymin = lo, ymax = hi), position = dg, width = 0, linewidth = 0.45) +

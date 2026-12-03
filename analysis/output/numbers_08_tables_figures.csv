@@ -1,5 +1,7 @@
 "key","value","shown","note"
 "t1_enrol_n",323,"323",""
+"t1_enrol_missing",15,"15",""
+"t1_enrol_zero",7,"7",""
 "t1_enrol_median",120,"120",""
 "t1_enrol_q1",60.5,"61",""
 "t1_enrol_q3",240,"240",""

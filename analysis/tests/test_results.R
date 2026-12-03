@@ -115,7 +115,7 @@ test_that("measurement quality (every trial with any NCO, and primary cohort)", 
   skip_if(is.na(cfg_primary) || cfg_primary != PRIMARY_N, "primary specification changed")
   expect_equal(c(v("primary_nco_formal"), v("primary_nco_screening"), v("primary_nco_schedule_yes"), v("primary_nco_formal_and_schedule")), c(26, 18, 24, 15))
   # strict schedule rule (no time window counts): sensitivity analysis
-  expect_equal(c(v("strict_nco_schedule_yes"), v("strict_nco_formal_and_schedule"), v("strict_prereg_formal_schedule_n")), c(23, 14, 6))
+  expect_equal(c(v("strict_nco_schedule_yes"), v("strict_nco_formal_and_schedule"), v("strict_prereg_formal_schedule_n")), c(23, 14, 5))
 })
 
 test_that("registration history: every version up to the analysed record, all ClinicalTrials.gov trials", {

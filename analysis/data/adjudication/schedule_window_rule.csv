@@ -1,3 +1,4 @@
 NCT,Record,Registered_time_frame,Window_rule,Strict_rule,Reason
 NCT05708352,analysed record,From Baseline to 18 Weeks,Yes,No,"A window with a baseline start and a specific end time counts under the window rule (decision M.A.K., 16 Nov 2026); under the strict rule no window counts"
 NCT05708352,first naming version,Baseline to 18 weeks,Yes,No,Same text in the first version that names the instrument
+NCT05475522,first naming version,Before and within 10 days after surgery,Yes,No,"Preoperative baseline with follow-up given as a window (within 10 days after surgery): counts under the primary rule (baseline plus a follow-up time; resolved with W.M. 17 Nov 2026); under the strict rule no window counts (decision M.A.K., 2 Dec 2026, after the second hostile review)"

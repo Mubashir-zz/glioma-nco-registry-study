@@ -1,0 +1,18 @@
+NCT,Start_date,Start_type,Versions_before_start_with_outcome_change,Instrument_class_at_start,Assessment_times_at_start,Schedule_at_start_primary_rule,Instrument_present_at_start,Same_as_first_naming,Evidence
+NCT01754350,2013-05,month only,0,formal test or battery,Days 1-12,No,Yes,Yes,v0 (2012-12-18) d2 test of attention at days 1-12; no later version before the start
+NCT01854554,2013-05-17,ACTUAL,0,formal test or battery,4 months,No,Yes,Yes,v0 (2013-05-13) HVLT-R/TMT/COWA time to cognitive failure at 4 months; no change before the start
+NCT02177578,2014-07-08,ACTUAL,0,formal test or battery,Baseline and 6/12/24 months,Yes,Yes,Yes,v0 (2014-06-25) TMT/COWA/HVLT-R/DSST at baseline and 6/12/24 months
+NCT02179086,2014-12-04,ACTUAL,0,formal test or battery,Baseline to up to 60 weeks,No,Yes,Yes,v0 (2014-06-27) HVLT-R/TMT/COWA 'baseline to up to 60 weeks'; no outcome change before the start
+NCT03180502,2018-01-23,ACTUAL,0,formal test or battery,Up to 10 years,No,Yes,Yes,v0 (2017-06-06) COWA/TMT/HVLT-R 'up to 10 years'
+NCT04752280,2021-04-19,ACTUAL,0,formal test or battery,1 year and 2 years,No,Yes,Yes,v0 (2021-02-11) HVLT-R at 1 and 2 years; no baseline
+NCT05143775,2021-12,month only (estimated; status unknown),1,formal test or battery,"4-7 days after surgery, then every 3 months",Yes,Yes,Yes,"v0 (2021-11-23) no cognitive outcome; v1 (2021-12-26) Western Aphasia Battery primary, 4-7 days after surgery and every 3 months; same month as the (estimated) start"
+NCT05190172,2022-01-14,ACTUAL,0,formal test or battery,"5 months and 2, 5, 10, 15 years",No,Yes,Yes,v0 (2022-01-12) CANTAB at 5 months and 2/5/10/15 years; no baseline
+NCT05475522,2022-09-01,ACTUAL,0,formal test or battery,Before and within 10 days after surgery,Yes,Yes,Yes,v0 (2022-07-26) Bilingual Aphasia Screening Test and MoCA before and within 10 days after surgery; deleted after the start
+NCT05708352,2023-06-27,ACTUAL,0,formal test or battery,Baseline to 18 weeks,Yes,Yes,Yes,v0 (2023-01-23) HVLT-R from baseline to 18 weeks
+NCT05900908,2025-05,month only,1,formal test or battery,Up to 1.5 years,No,Yes,Yes,v0 (2023-06-02) HVLT-R 'up to 1.5 years'; unchanged in v5 (2025-04-08)
+NCT06388733,2024-06-19,ACTUAL,0,formal test or battery,"Day 1 pre-dose, week 6 of RT, 4 and 12 weeks after RT, every 16 weeks",Yes,Yes,Yes,v0 (2024-04-24) HVLT-R/COWA/TMT; full text read (stored copy had been cut at 1500 characters)
+NCT06419946,2025-02-01,ACTUAL,1,formal test or battery,"Baseline before randomisation, week 6, every 24 weeks to 36 months",Yes,Yes,Yes,v0 (2024-05-14) CNS Vital Signs battery; unchanged in v1 (2024-11-14); full text read (stored copy had been cut)
+NCT06649851,2025-04-02,ACTUAL,2,formal test or battery,"Screening, 1 month after chemoradiotherapy, 6 and 12 months",Yes,Yes,Yes,v0 (2024-10-17) NCF battery; unchanged in v1 and v2
+NCT06719440,2025-05-19,ACTUAL,1,formal test or battery,"Baseline, 1 month after RT, 1 year",Yes,Yes,Yes,"v0 (2024-12-03) HVLT-R/COWA 'from screening until follow-up, once per year'; v1 (2025-04-18) adds TMT and baseline, 1 month, 1 year"
+NCT06809322,2026-01-16,ACTUAL,0,formal test or battery,~7.7 years from first patient in,No,Yes,Yes,v0 (2025-01-30) HVLT-R/TMT/COWA at '~7.7 years from first patient in'
+NCT07452458,2026-07-16,ACTUAL,0,formal test or battery,Up to 9 months after RT,No,Yes,Yes,v0 (2026-03-02) NCF failure by RCI on HVLT-R/TMT/COWA 'up to 9 months after RT'; full text read (stored copy had been cut)

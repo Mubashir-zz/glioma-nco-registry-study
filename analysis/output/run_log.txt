@@ -1,4 +1,4 @@
-Run started: 2026-12-02 14:39:33 PST 
+Run started: 2026-12-02 19:03:43 PST 
 
 --- 01_registry_records.R ---
 01_registry_records.R: OK — search reproduces 277 of 277 included CT.gov trials
